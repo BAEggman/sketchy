@@ -1,0 +1,90 @@
+{
+  "lesson": "zds-07",
+  "stations": [
+    {
+      "n": 1,
+      "problem": "糜爛 소리 고리 없음 · 心移熱於小腸 · 脈數 물건 없음 · 원자 5",
+      "target": "心火·舌尖紅·糜爛",
+      "new_objects": [],
+      "say_add": "임금의 혀끝은 붉고 헌 자리가 짓물렀다. 설첨홍과 구설생창·미란은 이 칸의 심화 단서다.",
+      "score25": 16,
+      "score_parts25": [
+        2,
+        1,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "n": 7,
+      "problem": "黃連阿膠湯 소리 고리 없음 · 黃連 사전(쓴맛 노란 연꽃) 안 씀",
+      "target": "黃連阿膠湯",
+      "new_objects": [
+        {
+          "thing": "쓴맛 노란 연꽃",
+          "word": "쓴맛 노란 연꽃",
+          "reading": "황련",
+          "steps": 2,
+          "place_box": [
+            2045,
+            1055,
+            650,
+            435
+          ],
+          "action": "임금 침대 앞 노란 닭발 모양 뿌리의 끝에만 노란 연꽃 한 송이가 핀다. 꽃 중앙이 쓴맛에 입을 오므린 표정을 짓게 한다. 갈색 아교는 따로 둔다."
+        }
+      ],
+      "say_add": "뜬눈의 임금 곁에서 쓴맛에 얼굴을 찡그린 노란 연꽃이 아교 옆에 핀다. 심신불교의 황련아교탕이다.",
+      "score25": 21,
+      "score_parts25": [
+        4,
+        4,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    }
+  ],
+  "zone_edits": [
+    {
+      "station": 1,
+      "box": [
+        190,
+        35,
+        860,
+        455
+      ],
+      "keep": "금관 임금·헌데와 작은 진붉은 소변 잔, 옆 초록 장군",
+      "add": [],
+      "gemini_ko": "기존 혀끝의 홍색만 집중시키고 붉은 가장자리 안에 살짝 헐어 문드러진 표면을 구별되게 채색한다. 반점 수나 병변을 늘리지 않는다. 다음 요소를 보존한다. 금관 임금·헌데와 작은 진붉은 소변 잔, 옆 초록 장군. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Concentrate the existing red tint at the tongue tip and distinguish its softened, eroded surface within the same sore margin. Add no extra lesions. Keep the crowned king, the small dark-red urine cup and the neighboring general. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 7,
+      "box": [
+        2045,
+        1055,
+        650,
+        435
+      ],
+      "keep": "아교의 갈색 층, 옆 칸 돌벽·불과 물, 임금의 뜬눈",
+      "add": [
+        "쓴맛 노란 연꽃"
+      ],
+      "gemini_ko": "임금 침대 앞 노란 닭발 모양 뿌리의 끝에만 노란 연꽃 한 송이가 핀다. 꽃 중앙이 쓴맛에 입을 오므린 표정을 짓게 한다. 갈색 아교는 따로 둔다. 다음 요소를 보존한다. 아교의 갈색 층, 옆 칸 돌벽·불과 물, 임금의 뜬눈. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Let one yellow lotus bloom from the tip of the existing claw-like yellow root in front of the awake king. Curl the flower’s mouth into a bitter grimace. Leave the stacked brown gelatin separate; preserve the wall, fire and water. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    }
+  ],
+  "scene_score100": 88,
+  "to_user": [],
+  "needs_check": [],
+  "coverage_notes": [
+    "#1 미란이라는 음은 헌데에서 저절로 나오지 않는다. 심이열어소장·맥삭은 이 좁은 혀 구역에 추가하지 않고 사실 칸에 남긴다.",
+    "#7 黃連阿膠湯을(를) 해당 위치에서 회상하도록 수정한다."
+  ]
+}

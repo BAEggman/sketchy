@@ -1,0 +1,120 @@
+{
+  "lesson": "hp-07",
+  "stations": [
+    {
+      "n": 1,
+      "problem": "원자 5. 四君子 동음어는 훌륭. 白朮은 소리·가족 고리 없음, 茯苓·甘草는 사전을 안 씀, 補氣 물건 없음",
+      "target": "四君子湯·茯苓",
+      "new_objects": [
+        {
+          "thing": "복령 모양 볼링공",
+          "word": "볼링공",
+          "reading": "복령",
+          "steps": 1,
+          "place_box": [
+            144,
+            706,
+            548,
+            389
+          ],
+          "action": "병풍 앞 탁자의 둥근 흰 복령 표면에 볼링공처럼 손가락을 넣는 세 구멍을 내되 크기와 위치를 바꾸지 않는다. 인삼과 다른 뿌리는 원래대로다."
+        }
+      ],
+      "say_add": "사군자 병풍 앞 흰 복령 덩이가 볼링공처럼 생겼다. 인삼·백출·복령·감초가 사군자탕이다.",
+      "score25": 21,
+      "score_parts25": [
+        4,
+        4,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "n": 2,
+      "problem": "원자 4. 當歸·川芎은 보존 '당나귀 귀부인'·'천사 궁수'를 안 쓰고 색·모양만",
+      "target": "四物湯·當歸·川芎",
+      "new_objects": [
+        {
+          "thing": "당나귀 귀부인",
+          "word": "당나귀 귀부인",
+          "reading": "당귀",
+          "steps": 2,
+          "place_box": [
+            670,
+            822,
+            368,
+            238
+          ],
+          "action": "오른쪽 위 갈라진 당귀 뿌리에 드레스 입은 당나귀 귀부인 인형을 맞붙인다. 오른쪽 아래 천궁 덩이에는 날개 달고 활을 든 천사 궁수 인형을 붙인다. 원약이 각 인형 발치에서 보이고 왼쪽 두 칸은 건드리지 않는다."
+        },
+        {
+          "thing": "천사 궁수",
+          "word": "천사 궁수",
+          "reading": "천궁",
+          "steps": 2,
+          "place_box": [
+            670,
+            822,
+            368,
+            238
+          ],
+          "action": "오른쪽 위 갈라진 당귀 뿌리에 드레스 입은 당나귀 귀부인 인형을 맞붙인다. 오른쪽 아래 천궁 덩이에는 날개 달고 활을 든 천사 궁수 인형을 붙인다. 원약이 각 인형 발치에서 보이고 왼쪽 두 칸은 건드리지 않는다."
+        }
+      ],
+      "say_add": "당귀 칸의 당나귀 귀부인, 천궁 칸의 천사 궁수다. 숙지황·당귀·백작·천궁의 네 자리를 그대로 따라간다.",
+      "score25": 21,
+      "score_parts25": [
+        4,
+        4,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    }
+  ],
+  "zone_edits": [
+    {
+      "station": 1,
+      "box": [
+        144,
+        706,
+        548,
+        389
+      ],
+      "keep": "사군자 네 폭·인삼과 백출·감초, 모든 약 위치",
+      "add": [
+        "복령 모양 볼링공"
+      ],
+      "gemini_ko": "병풍 앞 탁자의 둥근 흰 복령 표면에 볼링공처럼 손가락을 넣는 세 구멍을 내되 크기와 위치를 바꾸지 않는다. 인삼과 다른 뿌리는 원래대로다. 다음 요소를 보존한다. 사군자 네 폭·인삼과 백출·감초, 모든 약 위치. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Carve three finger sockets into the existing round white Poria lump so it reads as a bowling ball. Preserve its size and location, the four-panel screen, the ginseng and all other herbs. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 2,
+      "box": [
+        670,
+        822,
+        368,
+        238
+      ],
+      "keep": "검은 쟁반 네 칸, 왼쪽 위 숙지황과 왼쪽 아래 백작",
+      "add": [
+        "당나귀 귀부인",
+        "천사 궁수"
+      ],
+      "gemini_ko": "오른쪽 위 갈라진 당귀 뿌리에 드레스 입은 당나귀 귀부인 인형을 맞붙인다. 오른쪽 아래 천궁 덩이에는 날개 달고 활을 든 천사 궁수 인형을 붙인다. 원약이 각 인형 발치에서 보이고 왼쪽 두 칸은 건드리지 않는다. 다음 요소를 보존한다. 검은 쟁반 네 칸, 왼쪽 위 숙지황과 왼쪽 아래 백작. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "On the divided black tray fit a single donkey-headed, gown-wearing lady against the top-right branching root, and a single winged angel archer against the bottom-right rhizome. Keep the real herbs visible at their feet and both left compartments unchanged. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    }
+  ],
+  "scene_score100": 91,
+  "to_user": [],
+  "needs_check": [],
+  "coverage_notes": [
+    "#1 복령은 복구한다. 사군자 네 약의 이름을 지키며 같은 작은 탁자에 추가 약장·가족 소품·보기를 뜻하는 물체까지 겹치지 않는다. 백출과 감초의 약명은 낭독에서 확인한다.",
+    "#2 四物湯·當歸·川芎을(를) 해당 위치에서 회상하도록 수정한다."
+  ]
+}

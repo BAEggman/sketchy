@@ -1,0 +1,106 @@
+{
+  "lesson": "hp-16",
+  "stations": [
+    {
+      "n": 5,
+      "problem": "通脈四逆湯 소리 고리 없음 · 附子 사전(부자 도련님) 안 씀 · 원자 5",
+      "target": "熱因熱用·附子",
+      "new_objects": [
+        {
+          "thing": "비단옷 부자 도련님",
+          "word": "부자",
+          "reading": "부자",
+          "steps": 0,
+          "place_box": [
+            1453,
+            538,
+            208,
+            575
+          ],
+          "action": "검은 뿌리는 국그릇 앞 원래 자리에 둔다. 가느다란 탁자 위에 손바닥만 한 비단옷 부자 도련님이 뿌리를 한 손으로 받든다."
+        }
+      ],
+      "say_add": "뜨거운 그릇의 부자 도련님은 검은 뿌리 부자를 든다. 겉으로만 열증처럼 보이는 가열에 따뜻한 성질의 약을 쓰는 열인열용, 통맥사역탕이다.",
+      "score25": 24,
+      "score_parts25": [
+        6,
+        5,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "n": 7,
+      "problem": "承氣湯 소리 고리 없음 · 大黃 사전(대왕 황소) 안 씀 · 下法 물건 없음",
+      "target": "寒因寒用·大黃·下法",
+      "new_objects": [
+        {
+          "thing": "대왕 황소 손잡이",
+          "word": "대왕 황소",
+          "reading": "대황",
+          "steps": 2,
+          "place_box": [
+            1849,
+            682,
+            197,
+            431
+          ],
+          "action": "얼음 그릇 손잡이를 왕관을 쓴 황소 머리로 바꾼다. 황소가 붉은 줄기를 가볍게 물고 아래로 끌어내리는 자세로 둔다. 얼음과 잎은 가리지 않는다."
+        }
+      ],
+      "say_add": "얼음 그릇의 대왕 황소가 대황 줄기 끝을 아래로 끌어내린다. 겉으로만 한증처럼 보이는 가한에 찬 성질의 약을 쓰는 한인한용, 승기탕의 하법이다.",
+      "score25": 21,
+      "score_parts25": [
+        4,
+        4,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    }
+  ],
+  "zone_edits": [
+    {
+      "station": 5,
+      "box": [
+        1453,
+        538,
+        208,
+        575
+      ],
+      "keep": "셋째 탁자의 뜨거운 국·김·검은 뿌리, 옆 자리",
+      "add": [
+        "비단옷 부자 도련님"
+      ],
+      "gemini_ko": "검은 뿌리는 국그릇 앞 원래 자리에 둔다. 가느다란 탁자 위에 손바닥만 한 비단옷 부자 도련님이 뿌리를 한 손으로 받든다. 다음 요소를 보존한다. 셋째 탁자의 뜨거운 국·김·검은 뿌리, 옆 자리. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Keep the dark root next to the steaming bowl on the third narrow table. Add a palm-sized wealthy young master in silk, supporting the root with one hand. Preserve the steam, food and neighboring table. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 7,
+      "box": [
+        1849,
+        682,
+        197,
+        431
+      ],
+      "keep": "끝의 얼음 그릇·붉은 줄기·초록 잎",
+      "add": [
+        "대왕 황소 손잡이"
+      ],
+      "gemini_ko": "얼음 그릇 손잡이를 왕관을 쓴 황소 머리로 바꾼다. 황소가 붉은 줄기를 가볍게 물고 아래로 끌어내리는 자세로 둔다. 얼음과 잎은 가리지 않는다. 다음 요소를 보존한다. 끝의 얼음 그릇·붉은 줄기·초록 잎. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Replace only the ice bowl’s handle with a crowned yellow ox head. Give it a gentle downward tug on the original red stalk held in its mouth. Preserve the ice, green leaves and opposite hot bowl. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    }
+  ],
+  "scene_score100": 93,
+  "to_user": [],
+  "needs_check": [],
+  "coverage_notes": [
+    "#5 통맥사역탕의 전체 이름 고리는 좁은 뜨거운 탁자에 별도로 배치하지 않았다.",
+    "#7 승기탕 이름의 승기 자체는 얼음과 하강으로 자동 복원되지 않아 위 낭독에서 직접 확인한다."
+  ]
+}

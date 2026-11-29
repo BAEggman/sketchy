@@ -1,0 +1,90 @@
+{
+  "lesson": "hp-12",
+  "stations": [
+    {
+      "n": 1,
+      "problem": "瘰癧 소리 고리 없음 · 痰核 물건 없음 · 원자 6",
+      "target": "有形之痰·痰核",
+      "new_objects": [
+        {
+          "thing": "단단한 과일 핵",
+          "word": "과일 핵",
+          "reading": "핵",
+          "steps": 0,
+          "place_box": [
+            55,
+            45,
+            560,
+            565
+          ],
+          "action": "왼쪽 걸쭉한 점액 표면 안에 갈라진 겉돌기가 선명한 한 개의 딱딱한 과일 핵을 돋을새김처럼 넣어 덩이가 잡히게 한다. 다른 탱크와 아래 목 장면은 손대지 않는다."
+        }
+      ],
+      "say_add": "걸쭉한 담에 든 단단한 과일 핵으로, 만져지는 담핵을 떠올린다.",
+      "score25": 20,
+      "score_parts25": [
+        4,
+        4,
+        4,
+        3,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "n": 3,
+      "problem": "瘀(안 보임) 소리 고리 없음 — 색과 모습만",
+      "target": "瘀血·離經之血",
+      "new_objects": [],
+      "say_add": "검보라 피가 관 안에서는 막혀 있고, 갈라진 틈 밖에도 고여 있다. 경맥을 벗어난 피도 어혈이다.",
+      "score25": 16,
+      "score_parts25": [
+        2,
+        1,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    }
+  ],
+  "zone_edits": [
+    {
+      "station": 1,
+      "box": [
+        55,
+        45,
+        560,
+        565
+      ],
+      "keep": "옅은 파란 맑은 물 탱크와 아래 안개, 황갈색 담의 색",
+      "add": [
+        "단단한 과일 핵"
+      ],
+      "gemini_ko": "왼쪽 걸쭉한 점액 표면 안에 갈라진 겉돌기가 선명한 한 개의 딱딱한 과일 핵을 돋을새김처럼 넣어 덩이가 잡히게 한다. 다른 탱크와 아래 목 장면은 손대지 않는다. 다음 요소를 보존한다. 옅은 파란 맑은 물 탱크와 아래 안개, 황갈색 담의 색. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Embed one hard ridged fruit pit in the surface of the thick yellow-brown mucus. Keep the clear tank separate and leave the mist and lower neck scene intact. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 3,
+      "box": [
+        1500,
+        930,
+        560,
+        595
+      ],
+      "keep": "검보라 관과 피, 바닥 웅덩이",
+      "add": [],
+      "gemini_ko": "갈라진 관벽 안쪽에는 검보라 응어리를 남기고, 같은 틈에서 나온 한 줄기 피가 관 밖 바닥 웅덩이로 끊김 없이 이어지게 한다. 다음 요소를 보존한다. 검보라 관과 피, 바닥 웅덩이. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Expose the dark clot on the inside of the cracked pipe wall. Show a continuous narrow stream from that same crack to the existing exterior puddle. Preserve the dark purple color and pipe structure. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    }
+  ],
+  "scene_score100": 88,
+  "to_user": [],
+  "needs_check": [],
+  "coverage_notes": [
+    "#1 나력은 목 장면의 기존 단서와 별개다. 과일 핵 하나로 나력의 소리까지 복원한다고 보지 않는다.",
+    "#3 관 안팎의 형태는 살렸지만 瘀의 음 자체는 추가 사물로 채우지 않았다. 어망을 그리면 그물이 원인처럼 보인다."
+  ]
+}

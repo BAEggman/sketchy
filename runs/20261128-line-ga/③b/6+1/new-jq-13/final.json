@@ -1,0 +1,150 @@
+{
+  "lesson": "new-jq-13",
+  "stations": [
+    {
+      "n": 2,
+      "problem": "魂(혼)은 글자 구성(구름+귀신)으로만 — 소리·훈 고리 없음. 글자 모양 고리는 쓰지 않는 원칙(부록 A 29)과 부딪힘.",
+      "target": "隨神往來者謂之魂",
+      "new_objects": [
+        {
+          "thing": "구름 귀신의 혼불 꼬리",
+          "word": "혼불",
+          "reading": "혼",
+          "steps": 1,
+          "place_box": [
+            1084,
+            248,
+            202,
+            182
+          ],
+          "action": "구름 귀신의 뒤쪽 윤곽은 꼬리를 끄는 푸른 혼불처럼 흐르게 하되 앞쪽 얼굴과 손을 남긴다. 앞쪽 등불과는 배경 한 뼘을 비워 뒤따름을 보인다."
+        }
+      ],
+      "say_add": "등불 든 사람 뒤로 혼불이 따라간다. 신을 따라 왕래하는 것은 혼이다.",
+      "score25": 22,
+      "score_parts25": [
+        5,
+        4,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "n": 3,
+      "problem": "魄(백)도 글자 구성(흰+귀신)으로만. 魂과 魄이 같은 귀신 꼴의 색 차이로 갈림 — 함정 쌍의 변별이 약함.",
+      "target": "並精而出入者謂之魄",
+      "new_objects": [
+        {
+          "thing": "보자기 귀신의 백팩 끈",
+          "word": "백팩",
+          "reading": "백",
+          "steps": 1,
+          "place_box": [
+            221,
+            702,
+            463,
+            367
+          ],
+          "action": "흰 보자기 귀신의 양옆을 백팩의 넓은 어깨끈처럼 만들어 사람 등에 놓인 기존 쌀자루 양쪽을 감싸게 한다. 귀신과 쌀이 같은 문턱을 동시에 넘는다."
+        }
+      ],
+      "say_add": "아래 방의 흰 귀신이 백팩 끈처럼 쌀자루를 붙들고 함께 문턱을 넘는다. 정과 함께 출입하는 것은 백이다.",
+      "score25": 22,
+      "score_parts25": [
+        5,
+        4,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "problem": "원자 다섯이 한 정거장. 意·志는 14번에서 따로 다뤄지므로 겹침. 意·志 소리 고리 없음.",
+      "target": "神氣之輔弼·精氣之匡佐",
+      "new_objects": [],
+      "say_add": "혼은 뒤에서 등불 든 사람을 받쳐 신기를 보필하고, 백은 아래에서 쌀자루를 함께 들어 정기를 돕는다.",
+      "score25": 16,
+      "score_parts25": [
+        2,
+        1,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    }
+  ],
+  "zone_edits": [
+    {
+      "station": 2,
+      "box": [
+        1084,
+        248,
+        202,
+        182
+      ],
+      "keep": "구름 귀신의 얼굴과 동작, 앞 사람의 등불",
+      "add": [
+        "구름 귀신의 혼불 꼬리"
+      ],
+      "gemini_ko": "구름 귀신의 뒤쪽 윤곽은 꼬리를 끄는 푸른 혼불처럼 흐르게 하되 앞쪽 얼굴과 손을 남긴다. 앞쪽 등불과는 배경 한 뼘을 비워 뒤따름을 보인다. 다음 요소를 보존한다. 구름 귀신의 얼굴과 동작, 앞 사람의 등불. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Shape the rear outline of the cloud ghost into a trailing blue spirit flame while keeping its face and hands. Leave a clear gap between the ghost and the man’s existing lantern so it visibly follows. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 3,
+      "box": [
+        221,
+        702,
+        463,
+        367
+      ],
+      "keep": "흰 쌀이 보이는 자루 입구, 기존 귀신 얼굴, 문턱",
+      "add": [
+        "보자기 귀신의 백팩 끈"
+      ],
+      "gemini_ko": "흰 보자기 귀신의 양옆을 백팩의 넓은 어깨끈처럼 만들어 사람 등에 놓인 기존 쌀자루 양쪽을 감싸게 한다. 귀신과 쌀이 같은 문턱을 동시에 넘는다. 다음 요소를 보존한다. 흰 쌀이 보이는 자루 입구, 기존 귀신 얼굴, 문턱. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Shape both edges of the existing white cloth ghost as broad backpack straps around the original rice sack on the man’s back. Keep its face, the exposed white rice and the threshold. Ghost and rice cross together. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 4,
+      "box": [
+        1084,
+        248,
+        202,
+        182
+      ],
+      "keep": "혼불 꼬리·앞쪽 등불, 구름 귀신의 얼굴",
+      "add": [],
+      "gemini_ko": "윗방 혼의 기존 두 손은 등불을 들고 가는 남자의 팔꿈치를 뒤에서 받치게 한다. 혼이 등불 자체를 빼앗지 않게 한다. 다음 요소를 보존한다. 혼불 꼬리·앞쪽 등불, 구름 귀신의 얼굴. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Have the upper spirit’s existing hands brace the lantern-bearer’s elbow from behind without grasping or taking the lantern. Keep its trailing flame and visible face. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 4,
+      "box": [
+        421,
+        781,
+        254,
+        225
+      ],
+      "keep": "흰 귀신 얼굴, 드러난 쌀, 백팩 끈",
+      "add": [],
+      "gemini_ko": "아랫방 흰 귀신은 한 손을 자루 아래로 돌려 실제 무게를 받치게 한다. 등불을 좇는 윗방의 방향과 구분한다. 다음 요소를 보존한다. 흰 귀신 얼굴, 드러난 쌀, 백팩 끈. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Curl one existing hand of the white ghost under the bottom of the rice sack so it visibly bears the load. Keep the open rice, ghost face and backpack straps; distinguish this lift from following above. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    }
+  ],
+  "scene_score100": 90,
+  "to_user": [],
+  "needs_check": [],
+  "coverage_notes": [
+    "#4 의의 기억불망과 지의 전의불이는 기존 농부 손가락 실과 장사의 한 과녁을 보존한다. 신기 보필과 정기 광좌의 두 동작 외에 신·의·지 독음을 여기에 더 붙이지 않는다.",
+    "#2 隨神往來者謂之魂을(를) 해당 위치에서 회상하도록 수정한다.",
+    "#3 並精而出入者謂之魄을(를) 해당 위치에서 회상하도록 수정한다."
+  ]
+}

@@ -202,7 +202,7 @@
    "②": "끝(2026-11-28) — 사용자 PR 병합 대기",
    "③a": "끝(2026-11-28) — 사용자 올림(PR 병합) 대기",
    "③b": "끝(2026-11-29) — 사용자 PR 병합 대기",
-   "④a": "대기",
+   "④a": "끝(2026-11-29) — 사용자 PR 병합 대기",
    "④b": "대기",
    "⑤": "대기",
    "⑥": "대기"
@@ -269,6 +269,17 @@
    "recordings_restamped": 6,
    "record": "runs/20261128-line-ga/③b/README.md · 점검.md · changes.jsonl · readers_A.md · readers_B.md · 6+1/ · gemini/",
    "tests": "hub_p1_test 40/41(실패 1 = hist-11 반복, 고치기 전과 같음) · site_check 통과 · build 경고 4(전과 같음)",
+   "user_checked": false,
+   "listening_checked": false
+  },
+  "④a": {
+   "lessons_redrawn": 4,
+   "lessons": ["yyox-11", "new-uk-08", "new-jq-14", "zds-15"],
+   "stations": 47,
+   "retired": "src/lessons/_retired/<과>_v1.json · images/_retired/<과>_v1/",
+   "recordings_pending": 11,
+   "record": "runs/20261128-line-ga/④a/README.md · <과>/(p1..p6 · six · judge · final) · readers_A.md · readers_B.md",
+   "tests": "hub_p1_test 40/41(실패 1 = hist-11 반복, 전과 같음) · site_check 통과 · build 경고 4(전과 같음)",
    "user_checked": false,
    "listening_checked": false
   }

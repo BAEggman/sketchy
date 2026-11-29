@@ -202,8 +202,8 @@
    "②": "끝(2026-11-28) — 사용자 PR 병합 대기",
    "③a": "끝(2026-11-28) — 사용자 올림(PR 병합) 대기",
    "③b": "끝(2026-11-29) — 사용자 PR 병합 대기",
-   "④a": "끝(2026-11-29) — 사용자 PR 병합 대기",
-   "④b": "대기",
+   "④a": "끝(2026-11-29) — PR #5 병합됨",
+   "④b": "끝(2026-11-29) — 사용자 PR 병합 대기",
    "⑤": "대기",
    "⑥": "대기"
   },
@@ -280,6 +280,17 @@
    "recordings_pending": 11,
    "record": "runs/20261128-line-ga/④a/README.md · <과>/(p1..p6 · six · judge · final) · readers_A.md · readers_B.md",
    "tests": "hub_p1_test 40/41(실패 1 = hist-11 반복, 전과 같음) · site_check 통과 · build 경고 4(전과 같음)",
+   "user_checked": false,
+   "listening_checked": false
+  },
+  "④b": {
+   "lessons_redrawn": 3,
+   "lessons": ["zds-14", "new-etc-01", "zds-06"],
+   "stations": 40,
+   "retired": "src/lessons/_retired/<과>_v1.json · images/_retired/<과>_v1/",
+   "recordings_pending": 0,
+   "record": "runs/20261128-line-ga/④b/README.md · <과>/(brief · p1..p6 · six · judge · final · spec_v2) · readers_A.md · readers_B.md",
+   "tests": "site_check 통과 · build 경고 4(전과 같음) · hub_p1_test 못 돌림(이 세션에서 로컬 서버 띄우기가 막힘)",
    "user_checked": false,
    "listening_checked": false
   }

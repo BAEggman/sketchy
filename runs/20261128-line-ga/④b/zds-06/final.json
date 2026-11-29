@@ -1,0 +1,229 @@
+{
+ "lesson": "zds-06",
+ "title": "藏象 원문 대조 — 五臟 陰陽 배속 · 新校正 · 편마다 갈리는 開竅 · 倉廩之本 · 所藏",
+ "place": "출판사 교정실의 단면 — 햇빛 다락 · 그늘진 아래층 · 맨 아래 곳간",
+ "layout": "세 층 단면. 위층(위 1/3): 왼쪽 횃불 임금 + 곁의 귀 금 궤짝(#1 · #6) · 오른쪽 초승달 양산 노인(#1 · #5). 가운데 세로: 계단참의 잿빛 돌 흉상 — 혀는 왼쪽 위 임금 뺨으로, 귀는 오른쪽 아래 대머리 쪽으로(#6 · #7). 아래층(가운데 1/3): 왼쪽 파김치 걸친 초록 장군 + 등불(#2 · #10) · 가운데 왼쪽 책상의 교정기 교정자 + 얼음덩이 책(#4) · 오른쪽 보름달 우산 대머리 + 봉지 장롱 + 발치의 구멍 둘 금 궤짝(#2 · #5 · #7 · #11). 곳간(아래 1/3): 가운데 노란 농부(#3)를 낀 여섯 일꾼 한 줄(#8). 오른쪽 끝: 바닥에서 지붕까지 마디 여섯 대나무 깃대(#9).",
+ "stations": [
+  {
+   "n": 0,
+   "kind": "frame",
+   "obj": "출판사 교정실의 단면 — 햇빛 드는 다락(위층) · 그늘진 아래층 · 맨 아래 곳간, 가운데를 잇는 계단, 오른쪽 끝을 꿰뚫는 마디 여섯 대나무 깃대",
+   "fact": "藏象 원문 대조 — 五臟 陰陽 배속 · 판본 교정 · 편마다 갈리는 開竅 · 倉廩之本 · 所藏",
+   "hook": "교정실 = 판본을 바로잡는 곳 · 위층 햇빛 = 陽分 · 아래층 그늘 = 陰分 · 곳간 = 倉廩 · 돌 흉상 = 陰陽應象大論 · 금 궤짝 = 金匱眞言論"
+  },
+  {
+   "n": 1,
+   "obj": "위층 햇빛 속 — 횃불을 높이 든 붉은 용포 임금(작은 금관) · 흰 양산 그늘 아래 흰 도포 흰 수염 노인",
+   "fact": "心 陽中之陽 · 肺 陽中之陰",
+   "hook": "햇빛 위층 = 陽中 → 손에 든 불(횃불) = 之陽 → 心 陽中之陽 / 받쳐 든 그늘(양산) = 之陰 → 肺 陽中之陰 (예약표 350)",
+   "target": "陽中之陽(心) · 陽中之陰(肺)"
+  },
+  {
+   "n": 2,
+   "obj": "아래층 그늘 속 — 등불 든 초록 갑옷 장군 · 검은 우산을 어깨에 건 검은 옷 대머리 장사",
+   "fact": "肝 陰中之陽 · 腎 陰中之陰",
+   "hook": "그늘 아래층 = 陰中 → 등불 = 之陽 → 肝 陰中之陽 / 검은 우산 그늘 = 之陰 → 腎 陰中之陰 (예약표 350)",
+   "target": "陰中之陽(肝) · 陰中之陰(腎)"
+  },
+  {
+   "n": 3,
+   "obj": "맨 아래 곳간 한가운데 노란 옷 농부(밀짚모자)",
+   "fact": "脾 至陰",
+   "hook": "맨 아래(이를 至 — 끝까지 내려감) 곳간 = 至陰 → 脾 (예약표 350)",
+   "target": "至陰(지음)"
+  },
+  {
+   "n": 4,
+   "obj": "아래층 가운데 책상 — 동그란 안경에 반짝이는 새 치아 교정기를 드러내고 웃는 교정자가, 고드름 달린 큰 얼음덩이에 얼어붙은 낡은 책의 줄을 붉은 펜으로 지우고 고쳐 씀",
+   "fact": "新校正(王冰本을 바로잡음)",
+   "hook": "새 교정기 낀 교정자 → 「새 교정」 → 신교정 → 新校正(예약표 351 붉은 펜 · 교정 공용 동작) / 고드름 큰 얼음 → 王(큰) + 冰(얼음) → 왕빙 → 王冰本(hist-03)",
+   "target": "新校正(신교정) · 王冰(왕빙)"
+  },
+  {
+   "n": 5,
+   "obj": "노인의 흰 양산 덮개에 은빛 초승달 · 대머리의 검은 우산 덮개에 둥근 보름달",
+   "fact": "肺는 陽分 안이라 少陰 · 腎은 陰分 안이라 太陰",
+   "hook": "그늘 물건(之陰)에 얹은 六經 도장(new-gr-06) — 초승달 = 少陰 → 肺 / 보름달 = 太陰 → 腎. 작은 달은 위층(陽分) 노인, 큰 달은 아래층(陰分) 대머리",
+   "target": "肺 少陰 · 腎 太陰"
+  },
+  {
+   "n": 6,
+   "obj": "가운데 계단참의 큰 잿빛 돌 흉상(가슴에 두 색 소용돌이 무늬)이 긴 혀를 쭉 뻗어 위층 임금의 뺨을 핥음 · 임금의 다른 손은 곁의 금테 금 궤짝 뚜껑의 큰 귀 부조에 얹힘",
+   "fact": "心의 竅 — 陰陽應象大論 舌 ↔ 金匱眞言論 耳 (心寄竅於耳는 新校正 주)",
+   "hook": "태극(음양) 무늬 흉상 → 「음양 흉상」 → 음양응상 → 陰陽應象大論, 큰 흉상 = 大 · 그 혀 = 舌 / 금 궤짝 → 금궤 → 金匱眞言論, 뚜껑의 귀 = 耳. 돌 = 應象 · 금 = 眞言",
+   "target": "陰陽應象大論(음양응상대론) · 金匱眞言論(금궤진언론)"
+  },
+  {
+   "n": 7,
+   "obj": "같은 돌 흉상의 아래로 늘어진 큰 귀에 아래층 대머리가 제 귀를 대고 엿들음 · 대머리 발치의 금테 금 궤짝 뚜껑엔 둥근 구멍 둘",
+   "fact": "腎의 竅 — 陰陽應象大論 耳 ↔ 金匱眞言論 二陰(앞뒤 두 구멍)",
+   "hook": "음양 흉상(應象)의 귀 → 腎 耳 / 금 궤짝(金匱 → 眞言) 뚜껑의 구멍 둘 → 二陰. 임금 = 돌 혀 · 금 귀, 대머리 = 돌 귀 · 금 구멍 둘",
+   "target": "陰陽應象大論 · 金匱眞言論"
+  },
+  {
+   "n": 8,
+   "obj": "맨 아래 곳간 문 앞 여섯이 가슴을 쭉 펴고 늠름하게 한 줄로 섬 — 노란 옷 농부 · 국자 든 노란 앞치마 요리사 · 관 청소솔 든 흰 작업복 일꾼 · 체 든 붉은 앞치마 일꾼 · 삽 멘 주황 옷 일꾼 · 물지게 진 검은 옷 일꾼",
+   "fact": "倉廩之本 = 脾·胃·大腸·小腸·三焦·膀胱 — 營之居 · 名曰器",
+   "hook": "창고(창) 앞 늠름(늠) → 「창늠」 → 창름(소리 [창늠]) → 倉廩之本 / 저마다 든 연장 · 통 = 그릇(器) → 名曰器. 여섯 = 0-4 정본 인물",
+   "target": "倉廩之本(창름지본)"
+  },
+  {
+   "n": 9,
+   "obj": "오른쪽 끝 곳간 바닥에서 다락 천장까지 꿰뚫고 선 마디 여섯 대나무 깃대",
+   "fact": "六節藏象論 五本 — 心 生 · 肺 氣 / 所藏 神·魄·魂·精·營",
+   "hook": "마디(節) 여섯(六) → 六節 → 六節藏象論(new-zj-01 같은 뜻) · 生 · 氣 · 所藏 다섯은 사실 칸과 낭독으로",
+   "target": "六節藏象論(육절장상론)"
+  },
+  {
+   "n": 10,
+   "obj": "아래층 왼쪽 — 초록 갑옷 장군이 벽에 기대 축 늘어져 주저앉고, 어깨에 붉은 양념 파김치 한 묶음이 목도리처럼 걸침(등불은 한 손에 겨우 듦)",
+   "fact": "六節藏象論 五本 — 肝 罷極",
+   "hook": "파김치가 된 장군 → 파(김치) + 「파김치가 되다」= 지쳐 다함 → 파극 → 罷極之本 → 肝(초록 장군). 巴戟天의 파란 번개창 하늘장군과 다름 — 초록 · 창 없음",
+   "target": "罷極(파극)"
+  },
+  {
+   "n": 11,
+   "obj": "아래층 오른쪽 — 대머리가 꽁꽁 묶은 검은 비닐 봉지를 나무 장롱 안에 밀어 넣고 장롱 문을 닫음",
+   "fact": "六節藏象論 五本 — 腎 封藏",
+   "hook": "봉지(봉) + 장롱(장) → 봉장 → 封藏之本 → 腎(대머리) · 봉해 갈무리하는 동작 그대로",
+   "target": "封藏(봉장)"
+  },
+  {
+   "n": 12,
+   "kind": "review",
+   "obj": "교정실 한 바퀴 — 위층 횃불 임금 · 초승달 양산 노인 / 아래층 등불 장군 · 보름달 우산 대머리와 교정자 · 돌 흉상의 혀와 귀 · 금 궤짝 둘(귀 · 구멍 둘) · 곳간 여섯",
+   "fact": "陽中之陽 心 · 陽中之陰 肺 · 陰中之陽 肝 · 陰中之陰 腎 · 至陰 脾 / 金匱 心耳·腎二陰",
+   "hook": "횃불 · 양산 / 등불 · 검은 우산 · 곳간 / 교정기 · 얼음 / 돌 흉상(應象) 혀 · 귀 ↔ 금 궤짝(眞言) 귀 · 구멍 둘 / 창고 늠름 / 파김치 · 봉지 장롱"
+  }
+ ],
+ "dictionary": [
+  {
+   "target": "新校正",
+   "reading": "신교정",
+   "cue": "반짝이는 새 치아 교정기를 드러낸 붉은 펜 교정자",
+   "decode": "새(新) + 교정 → 신교정",
+   "type": "포함",
+   "carriers": [
+    "교정자",
+    "새 교정기",
+    "붉은 펜"
+   ],
+   "score": 23,
+   "from": "p1 · p2 · p3 (+351 보존)"
+  },
+  {
+   "target": "王冰",
+   "reading": "왕빙",
+   "cue": "고드름 달린 큰 얼음덩이에 얼어붙은 낡은 책",
+   "decode": "王(큰) + 冰(얼음) → 王冰本",
+   "type": "뜻",
+   "carriers": [
+    "큰 얼음덩이",
+    "고드름"
+   ],
+   "score": 15,
+   "from": "hist-03 보존(전원)"
+  },
+  {
+   "target": "肺 少陰 · 腎 太陰(新校正)",
+   "reading": "소음 · 태음",
+   "cue": "양산 덮개의 초승달 · 검은 우산 덮개의 보름달",
+   "decode": "六經 도장: 초승달 = 少陰 · 보름달 = 太陰",
+   "type": "뜻",
+   "carriers": [
+    "초승달",
+    "보름달"
+   ],
+   "score": 13,
+   "from": "p1 · p2 · p5 · p6 (new-gr-06)"
+  },
+  {
+   "target": "陰陽應象大論",
+   "reading": "음양응상대론",
+   "cue": "두 색 소용돌이 무늬의 큰 잿빛 돌 흉상이 혀로 임금을 핥고 귀를 대머리에게 내줌",
+   "decode": "음양 흉상 → 음양응상 · 큰 = 大",
+   "type": "가까운",
+   "carriers": [
+    "흉상",
+    "태극(음양) 무늬"
+   ],
+   "score": 21,
+   "from": "p1 (+p4 동작)"
+  },
+  {
+   "target": "金匱眞言論",
+   "reading": "금궤진언론",
+   "cue": "뚜껑에 큰 귀(心) / 구멍 둘(腎)이 있는 금테 금 궤짝",
+   "decode": "금 궤짝 → 금궤 → 金匱眞言論",
+   "type": "포함",
+   "carriers": [
+    "금 궤짝"
+   ],
+   "score": 20,
+   "from": "yyox-05 · hist-01 보존(전원)"
+  },
+  {
+   "target": "倉廩之本",
+   "reading": "창름지본",
+   "cue": "곳간(창고) 문 앞에 늠름하게 가슴 편 여섯 일꾼",
+   "decode": "창고 + 늠름 → 창늠 = 倉廩[창늠]",
+   "type": "잇기",
+   "carriers": [
+    "창고(곳간)",
+    "늠름"
+   ],
+   "score": 21,
+   "from": "p1 · p3"
+  },
+  {
+   "target": "六節藏象論",
+   "reading": "육절장상론",
+   "cue": "마디 여섯 대나무 깃대",
+   "decode": "마디(節) 여섯(六) → 六節",
+   "type": "뜻",
+   "carriers": [
+    "마디 여섯 대나무 깃대"
+   ],
+   "score": 14,
+   "from": "new-zj-01 보존(p1~p4)"
+  },
+  {
+   "target": "罷極",
+   "reading": "파극",
+   "cue": "어깨에 파김치를 걸치고 파김치처럼 늘어진 초록 갑옷 장군",
+   "decode": "파김치(파) + 지쳐 다함 → 파극 → 罷極之本(肝)",
+   "type": "가까운",
+   "carriers": [
+    "파김치"
+   ],
+   "score": 20,
+   "from": "p1 · p2 · p3 · p4"
+  },
+  {
+   "target": "封藏",
+   "reading": "봉장",
+   "cue": "묶은 검은 비닐 봉지를 장롱에 넣고 문을 닫는 대머리",
+   "decode": "봉지 + 장롱 → 봉장 → 封藏之本(腎)",
+   "type": "잇기",
+   "carriers": [
+    "봉지",
+    "장롱"
+   ],
+   "score": 23,
+   "from": "p2"
+  }
+ ],
+ "prompt_en": "Bright detailed cartoon illustration, clean readable shapes, 16:9 wide cutaway cross-section of a three-level publishing house proofreading office. TOP LEVEL (upper third): a warm sunlit attic. Upper left: one king in a red dragon robe with a small gold crown holds a flaming torch high in his right hand; his left hand rests on the lid of a small gold-trimmed golden chest beside him whose lid has one large raised golden ear carved on it. Upper right: one old man with a long white beard in a white scholar robe stands under a white parasol; a silver crescent moon shape is painted on the parasol canopy. CENTER: an open wooden staircase runs down through the middle of the floor. On its landing stands one large grey stone bust of an ordinary man with short hair (no crown, not gold, not bronze) with a black-and-white swirl pattern carved only on its chest; the bust stretches a very long pink tongue up and to the left, licking the king's cheek, and one of its huge stone ears droops down to the right toward the lower floor. MIDDLE LEVEL (middle third): a dim shaded floor. Middle left: one general in green armor (no spear, no blue) slumps exhausted against the wall, barely holding a small glowing lantern, with a limp bundle of red chili-seasoned wilted green onion kimchi draped over his shoulders like a scarf. Middle center-left: at a wooden desk, one proofreader with round glasses grins widely showing shiny new metal dental braces, and with a red pen strikes and rewrites lines in an old book that is frozen inside a big block of ice with icicles hanging from it. Middle right: one bald strongman in black clothes, a black umbrella hooked over his shoulder with a round full moon painted on its canopy, presses his own ear against the stone bust's drooping ear as if eavesdropping, while with one hand he shoves a tightly knotted black plastic bag into a wooden wardrobe and pushes its door shut; at his feet sits a second small gold-trimmed golden chest whose lid has two round holes. BOTTOM LEVEL (lower third): an open storehouse cellar with big wooden doors and grain sacks. Exactly six workers stand in one row in heroic proud poses, chests puffed out: center a farmer in yellow clothes with a straw hat; a cook in a yellow apron holding a ladle; a worker in white overalls holding a long pipe-cleaning brush; a worker in a red apron holding a round sieve; a worker in orange clothes with a shovel on his shoulder; a worker in black clothes with hair and a cap carrying a shoulder yoke with two water buckets. FAR RIGHT EDGE: one tall bamboo pole with exactly six joints runs from the cellar floor up through all levels to the attic roof. Total people: exactly eleven (king, old man, general, proofreader, bald strongman, six cellar workers) plus one stone bust. Only the strongman is bald. Book pages show only wavy lines. No text, no letters, no numbers, no symbols anywhere in the image.",
+ "risks": [
+  "돌 흉상 혀 → 임금 · 귀 → 대머리 두 동작이 한 물건에 몰림 — 혀가 안 닿거나 귀가 안 늘어지면 가운데 구역 편집 한 번(흉상만).",
+  "흉상이 금색 · 청동으로 나오면 금 궤짝(眞言)과 섞인다 — 반드시 잿빛 돌로 고친다. 왕관 · 흑백 반반 몸(分化)이 붙으면 지운다.",
+  "치아 교정기가 작아 안 보일 수 있음 — 교정자 얼굴을 크게(정거장 상자 짧은 변 240px). 안 되면 교정자 구역 편집.",
+  "양산 초승달 · 우산 보름달이 무늬로만 읽힐 수 있음 — 안 읽히면 노인 손에 확성기(소음 = 少陰, zds-15와 같은 뜻)를 쥐여 보는 편집 하나를 후보로 둔다(腎 쪽은 과밀이라 헤드폰 넣지 않음).",
+  "巴戟天(파란 번개창 하늘장군)과 「파극 · 장군」이 겹침 — 肝 장군은 초록 갑옷 · 창 없음 · 파란색 금지. 파김치는 붉은 양념의 늘어진 쪽파(葱白의 흰 대파 줄기처럼 그리지 않음).",
+  "腎 대머리 덩어리 과밀(우산 · 흉상 귀 · 봉지 장롱 · 구멍 둘 궤짝) — 우산은 어깨에 걸치고, 궤짝은 발치. 뭉개지면 아래층 오른쪽 구역 편집(셋까지).",
+  "곳간 여섯의 수 · 정본 차림이 틀리기 쉬움 — 사람 수 세고 구역 편집. 膀胱 일꾼은 머리카락 · 모자(대머리는 腎만).",
+  "책 쪽 · 흉상 가슴 무늬에 글자 · 기호가 생기면 지운다(태극 소용돌이는 덱이 물건 무늬로 쓴 것만 허용).",
+  "所藏 神 · 魄 · 魂 · 精 · 營과 心 生 · 肺 氣는 그림 물건이 없다 — 사실 칸 · 낭독에 남긴다."
+ ],
+ "to_user": []
+}

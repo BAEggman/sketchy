@@ -1,0 +1,48 @@
+{"lesson":"zds-15",
+ "title":"六經 ② 三陰 — 太陰·少陰(寒化↔熱化)·厥陰 + 傳變(循經·越經·直中)",
+ "place":"밤의 한옥 안채 단면 — 왼쪽 마당 디딤돌 · 부엌(보름달) · 안방(초승달) · 맨 오른쪽 뒷방(검은 원)",
+ "layout":"왼쪽 1/4 = 달빛 마당: 아래쪽에 왼→오 디딤돌 여섯 줄, 그 위를 차례로 밟는 호루라기 순경(왼쪽 아래) · 가운데쯤 낮은 돌담을 훌쩍 넘어 돌 몇 개를 건너뛰는 남자(왼쪽 위). 둘째 1/4 = 부엌(문 위 보름달 도장): 아궁이 위 솥 안에 작은 솥이 든 이중 솥이 김을 뿜고, 그 앞에 앉은 남자 — 풍선처럼 부른 배에 헤드폰이 감겨 있고, 한 손으로 배를 쥐고 옆으로 토하며 다른 손으로 밥그릇 · 물컵 쟁반에 손사래. 가운데 2/4 = 안방(문 위 초승달 도장): 뒷벽 가운데 작은 뒷문이 열려 있고 그 너머 어둠 속에 공을 막 던진 투수, 공이 곧장 날아와 왼쪽 남자 이불에 꽂힘 · 왼쪽 = 퍼렇게 언 손발로 깊이 잠든 남자와 머리맡 붉은 소반의 김 나는 사약 사발 · 오른쪽 = 붉은 얼굴로 일어나 한 손으로 귀를 막고 눈을 부릅뜬 남자, 다른 손에 닭발 같은 노란 뿌리 위에 핀 찡그린 노란 연꽃 요정, 앞 소반에 갈색 아교 덩이 · 안방 오른쪽 위 창밖 전봇대의 나팔 확성기가 창 안으로 소리 물결을 쏟음. 오른쪽 1/4 = 가장 어두운 뒷방(문 위 검은 원 도장): 머리에 불꽃이 타는 남자가 두 발을 얼음 대야에 담근 채 뒤뚱뒤뚱 걸으며, 한 손의 빈 큰 그릇을 거꾸로 털고 입에서 길고 허연 회충이 늘어짐 · 그 옆 선반의 검은 매실이 두 손으로 볼을 감싸고 놀람.",
+ "stations":[
+  {"n":0,"kind":"frame","obj":"밤의 한옥 안채 단면 전체 — 왼쪽 마당 디딤돌 · 부엌(보름달 도장) · 안방(초승달 도장) · 뒷방(검은 원 도장)","fact":"六經 ② 三陰 — 太陰 · 少陰(寒化↔熱化) · 厥陰 + 傳變(循經 · 越經 · 直中)","hook":"안채 = 속 = 三陰 · 방마다 소리 물건: 태교 음악(太陰) · 소음(少陰) · 걸음(厥陰) / 마당: 순경 · 월담 · 직구"},
+  {"n":1,"obj":"호루라기를 문 순경이 디딤돌 여섯을 하나씩 차례로 밟음(발자국)","fact":"循經傳 — 太陽 → 陽明 → 少陽 → 太陰 → 少陰 → 厥陰 차례대로","hook":"순경 → 「순경」 → 순경 → 循經傳 · 돌을 하나씩 차례로 = 經을 차례대로","target":"循經傳(순경전)"},
+  {"n":2,"obj":"낮은 돌담을 훌쩍 넘어 디딤돌 몇 개를 건너뛰는 남자","fact":"越經傳 — 차례를 건너뛰어 옮겨 감","hook":"담을 넘음 → 「월담」 → 월 → 越經傳 · 넘으며 돌을 건너뜀 = 차례를 건너뜀","target":"越經傳(월경전)"},
+  {"n":3,"obj":"안방 뒷문 너머 어둠 속 투수가 던진 공이 마당을 거치지 않고 곧장 날아와 언 남자 이불에 꽂힘","fact":"直中 — 三陽을 거치지 않고 곧바로 三陰에 듦 → 回陽救逆(四逆湯類)","hook":"곧게 날아온 공 → 「직구」 → 직 → 直中 · 마당(三陽)을 안 거치고 안방(三陰)으로 곧장 · 꽂힌 자리 곁 사약 사발 = 四逆湯類","target":"直中(직중)"},
+  {"n":4,"obj":"부엌 남자 — 풍선처럼 부른 배에 헤드폰이 감겨 있고, 배를 움켜쥐고 토함","fact":"太陰之爲病 腹滿而吐 食不下 自利益甚 時腹自痛 — 太陰病 提綱(273조)","hook":"부른 배에 헤드폰 → 「태교 음악」 → 태 · 음 → 太陰 · 부른 배 움켜쥐고 토함 = 腹滿而吐 · 時腹自痛 (보름달 도장)","target":"太陰(태음)"},
+  {"n":5,"obj":"부엌 남자가 밥그릇 · 물컵 쟁반에 손사래","fact":"食不下 · 口不渴 — 裏寒의 표지 · 太陰 = 脾 裏虛寒","hook":"밥도 물도 마다함 = 먹지 못하고 목마르지 않음 = 속이 참"},
+  {"n":6,"obj":"아궁이 불 위 솥 안에 작은 솥이 든 이중 솥 — 누런 탕의 김이 남자의 배를 감쌈","fact":"自利益甚 → 溫中散寒 · 理中湯","hook":"솥 안의 솥 → 「이중 솥」 → 이중 → 理中湯 · 아궁이 불 김이 배(가운데)를 데움 = 溫中散寒","target":"理中湯(이중탕)"},
+  {"n":7,"obj":"안방 왼쪽 — 창밖 확성기 소음에도 이불 속에서 깊이 잠든 남자 · 이불 밖 퍼렇게 언 손발 · 머리맡 붉은 소반의 김 나는 사약 사발","fact":"少陰寒化 — 脈微細 · 但欲寐 · 四肢厥冷 → 四逆湯 · 回陽救逆","hook":"확성기 → 「소음」 → 少陰 · 소음에도 잠만 잠 = 但欲寐 · 언 손발 = 四肢厥冷 · 붉은 소반 사발 → 「사약」 → 사역 → 四逆湯 — 사약인 줄 알았는데 김이 언 몸을 살림 = 回陽救逆","target":"少陰(소음) · 四逆湯(사역탕)"},
+  {"n":8,"obj":"안방 오른쪽 — 같은 소음에 귀를 막고 눈 부릅뜬 붉은 얼굴 남자 · 손에 닭발 같은 노란 뿌리 위에 핀 찡그린 노란 연꽃 요정 · 소반의 갈색 아교 덩이","fact":"少陰熱化 — 心煩 不得眠 → 黃連阿膠湯 (麻黃附子細辛湯과 혼동 금지)","hook":"확성기 「소음」 → 少陰 · 귀 막고 못 잠 = 心煩 不得眠 · 노란 연꽃 → 황련 → 黃連 · 아교 덩이 → 아교 → 阿膠 = 黃連阿膠湯 (노란 망토 마왕 · 불꽃 도련님 · 세신사는 이 방에 없다 = 麻黃附子細辛湯 아님)","target":"黃連阿膠湯(황련아교탕)"},
+  {"n":9,"obj":"안방에 나란히 누운 두 남자 — 같은 확성기 소음 아래 언 채 깊이 잠든 왼쪽 · 귀 막고 깬 오른쪽","fact":"但欲寐(寒化) ↔ 不得眠(熱化) — 少陰(心腎)의 갈림목","hook":"한 「소음」(少陰)에 두 반응 — 자려고만 함(寒化) ↔ 잠 못 듦(熱化)","target":"少陰(소음)"},
+  {"n":10,"obj":"뒷방 남자 — 머리 위로 타오르는 불꽃 · 얼음 대야에 담근 두 발로 뒤뚱뒤뚱 걸음 · 문 위 검은 원 도장","fact":"厥陰 = 上熱下寒 · 寒熱錯雜 — 마지막 經","hook":"얼음 대야 신고 뒤뚱 → 「걸음」 → 궐음 → 厥陰 · 위는 불 · 아래는 얼음 = 上熱下寒 · 가장 깊은 마지막 방 = 마지막 經","target":"厥陰(궐음)"},
+  {"n":11,"obj":"뒷방 남자가 다 들이켜고 거꾸로 턴 빈 큰 그릇","fact":"厥陰之爲病 消渴 氣上撞心 心中疼熱 飢而不欲食 — 厥陰病 提綱(326조)","hook":"그릇째 다 마셔도 또 목마름 = 消渴"},
+  {"n":12,"obj":"뒷방 남자 입에서 늘어진 길고 허연 회충 · 옆 선반의 두 손으로 볼을 감싸고 놀란 검은 매실","fact":"食則吐蚘 → 蛔厥 · 烏梅丸","hook":"회충을 토함 = 吐蚘 · 볼 감싼 검은 매실 → 「오매!」 → 오매 → 烏梅丸","target":"烏梅丸(오매환)"},
+  {"n":13,"kind":"review","obj":"안채 한 바퀴 — 순경 · 월담 · 직구 / 헤드폰 배 · 이중 솥 / 확성기 아래 언 잠 + 사약 · 깬 눈 + 노란 연꽃 · 아교 / 얼음 대야 걸음 · 회충 · 오매 매실","fact":"循經·越經·直中 / 太陰 腹滿吐利 理中 / 少陰 寒化 四逆 · 熱化 黃連阿膠 / 厥陰 上熱下寒 烏梅","hook":"순경 · 월담 · 직구 / 태교 음악 · 이중 솥 / 소음 — 사약 ↔ 노란 연꽃 · 아교 / 걸음 · 오매"}
+ ],
+ "dictionary":[
+  {"target":"循經傳","reading":"순경전","cue":"호루라기 문 순경이 디딤돌을 차례로 밟음","decode":"순경 → 循經","type":"통째","carriers":["순경","호루라기"],"score":22,"from":"p1 · p2 · p4 · p5 · p6"},
+  {"target":"越經傳","reading":"월경전","cue":"낮은 담을 넘어 돌을 건너뛰는 남자","decode":"월담 → 월 → 越","type":"포함","carriers":["월담","낮은 돌담"],"score":20,"from":"p1 · p4 · p5 · p6"},
+  {"target":"直中","reading":"직중","cue":"뒷문 너머 투수의 공이 곧장 안방에 꽂힘","decode":"직구 → 직 → 直中","type":"포함","carriers":["직구","투수","야구공"],"score":21,"from":"p4"},
+  {"target":"太陰","reading":"태음","cue":"부른 배에 헤드폰을 감은 남자","decode":"태교 음악 → 태 · 음 → 太陰","type":"잇기","carriers":["태교","헤드폰"],"score":22,"from":"p3"},
+  {"target":"理中湯","reading":"이중탕","cue":"아궁이 위 솥 안의 솥","decode":"이중 솥 → 이중 → 理中","type":"통째","carriers":["이중 솥"],"score":22,"from":"p1 · p4"},
+  {"target":"少陰","reading":"소음","cue":"창밖 전봇대 확성기가 쏟는 소음","decode":"소음 → 少陰","type":"통째","carriers":["확성기","소음"],"score":24,"from":"p2 · p4 · p5"},
+  {"target":"四逆湯","reading":"사역탕","cue":"붉은 소반의 김 나는 사약 사발","decode":"사약 → 사역 → 四逆湯","type":"가까운","carriers":["사약 사발","붉은 소반"],"score":20,"from":"p1 · p2 · p5 · p6"},
+  {"target":"黃連","reading":"황련","cue":"닭발 같은 노란 뿌리 위에 핀 찡그린 노란 연꽃 요정","decode":"노란 연(꽃) → 황련","type":"잇기","carriers":["노란 연꽃 요정","닭발 노란 뿌리"],"score":21,"from":"p1 + 본초 사전 B1 + 예약표 354"},
+  {"target":"阿膠","reading":"아교","cue":"갈색 아교 덩이","decode":"아교 → 阿膠","type":"통째","carriers":["아교 덩이"],"score":21,"from":"보존(예약표 354)"},
+  {"target":"厥陰","reading":"궐음","cue":"불 머리 남자가 얼음 대야를 신고 뒤뚱 걸음","decode":"걸음 → 궐음 → 厥陰","type":"가까운","carriers":["걸음","얼음 대야"],"score":20,"from":"p2 · p3"},
+  {"target":"烏梅丸","reading":"오매환","cue":"볼을 감싸고 놀란 검은 매실","decode":"오매! → 烏梅","type":"통째","carriers":["검은 매실"],"score":25,"from":"본초 사전 B5"}
+ ],
+ "prompt_en":"Bright detailed cartoon illustration, 16:9 wide, clean readable shapes. A night-time cutaway cross-section of a traditional Korean hanok inner house, seen from the front, divided left to right into four zones of roughly equal width under a dark blue starry sky. ZONE 1 (far left, moonlit courtyard): along the bottom, a row of exactly six flat stepping stones running left to right; on them a generic old-fashioned patrolman in a plain navy uniform and peaked cap with no badge, a whistle in his mouth, stepping onto the stones one by one, small footprints on each stone behind him. Above him, mid-height, a man in a white hanbok leaping high over a low stone wall, flying past several stones at once. ZONE 2 (kitchen, a pale full-moon disc painted above its door): an earthen fire hole with orange flames, on it a big black iron cauldron with a smaller cauldron sitting inside it, both rims clearly visible, warm yellow broth steaming; the steam curls onto the belly of a man sitting in front of it. That man has a hugely swollen balloon-like belly with a pair of large headphones strapped around the belly; one hand clutches the belly, he vomits a stream sideways, and his other hand waves away a small tray holding a rice bowl and a water cup. ZONE 3 (main bedroom, the widest zone, a thin crescent-moon disc above its door): two men lying side by side on floor bedding. In the back wall between them a small rear door stands open onto darkness, where a baseball pitcher silhouette has just thrown; a baseball streaks straight through the door with speed lines and lands on the left man's quilt. LEFT MAN: pale, deep asleep, curled under the quilt, his hands and feet sticking out frozen blue with frost; by his head a small red lacquered tray with a white bowl of dark medicine giving off warm steam that drifts onto his blue hands. RIGHT MAN: red-faced, sitting half up, eyes wide open and irritated, one hand pressing over his ear; in the other hand he holds a yellow root shaped like a chicken's foot, on top of which blooms a small yellow lotus flower with a grimacing bitter little face; on a small tray in front of him lies a glossy brown block of gelatin glue. Outside the upper right window of this room, a wooden utility pole with one large horn loudspeaker pointing in through the window, blasting visible sound-wave arcs over both men. ZONE 4 (far right, the darkest back room, a solid black disc above its door): one man with flames burning on top of his head, both feet standing inside two basins of ice cubes, waddling forward clumsily; one hand turns a big empty drinking bowl upside down; a long pale white roundworm dangles from his mouth to his chest. Beside him on a small shelf, a black plum with a tiny cartoon face holds both hands to its cheeks in shock, staring at the worm. Exactly seven people in total: patrolman, leaping man, kitchen man, two men in the bedroom, the pitcher (small silhouette), the back-room man. Clear separation between zones, each figure large enough to read. No text, no letters, no numbers, no symbols anywhere in the image.",
+ "risks":[
+  "확성기 소리 물결이 글자 · 음표 기호로 그려질 수 있음 — 음표가 나오면 구역 편집으로 둥근 물결선만 남김",
+  "솥 안의 솥이 한 솥이나 두 층 탑(이층 = 2 숫자 물건)으로 나올 수 있음 — 안쪽 솥 테두리가 바깥 솥 안에 보여야 함. 중탕(阿膠 烊化)으로 읽히지 않게 솥 안에 아교를 두지 않음",
+  "순경이 경찰(桔梗 = 길 안내 경찰 · 경광봉)과 닮음 — 경광봉 · 도라지 없이 호루라기와 옛 순경 모자로만",
+  "투수가 뒷문 어둠 속에서 너무 작아질 수 있음 — 정거장 상자는 뒷문 + 공 + 이불 꽂힌 자리까지 크게 잡음. 투수는 실루엣(유니폼 글자 · 번호 없음)",
+  "헤드폰이 머리로 옮겨 그려질 수 있음 — 반드시 배에 감긴 모습. 안 되면 구역 편집",
+  "노란 연꽃 요정과 닭발 뿌리가 둘로 떨어질 수 있음 — 뿌리 위에 꽃이 핀 한 물건이어야 함",
+  "사람이 일곱, 덩어리가 여덟이라 한계 가까움 — 마당 두 사람은 같은 크기로, 뒷방 매실은 손이 아닌 선반에",
+  "사약 = hp-06 낭독의 使藥(사약) 소리와 겹침 — 그림 물건이 아니라 글 낭독이라 운반 낱말 충돌은 아니지만, 낭독에서 「약사발 사약(賜藥)」임을 한 번 말해 줄 것"
+ ],
+ "to_user":[
+  "예약표 368(발자국 디딤돌 · 건너뛰는 도약 · 뒷문으로 곧장)에서 「뒷문으로 기어드는 남자」를 「뒷문으로 꽂히는 직구」로 바꿈 — 뒷문 · 곧장은 지키고 기어드는 사람만 공으로 바꿨는데 괜찮은가?"
+ ]
+}

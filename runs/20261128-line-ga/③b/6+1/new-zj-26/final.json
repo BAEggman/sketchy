@@ -1,0 +1,199 @@
+{
+  "lesson": "new-zj-26",
+  "stations": [
+    {
+      "n": 3,
+      "problem": "人迎(인영) · 氣口(기구) · 寸口(촌구) 소리 고리 없음 — 짚는 자리만",
+      "target": "人迎氣口脈法",
+      "new_objects": [],
+      "say_add": "먼저 사람을 맞는 문지기는 목 옆의 인영과 손목의 기구를 함께 짚어 비교한다.",
+      "score25": 16,
+      "score_parts25": [
+        2,
+        1,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "problem": "氣口 · 寸口 고리 없음(자리만) · 3번 칸과 같은 짚는 모습이라 人迎 ↔ 寸口 한 가지 차이(목 유무)로만 갈림",
+      "target": "氣口·寸口",
+      "new_objects": [
+        {
+          "thing": "손 운동 기구",
+          "word": "운동 기구",
+          "reading": "기구",
+          "steps": 0,
+          "place_box": [
+            1093,
+            453,
+            291,
+            305
+          ],
+          "action": "손목만 보는 둘째 문지기의 팔꿈치 곁에 스프링 달린 작은 손 운동 기구를 둔다. 기구를 환자에게 대지 말고 진찰 손가락 셋은 맨 손목에 닿게 한다."
+        }
+      ],
+      "say_add": "운동 기구 곁에서는 손목의 기구, 곧 촌구만 짚는다. 목을 짚은 앞 칸과 다르다.",
+      "score25": 23,
+      "score_parts25": [
+        6,
+        5,
+        4,
+        3,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "n": 5,
+      "problem": "中焦 물건 없음 · 太陰 = 보름달 배지는 六經 도장 약속",
+      "target": "肺經은 中焦에서 시작",
+      "new_objects": [],
+      "say_add": "흰 노인의 배 한가운데서 시작한 길을 따라가면 폐경의 시작인 중초가 떠오른다.",
+      "score25": 15,
+      "score_parts25": [
+        2,
+        1,
+        4,
+        3,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "n": 6,
+      "problem": "擧 · 尋 · 按 세 글자 소리 · 훈 고리 없음 — 깊이(자리)만 · 腑 · 胃氣 · 臟 대응 물건 없음",
+      "target": "擧·尋·按",
+      "new_objects": [],
+      "say_add": "수면의 잎처럼 가볍게 짚는 거는 부취로 육부를, 가운데를 더듬는 심은 중취로 위기를, 깊이 누르는 안은 침취로 오장을 본다.",
+      "score25": 16,
+      "score_parts25": [
+        2,
+        1,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "n": 8,
+      "problem": "證 · 脈 어느 쪽이 가짜인지 가르는 물건 없음 — 두 낱말 구분이 팻말 한 쌍에 겹침",
+      "target": "舍證從脈",
+      "new_objects": [
+        {
+          "thing": "손목을 짚는 손 목각",
+          "word": "손목 맥",
+          "reading": "맥",
+          "steps": 1,
+          "place_box": [
+            1566,
+            491,
+            471,
+            616
+          ],
+          "action": "튼튼한 나무 팻말의 화살 끝을 손목 맥을 짚는 손 모양 목각으로 바꾼다. 반대쪽 가짜 판지는 계속 접혀 쓰러지고 길손은 진짜 손 팻말을 따른다."
+        }
+      ],
+      "say_add": "나그네가 구겨진 가짜 증의 팻말을 지나 손목 맥을 짚는 손 쪽으로 간다. 가짜가 증이면 사증종맥이다.",
+      "score25": 16,
+      "score_parts25": [
+        2,
+        1,
+        4,
+        3,
+        1,
+        3,
+        2
+      ]
+    }
+  ],
+  "zone_edits": [
+    {
+      "station": 3,
+      "box": [
+        270,
+        487,
+        343,
+        431
+      ],
+      "keep": "문지기·길손·목 옆과 손목의 위치",
+      "add": [],
+      "gemini_ko": "들어오는 사람을 향해 문지기가 몸을 틀어 맞이한다. 한 손가락은 길손 목 옆 피부에, 반대 손은 손목에 동시에 닿게 위치를 고친다. 다음 요소를 보존한다. 문지기·길손·목 옆과 손목의 위치. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Turn the gatekeeper toward the arriving traveler as if greeting him. Place the fingers of one hand directly against the side of the neck and the other hand on the wrist at the same time. Keep both figures and their original stations. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 4,
+      "box": [
+        1093,
+        453,
+        291,
+        305
+      ],
+      "keep": "나그네 손목, 세 손가락과 비어 있는 목 옆",
+      "add": [
+        "손 운동 기구"
+      ],
+      "gemini_ko": "손목만 보는 둘째 문지기의 팔꿈치 곁에 스프링 달린 작은 손 운동 기구를 둔다. 기구를 환자에게 대지 말고 진찰 손가락 셋은 맨 손목에 닿게 한다. 다음 요소를 보존한다. 나그네 손목, 세 손가락과 비어 있는 목 옆. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Place a small spring hand exerciser by the second gatekeeper’s elbow. Do not use it on the traveler. Keep all three examining fingertips directly on the bare wrist and leave the side of the neck untouched. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 5,
+      "box": [
+        642,
+        395,
+        241,
+        291
+      ],
+      "keep": "노인과 농부의 옷, 보름달 배지와 주변에서 모이는 길",
+      "add": [],
+      "gemini_ko": "노인의 한 손이 자기 배의 가운데를 정확히 짚고 다른 손이 기존 길의 시작 쪽으로 향하게 한다. 농부와 보름달 배지는 가리지 않는다. 다음 요소를 보존한다. 노인과 농부의 옷, 보름달 배지와 주변에서 모이는 길. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Guide one of the elder’s hands to the center of his own abdomen and the other toward the beginning of the existing path. Keep the adjacent farmer, full-moon badges and converging paths visible. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 6,
+      "box": [
+        665,
+        636,
+        712,
+        494
+      ],
+      "keep": "떠 있는 잎·중간의 물고기·바닥 상자와 문지기 셋",
+      "add": [],
+      "gemini_ko": "수면 손은 잎의 끝만 가볍게 들고, 가운데 손은 물고기 옆 물속을 더듬고, 깊은 손은 바닥 상자 뚜껑을 손바닥으로 누르게 한다. 세 높이는 유지한다. 다음 요소를 보존한다. 떠 있는 잎·중간의 물고기·바닥 상자와 문지기 셋. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Use the three existing gatekeepers. The surface hand gently lifts an edge of the leaf, the middle hand feels through the water beside the fish, and the deepest palm presses the chest lid on the bottom. Keep the three depths distinct. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    },
+    {
+      "station": 8,
+      "box": [
+        1566,
+        491,
+        471,
+        616
+      ],
+      "keep": "원래 두 갈림길, 접힌 판지와 튼튼한 나무, 나그네",
+      "add": [
+        "손목을 짚는 손 목각"
+      ],
+      "gemini_ko": "튼튼한 나무 팻말의 화살 끝을 손목 맥을 짚는 손 모양 목각으로 바꾼다. 반대쪽 가짜 판지는 계속 접혀 쓰러지고 길손은 진짜 손 팻말을 따른다. 다음 요소를 보존한다. 원래 두 갈림길, 접힌 판지와 튼튼한 나무, 나그네. 다른 구역은 편집하지 말고 글자·숫자·도형 기호를 넣지 않는다.",
+      "gemini_en": "Carve a hand palpating a wrist into the tip of the existing sturdy wooden sign. Leave the opposite cardboard sign creased and collapsed. The traveler follows the sturdy sign; keep the fork and his direction. Preserve all pixels outside this crop. Add no text, numerals, or graphic symbols."
+    }
+  ],
+  "scene_score100": 87,
+  "to_user": [],
+  "needs_check": [],
+  "coverage_notes": [
+    "#3 ‘인영’의 정확한 소리는 손인형 대신 맞이하는 문지기의 기존 장면과 낭독에서 회상한다.",
+    "#4 기구의 소리와 손목 한 곳을 함께 확인한다. 촌구의 촌을 따로 표기한 새 물건은 없다.",
+    "#8 사맥종증의 역경우는 같은 팻말에 겹쳐 새기지 않는다. 어느 쪽이 가짜인지 먼저 바꿔 말하는 회상 문항에서 확인한다.",
+    "#5 肺經은 中焦에서 시작을(를) 해당 위치에서 회상하도록 수정한다.",
+    "#6 擧·尋·按을(를) 해당 위치에서 회상하도록 수정한다."
+  ]
+}

@@ -1,0 +1,308 @@
+{
+ "lesson": "new-etc-01",
+ "title": "先秦·漢 — 의학의 기원과 첫 기록(기원설 셋·甲骨·周禮·扁鵲·帛書·藝文志)",
+ "place": "사극 촬영 세트장 — 시대 차례로 왼→오",
+ "layout": "16:9 한 장, 왼쪽→오른쪽 = 시대 차례. 왼쪽 위: 동굴 앞 원시인 둘(굽기 · 씹기) + 그 오른쪽 숲의 가면 무당과 누운 병자. 가운데 위(화면 너비 약 35%, x 25~60%): 성인 무대 — 왼쪽부터 신난 농부 신 · 떡볶이 컵 든 뱀 몸 사람 · 불 막대 소인 · 노란 옷 임금 · 백발 기백 노인. 왼쪽 아래~가운데 아래 위쪽(x 5~30%, y 55~80%): 殷 마당 — 거북 등딱지 · 줄로 원 긋는 점쟁이와 장기판 · 기댄 병자. 화면 맨 아래 띠(x 15~65%): 周 예식장 — 꽃 아치 단상 주례(왼쪽 끝)와 한 줄 의사 여덟. 가운데 오른쪽 위 하늘(x 55~70%, y 5~30%): 戰國 연과 저잣거리 소년. 가운데 오른쪽(x 60~75%, y 30~60%): 납작 까치 지붕 · 처마 밑 四診 의사와 이젤, 그 오른쪽 얼굴 없는 지도 사람. 오른쪽 위(x 78~100%, y 5~45%): 馬王堆 무덤 — 돌 말 · 돌 임금 · 족발 비단 · 태극 비단. 오른쪽 아래(x 72~100%, y 55~100%): 漢 한옥 서가 — 예티 · 죽간 묶음(기타+팔레트 · 금메달) · 반쪽 북.",
+ "stations": [
+  {
+   "n": 0,
+   "kind": "frame",
+   "obj": "사극 촬영 세트장 — 왼쪽부터 동굴 · 성인 무대 · 殷 마당 · 周 예식장 · 戰國 저잣거리 · 지붕 까치 · 漢 무덤과 한옥 서가가 시대 차례로 늘어섬(배경막 · 조명)",
+   "fact": "先秦 · 漢 — 의학의 기원 셋 · 甲骨 · 周 · 戰國 · 帛書 · 藝文志, 시대 차례대로 세트가 늘어섬",
+   "hook": "왼쪽에서 오른쪽 = 오래된 시대에서 漢까지"
+  },
+  {
+   "n": 1,
+   "obj": "맨 왼쪽 동굴 앞 — 털옷 원시인 둘이 고기를 굽고 풀잎을 씹으며 돌연장을 씀",
+   "fact": "기원설 ① 經驗說 — 도구 사용 · 사회생활 등 생활 경험의 축적",
+   "hook": "굽고 씹고 써 본 경험 → 經驗說",
+   "target": "經驗說(경험설)"
+  },
+  {
+   "n": 2,
+   "obj": "동굴 옆 — 가면 쓴 무당이 북을 치며 누운 병자 위에서 춤춤",
+   "fact": "기원설 ② 巫醫說 — 醫起于巫(샤머니즘)",
+   "hook": "북 치며 춤추는 무당 → 巫(무당 무) → 巫醫說",
+   "target": "巫醫說(무의설)"
+  },
+  {
+   "n": 3,
+   "obj": "성인 무대 왼쪽 — 풀잎 망토 농부 신이 약초를 씹으며 신나서 한 팔 들고 덩실 · 곁에 뱀 몸 잎 망토 사람이 빨간 떡볶이 컵을 들고 다른 손에 목동 지팡이",
+   "fact": "기원설 ③ 聖人創製說 — 神農 약물 · 伏羲 목축",
+   "hook": "신난 농부 신 → 신 · 농 → 神農 / 떡볶이 → 볶이[뽀끼] → 복희 → 伏羲 · 목동 지팡이 = 목축",
+   "target": "神農(신농) · 伏羲(복희)"
+  },
+  {
+   "n": 4,
+   "obj": "성인 무대 오른쪽 — 손바닥만 한 소인이 막대를 비벼 돌려 불을 일으킴 · 노란 옷 흰 수염 임금 · 허리까지 백발인 노인이 기다란 침을 창처럼 치켜들고 가슴 편 기백 자세(두루마리 겨드랑이)",
+   "fact": "기원설 ③ 聖人創製說 — 燧人 用火 · 黃帝岐伯 이론 · 침구",
+   "hook": "소인 → 수인 → 燧人(불) / 노란 옷 임금 → 황제 → 黃帝 / 기다란 침 + 백발 · 기백 넘침 → 기백 → 岐伯",
+   "target": "燧人(수인) · 黃帝(황제) · 岐伯(기백)"
+  },
+  {
+   "n": 5,
+   "obj": "무대 아래 殷 마당 — 점쟁이가 한 손으로 불 위 거북 등딱지(쩍 갈라짐)를 들고, 다른 손으로 심장 · 배 · 콩팥 · 창자만 그린 나무 인체판 가운데 고리에 맨 줄을 팽팽히 당겨 판 둘레에 큰 원을 그음 · 곁 침대에 몸을 일으켜 기댄 병자",
+   "fact": "殷 — 尙書 · 盤庚 心腹腎腸(內臟名) · 甲骨卜辭 疒, 질병명 20여 종",
+   "hook": "가운데서 뻗은 줄 = 반지름 → 반경 → 盤庚(心腹腎腸 판) / 거북 등딱지 → 甲骨卜辭 / 침대에 기댄 병자 → 疒",
+   "target": "盤庚(반경) · 甲骨卜辭(갑골복사)"
+  },
+  {
+   "n": 6,
+   "obj": "앞줄 周 예식장 — 꽃 아치 아래 단상의 흰 장갑 주례 선생님이 두 팔을 벌려, 앞에 한 줄로 선 의사 여덟(국그릇 · 손 모음 · 작은 칼 · 말 고삐 · 가는 침 · 연기 나는 뜸대 · 앉은 환자 어깨 주무름 · 노란 부적)을 맺어 줌(신랑 신부 없음)",
+   "fact": "八種醫 = 周禮 四醫(食 · 疾 · 瘍 · 獸醫) + 鍼醫 · 灸醫 · 按摩 · 咒禁醫",
+   "hook": "결혼식 주례 → 주례 → 周禮 / 줄 선 소품 여덟 = 八種醫(앞 넷 = 四醫)",
+   "target": "周禮(주례)"
+  },
+  {
+   "n": 7,
+   "obj": "戰國 저잣거리 하늘 — 소년이 흑백 태극 얼굴에 다섯 색 꼬리 연을 날리고 연줄에 무거운 쇠 추가 매달림",
+   "fact": "鄒衍(戰國 陰陽家) — 陰陽說과 五行說을 결합",
+   "hook": "추 달린 연 → 추 · 연 → 鄒衍 / 태극 + 다섯 색 꼬리 → 陰陽 + 五行",
+   "target": "鄒衍(추연)"
+  },
+  {
+   "n": 8,
+   "obj": "지붕에 날개 펴고 납작 엎드린 까치 · 처마 밑 의사가 환자 손목을 짚고 얼굴을 보며 귀를 환자 가슴에 댐 · 곁 이젤에 환자 몸 윤곽",
+   "fact": "扁鵲列傳에 切脈 · 望色 · 聽聲 · 寫形 등장 → 四診 기본 형성 (扁鵲은 不待)",
+   "hook": "납작(扁) 까치(鵲) → 扁鵲 / 손목 · 얼굴 · 귀 · 몸 그림 = 切脈 · 望色 · 聽聲 · 寫形",
+   "target": "扁鵲(편작)"
+  },
+  {
+   "n": 9,
+   "obj": "까치 지붕 오른쪽 — 얼굴 없는 두건 쓴 사람이 산과 바다 지도를 펼쳐 듦",
+   "fact": "山海經 = 작자 미상 고대 지리서 — 扁鵲 저서 아님",
+   "hook": "산 · 바다(海) 지도 → 산해 → 山海經 / 얼굴 없음 = 작자 미상 · 까치와 따로 선 사람 = 扁鵲 것 아님",
+   "target": "山海經(산해경)"
+  },
+  {
+   "n": 10,
+   "obj": "오른쪽 위 무덤 더미 — 꼭대기 돌 말 · 돌 임금이 비단 두루마리 둘을 펼쳐 늘어뜨림: 왼 폭 끝에 족발이 묶임 · 오른 폭에 태극 무늬, 둘 다 선만 그어지고 점 없음",
+   "fact": "馬王堆 帛書 足臂 · 陰陽十一脈灸經 — 脈名만 · 穴名 없음 · 臟腑 絡屬 체계 없음",
+   "hook": "돌 말(馬) · 돌 임금(王) · 무덤 더미(堆) → 馬王堆 / 족발 → 족 → 足臂 · 태극 → 陰陽 / 선만 · 점 없음 = 脈名만 · 穴名 없음",
+   "target": "馬王堆(마왕퇴) · 足臂(족비) · 陰陽十一脈灸經"
+  },
+  {
+   "n": 11,
+   "obj": "오른쪽 아래 한옥 서가 — 털북숭이 흰 예티가 노란 끈 죽간 묶음을 걸레로 문지름 · 묶음 위에 일렉기타(아래)와 팔레트(위)가 맞닿아 얹힘 · 묶음에 금메달이 매달림 · 예티 곁 받침에 두 쪽으로 갈라져 벌어진 북",
+   "fact": "漢書 · 藝文志 — 黃帝內經 十八卷 첫 기록 · 經方 서적을 처음 수록한 목록 / 內經 13方",
+   "hook": "예티가 문지름 → 예 · 문지 → 藝文志 / 반쪽 북(半鼓) → 반고 → 班固 / 노란 끈(黃) 죽간 → 黃帝內經 · 기타(1) + 팔레트(8) → 十八卷 · 금메달 = 첫 기록 · 한옥 = 漢",
+   "target": "班固(반고) · 藝文志(예문지)"
+  },
+  {
+   "n": 12,
+   "kind": "review",
+   "obj": "세트장 한 바퀴 — 원시인 · 무당 / 신난 농부 신 · 떡볶이 뱀 사람 · 불 피우는 소인 · 노란 임금 · 기백 백발 노인 / 줄로 원 긋는 점쟁이 · 거북 등딱지 · 기댄 병자 / 주례와 의사 여덟 / 추 달린 연 · 납작 까치 · 얼굴 없는 지도 / 돌 말 무덤 · 족발 · 태극 비단 / 예티 · 반쪽 북 · 금메달",
+   "fact": "經驗 · 巫醫 · 聖人創製 · 甲骨 疒 · 心腹腎腸 · 八種醫 · 鄒衍 · 扁鵲 四診 · 帛書 · 藝文志",
+   "hook": "세트 아홉을 왼쪽부터: 신농 · 복희 · 수인 · 황제 · 기백 → 반경 → 주례 → 추연 → 편작 · 산해경 → 마왕퇴 족비 · 음양 → 반고 예문지"
+  }
+ ],
+ "dictionary": [
+  {
+   "target": "神農",
+   "reading": "신농",
+   "cue": "신난 농부 신(보존 농부 신 + 덩실 자세)",
+   "decode": "신(난) + 농(부) → 신농",
+   "type": "잇기",
+   "carriers": [
+    "신난",
+    "농부"
+   ],
+   "score": 22,
+   "from": "p3"
+  },
+  {
+   "target": "伏羲",
+   "reading": "복희",
+   "cue": "뱀 몸 잎 망토 사람(보존)이 든 떡볶이 컵",
+   "decode": "떡볶이 → 볶이[뽀끼] ≈ 복희[보키]",
+   "type": "가까운",
+   "carriers": [
+    "떡볶이"
+   ],
+   "score": 22,
+   "from": "p1 (+ 목동 지팡이 p4)"
+  },
+  {
+   "target": "燧人",
+   "reading": "수인",
+   "cue": "손바닥만 한 소인이 불 막대를 비빔",
+   "decode": "소인 → 수인(모음 하나)",
+   "type": "가까운",
+   "carriers": [
+    "소인"
+   ],
+   "score": 20,
+   "from": "p2"
+  },
+  {
+   "target": "黃帝",
+   "reading": "황제",
+   "cue": "노란 옷 흰 수염 임금(보존)",
+   "decode": "임금 = 황제 → 黃帝(통째 동음)",
+   "type": "통째",
+   "carriers": [
+    "황제"
+   ],
+   "score": 23,
+   "from": "보존(hist-01)"
+  },
+  {
+   "target": "岐伯",
+   "reading": "기백",
+   "cue": "허리까지 백발 노인이 기다란 침을 치켜든 기백 넘치는 자세",
+   "decode": "기(다란 침) + 백(발) · 기백(氣魄) → 기백",
+   "type": "잇기",
+   "carriers": [
+    "기다란",
+    "백발",
+    "기백"
+   ],
+   "score": 18,
+   "from": "p4 + p1"
+  },
+  {
+   "target": "盤庚",
+   "reading": "반경",
+   "cue": "장기판 가운데 고리에 맨 줄로 큰 원을 긋는 점쟁이(컴퍼스 아님)",
+   "decode": "가운데서 뻗은 줄 = 반지름 = 반경 → 盤庚",
+   "type": "통째",
+   "carriers": [
+    "반경"
+   ],
+   "score": 21,
+   "from": "p1~p6 공통 낱말 · 물건은 심판이 바꿈"
+  },
+  {
+   "target": "周禮",
+   "reading": "주례",
+   "cue": "꽃 아치 단상의 흰 장갑 결혼식 주례 선생님(신랑 · 신부 없음)",
+   "decode": "주례(主禮) → 周禮",
+   "type": "통째",
+   "carriers": [
+    "주례"
+   ],
+   "score": 23,
+   "from": "p1~p6 공통"
+  },
+  {
+   "target": "鄒衍",
+   "reading": "추연",
+   "cue": "쇠 추 달린 태극 연(보존 714)",
+   "decode": "추 + 연 → 추연",
+   "type": "잇기",
+   "carriers": [
+    "추",
+    "연"
+   ],
+   "score": 24,
+   "from": "보존"
+  },
+  {
+   "target": "扁鵲",
+   "reading": "편작",
+   "cue": "지붕에 납작 엎드린 까치(보존)",
+   "decode": "扁 납작할 편 + 鵲 까치 작",
+   "type": "뜻",
+   "carriers": [
+    "납작",
+    "까치"
+   ],
+   "score": 17,
+   "from": "보존(hist-01)"
+  },
+  {
+   "target": "山海經",
+   "reading": "산해경",
+   "cue": "얼굴 없는 두건 사람의 산 · 바다 지도(보존 715)",
+   "decode": "산 + 바다(海) → 산해 → 山海經",
+   "type": "뜻",
+   "carriers": [
+    "산",
+    "바다"
+   ],
+   "score": 17,
+   "from": "보존"
+  },
+  {
+   "target": "馬王堆",
+   "reading": "마왕퇴",
+   "cue": "무덤 더미 위 돌 말 · 돌 임금(보존 new-gr-02)",
+   "decode": "말(馬) + 왕(王) + 더미(堆)",
+   "type": "잇기",
+   "carriers": [
+    "말",
+    "임금",
+    "더미"
+   ],
+   "score": 18,
+   "from": "보존"
+  },
+  {
+   "target": "足臂十一脈灸經",
+   "reading": "족비십일맥구경",
+   "cue": "끝에 족발이 묶인 비단 두루마리",
+   "decode": "족발 → 족 → 足臂",
+   "type": "포함",
+   "carriers": [
+    "족발"
+   ],
+   "score": 21,
+   "from": "p1 · p4"
+  },
+  {
+   "target": "陰陽十一脈灸經",
+   "reading": "음양십일맥구경",
+   "cue": "태극 무늬 비단 두루마리",
+   "decode": "태극 → 陰陽",
+   "type": "뜻",
+   "carriers": [
+    "태극"
+   ],
+   "score": 19,
+   "from": "p1 · p3 · p4"
+  },
+  {
+   "target": "班固",
+   "reading": "반고",
+   "cue": "두 쪽으로 갈라진 북(보존 716)",
+   "decode": "반(半) + 고(鼓) → 반고",
+   "type": "잇기",
+   "carriers": [
+    "반쪽",
+    "북"
+   ],
+   "score": 23,
+   "from": "보존"
+  },
+  {
+   "target": "藝文志",
+   "reading": "예문지",
+   "cue": "예티가 걸레로 노란 끈 죽간을 문지름",
+   "decode": "예(티) + 문지(름) → 예문지",
+   "type": "잇기",
+   "carriers": [
+    "예티",
+    "문지르다"
+   ],
+   "score": 22,
+   "from": "p2"
+  }
+ ],
+ "prompt_en": "A wide 16:9 bright detailed cartoon illustration, clean readable shapes: a historical-drama film set seen from the front, with painted backdrops and a few spotlights, arranged left to right in time order. TOP-LEFT: in front of a rock cave, two fur-clad cavemen, one roasting meat on a fire and one chewing a green leaf while holding a stone tool; just right of them in a little forest, one masked shaman beating a hand drum and dancing over one patient lying on a mat. TOP-CENTER (large wooden stage spanning about a third of the width), five figures in a row, left to right: (1) a farmer-god in a cloak of green leaves chewing a herb, grinning, one arm raised in a happy dance; (2) a man whose lower body is a long green snake tail, wearing a leaf cape, holding a paper cup of bright red spicy rice-cake sticks in one hand and a curved wooden shepherd's crook in the other; (3) a tiny palm-sized little man, much smaller than the others, spinning a stick between his palms on a wooden board to make a small flame; (4) an emperor in a bright yellow robe with a short white beard; (5) an old man with very long white hair down to his waist, grey robe, chest puffed out proudly, raising one extra-long thin acupuncture needle high like a spear, a scroll under his arm. LOWER-LEFT (below the stage): a diviner holds a turtle shell over a small fire, the shell cracking; with his other hand he pulls a taut rope tied to a ring at the center of a flat wooden board painted only with a heart, a belly, two kidneys and coiled intestines, sweeping a big circle around the board on the ground; beside them one sick person sitting up and leaning back on a bed. BOTTOM STRIP (center): a wedding hall with a flower arch; at the left end a wedding officiant in a black suit and white gloves stands at a small podium with both arms spread; in front of him eight doctors stand in one row, each with exactly one item: a bowl of soup, hands pressed together, a small scalpel, holding the reins of a brown horse, a long thin needle, a smoking moxa stick, both hands kneading the shoulders of a small seated bare-backed patient, a blank yellow paper talisman. No bride, no groom. CENTER-RIGHT SKY: above a market street a boy flies a kite whose face is a black-and-white yin-yang circle, with five tails in green, red, yellow, white and black, and a heavy iron weight hanging from the kite string. CENTER-RIGHT: on a tiled roof a magpie lies completely flat with wings spread; under the eaves a doctor holds a patient's wrist, looks at his face, and presses his ear to the patient's chest; beside them an easel with an outline drawing of a body. Just right of that, a hooded person with no face (blank smooth face) holds open a large map showing mountains and sea waves. TOP-RIGHT: a grassy burial mound; on top stand a grey stone horse and a grey stone king; the stone king unrolls two long silk scrolls down the slope: the left scroll has a cooked pig's trotter tied to its end, the right scroll shows a yin-yang pattern; both scrolls show only long plain lines, no dots. BOTTOM-RIGHT: a Korean traditional hanok house with tiled roof eaves and an open bookshelf; a big white furry yeti scrubs a bundle of bamboo slips tied with yellow cord using a cloth rag; on top of the bundle a red electric guitar lies with a wooden painter's palette with paint blobs resting on it, touching; a gold medal on a ribbon hangs from the bundle; right next to the yeti on a stand, a drum split into two halves pulled apart. Count: 2 cavemen, 1 shaman, 1 lying patient, 5 stage figures, 1 diviner, 1 leaning patient, 1 officiant, 8 doctors, 1 seated patient, 1 boy, 1 roof doctor, 1 roof patient, 1 faceless person, 1 stone king, 1 yeti. Bright saturated colors, each group clearly separated. No text, no letters, no numbers, no symbols anywhere in the image.",
+ "risks": [
+  "岐伯 「기백」은 이 과에서 가장 약한 고리(18) — 백발 · 기다란 침 · 기백 자세가 그림에서 黃帝 흰 수염과 섞일 수 있다. 노인의 허리까지 백발 · 회색 옷을 편집으로 강조.",
+  "燧人 소인은 크기만으로 말한다 — 원근 탓에 「멀리 있는 사람」으로 읽힐 수 있음. 무대 바닥에 다른 인물 발 옆 손바닥만 한 크기로, 안 되면 黃帝 손바닥 위에 세우는 편집.",
+  "盤庚 반경 줄: Gemini 가 컴퍼스나 말뚝을 그릴 수 있다(컴퍼스 = 規 uk-02, 말뚝 = yyox-10 · zj-18) — 나오면 구역 편집으로 줄 + 판 가운데 고리로 바꿈.",
+  "떡볶이 컵이 솥 · 볶는 동작으로 그려지면 hist-02 炮炙(무쇠 솥에 약초를 볶음)과 겹침 — 컵 + 꼬치만.",
+  "의사 여덟 · 사람 서른 남짓: 인원 수가 틀리기 쉽다(지금 그림에도 있던 위험). 여덟을 세고, 모자라면 구역 편집.",
+  "예티가 곰 · 털옷 원시인과 섞일 수 있음 — 흰 털 · 큰 몸 · 걸레 동작을 또렷이.",
+  "족발이 고기 덩어리로만 보일 수 있음 — 발굽 끝이 보이게.",
+  "뺀 것(편집 후보, 한 번에 셋까지): 질병명 20여 종 = 이층 버스+공룡(감사 #4) · 內經 13方 = 일렉기타+삼지창 · 산해진미 상(山海經 +4점). 이 셋은 학습층 사실 칸에는 그대로 있다.",
+  "정거장 사실 #3 을 글자 그대로 둘로 끊었다(정거장 3 · 4). 녹음 manifest 에 이 구간이 있으면 대본을 고치기 전에 확인(CLAUDE.md 7).",
+  "lessons 의 hook · obj 를 바꾸면 record.js 로 이 일감을 걸어야 한다(CLAUDE.md 4)."
+ ],
+ "to_user": [
+  "燧人 = 「죄수(囚人)」는 통째 동음어라 다섯 안이 냈지만, 줄무늬 죄수가 덱 전체에서 甘遂(감옥 + 죄수)를 싣고 있어 탈락시키고 「소인」으로 갔습니다. 甘遂 약속을 지킨 채 이대로 둘까요?",
+  "盤庚 = 반경: 여섯 안이 모두 컴퍼스를 냈지만 컴퍼스(그림쇠)는 new-uk-02 에서 規입니다. 「줄로 원 긋기」로 바꿨습니다 — 컴퍼스를 盤庚에도 허락하시면 더 또렷해집니다."
+ ]
+}

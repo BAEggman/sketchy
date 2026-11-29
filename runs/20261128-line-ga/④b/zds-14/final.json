@@ -1,0 +1,297 @@
+{
+ "lesson": "zds-14",
+ "title": "六經 ① 三陽 — 太陽(中風 · 傷寒) · 陽明(經證 · 腑證) · 少陽",
+ "place": "늦은 오후 한옥 바깥채 — 왼쪽 대문 밖 흙길 · 가운데 중문 문지방 · 오른쪽 석양 안마당 (zds-15 밤의 안채와 같은 집)",
+ "layout": "왼쪽 1/3 = 대문 밖 흙길: 위쪽 대문 지붕에 큰 태양광 패널, 대문 기둥 곁에 물지게 진 검은 옷 일꾼이 한 손으로 패널을 받침(대문 위 큰 해 도장). 그 아래 흙길 왼쪽 = 땀 흘리는 스님(계피 지팡이 끝 풍경, 목덜미 잡음, 발치 물통 느슨한 줄) · 오른쪽 = 담요 두른 마른 남자(상한 바나나 · 입김 · 목덜미 · 발치 물통 팽팽한 줄)와 그 뒤 노란 망토 마왕이 허리를 조임. 가운데 1/3 = 중문(작은 해 도장): 문지방에 걸터선 반 얼음(왼쪽) · 반 불(오른쪽) 남자 — 발밑 문지방 위 소용돌이 물, 한 손 갈비 아래, 다른 손은 소시지 문 시계 호랑이(오른쪽 곁)와 악수, 초록 혀 · 소용돌이 눈, 문지방 앞쪽 바닥에 거문고. 오른쪽 1/3 = 담장 안 석양 안마당(해+달 도장): 위 가운데 = 노란 앞치마 요리사가 꽉 찬 양면팬을 닫아 누름 · 아래 왼쪽 = 두 바퀴 경운기에 앉아 큰 흰 사발을 들이켜는 옷 입은 남자와 짐칸의 흰 호랑이 · 아래 오른쪽 = 부푼 맨배로 누운 남자를 대왕 황소가 우승기 장대로 누르고 망치 든 초가 곁에 섬, 그 뒤 하늘에 지는 해.",
+ "stations": [
+  {
+   "n": 0,
+   "kind": "frame",
+   "obj": "늦은 오후 한옥 바깥채 전체 — 왼쪽 대문 밖 흙길(대문 위 큰 해 도장) · 가운데 중문 문지방(작은 해 도장) · 오른쪽 석양 안마당(해+달 도장)",
+   "fact": "六經 ① 三陽 — 太陽(表) · 少陽(半表半裏) · 陽明(裏)",
+   "hook": "대문 밖 = 겉(表) = 太陽 · 문지방 = 半表半裏 = 少陽 · 안마당 = 속(裏) = 陽明 / 소리: 태양광 패널(太陽) · 소용돌이(少陽) · 양면팬(陽明) — 밤의 안채(zds-15 三陰)와 짝"
+  },
+  {
+   "n": 1,
+   "obj": "물지게 진 검은 옷 일꾼이 대문 지붕에 큰 태양광 패널을 한 손으로 받쳐 붙임 · 패널이 해를 받아 번쩍",
+   "fact": "太陽 = 表 — 六經의 첫 관문 · 肌表 · 膀胱",
+   "hook": "지붕의 패널 → 「태양광 패널」 → 태양 → 太陽 · 집에 들어오는 첫 대문 = 첫 관문 · 겉 · 물지게 일꾼(정본) = 膀胱(足太陽)",
+   "target": "太陽(태양) · 膀胱"
+  },
+  {
+   "n": 2,
+   "obj": "대문 밖 두 남자(스님 · 담요 남자)가 한 손으로 뻣뻣한 목덜미를 움켜쥐고 덜덜 떪 · 각자 발치 물통 수면 위에 뜬 줄",
+   "fact": "太陽之爲病 脈浮 頭項強痛而惡寒 — 太陽病 提綱(1조)",
+   "hook": "목덜미 잡기 = 頭項強痛 · 떨림 = 惡寒 · 물 위에 뜬 줄 = 脈浮 — 대문 밖(太陽) 두 사람이 다 하는 몸짓"
+  },
+  {
+   "n": 3,
+   "obj": "땀을 줄줄 흘리는 스님이 계피 나뭇가지 지팡이를 짚고, 지팡이 끝에 매단 풍경이 바람에 땡그랑 흔들림 · 발치 물통 위 줄이 느슨히 늘어짐",
+   "fact": "太陽中風 = 表虛 — 發熱 · 汗出 · 惡風 · 脈浮緩 → 桂枝湯",
+   "hook": "스님(중) + 풍경 → 「중 풍경」 → 중풍 → 中風 · 땀 = 汗出(表虛) · 바람에 흔들리는 풍경 = 惡風 · 느슨한 뜬 줄 = 浮緩 · 계피 지팡이 → 계지 → 桂枝湯",
+   "target": "中風(중풍) · 桂枝湯(계지탕)"
+  },
+  {
+   "n": 4,
+   "obj": "회색 담요를 두른 바짝 마른 얼굴의 남자가 시커멓게 상한 바나나 송이를 내밀며 하얀 입김을 헐떡 · 뒤에서 노란 망토 마왕이 두 손으로 그 허리를 꽉 조임(허리에 붉은 번개) · 발치 물통 위 줄이 팽팽",
+   "fact": "太陽傷寒 = 表實 — 惡寒 · 身疼腰痛 · 無汗而喘 · 脈浮緊 → 麻黃湯",
+   "hook": "상한 바나나 → 「상한」 → 傷寒 · 담요 환자 = 傷寒(덱 공용) · 땀 없이 마른 얼굴 + 입김 = 無汗而喘 · 꽉 조임 = 表實 · 허리 번개 = 身疼腰痛 · 팽팽한 뜬 줄 = 浮緊 · 노란 망토 마왕 → 마황 → 麻黃湯",
+   "target": "傷寒(상한) · 麻黃湯(마황탕)"
+  },
+  {
+   "n": 5,
+   "obj": "석양 안마당 가운데 국자 든 노란 앞치마 요리사가 음식이 넘치도록 꽉 찬 경첩 달린 양면팬을 두 손으로 닫아 누름",
+   "fact": "陽明 = 裏 · 熱盛 — 胃腸의 裏熱實 (提綱: 胃家實是也)",
+   "hook": "양면팬 → 「양면」 → 양명 → 陽明 · 노란 앞치마 요리사(정본) = 胃(足陽明) · 터지게 꽉 찬 팬 = 胃家實 · 담장 안 깊숙한 마당 = 裏",
+   "target": "陽明(양명) · 胃"
+  },
+  {
+   "n": 6,
+   "obj": "두 바퀴 경운기 운전 자리에서 옷을 다 입은 남자가 붉은 열기를 뿜고 굵은 땀을 쏟으며 흰 큰 사발 물을 벌컥 들이켬 · 경운기 짐칸의 흰 호랑이가 그에게 푸른 냉기를 뿜음",
+   "fact": "陽明經證 = 四大(大熱·大汗·大渴·脈洪大) → 白虎湯 · 壯熱",
+   "hook": "경운기 → 「경」 → 經證(맨배의 「부」와 갈림) · 붉은 열기 = 大熱 · 壯熱 · 굵은 땀 = 大汗 · 큰 사발 = 大渴 · 흰 호랑이 → 백호 → 白虎湯 — 냉기로 맑혀 식힘",
+   "target": "經證(경증) · 白虎湯(백호탕)"
+  },
+  {
+   "n": 7,
+   "obj": "지는 석양 아래 북처럼 부푼 맨배로 누운 남자 · 금관 쓴 대왕 누런 황소가 꼭대기에 금빛 우승컵이 달린 우승기 장대로 그 배를 아래로 꾹 눌러 남자가 기겁 · 곁에서 망치 든 흰 초가 거듦",
+   "fact": "陽明腑證 = 痞滿燥實·日晡潮熱·譫語·便秘 → 承氣湯(大黃·芒硝)",
+   "hook": "우승기 → 「우승기」 → 승기 → 承氣湯 · 부푼 배 → 「부」 → 腑證 · 단단히 부푼 맨배 = 痞滿燥實 · 지는 해 = 日晡潮熱 · 아래로 누름 = 便秘를 내림 · 대왕 황소 → 대황 → 大黃 · 망치 든 초 → 망초 → 芒硝",
+   "target": "腑證(부증) · 承氣湯(승기탕)"
+  },
+  {
+   "n": 8,
+   "obj": "옷 입고 배가 평평한 경운기 남자(냉기 받음) ↔ 맨배가 부풀어 우승기 장대에 아래로 눌리는 남자",
+   "fact": "맺힘 없으면 經證(淸法·白虎湯) · 단단히 맺히면 腑證(下法·承氣湯)",
+   "hook": "맺힘 없는 배에 냉기 = 맑힘(淸法) · 경운기 「경」 = 經證 / 부풀어 맺힌 배를 아래로 = 내림(下法) · 부푼 배 「부」 = 腑證"
+  },
+  {
+   "n": 9,
+   "obj": "중문 문지방에 걸터선 남자 발밑 문지방 위에서 물이 소용돌이침 · 남자가 입에 소시지를 문 시계 호랑이(몸통이 둥근 자명종 · 수염이 시곗바늘)와 악수",
+   "fact": "少陽 = 半表半裏 → 和法 · 小柴胡湯",
+   "hook": "소용돌이 → 「소용」 → 소양 → 少陽 · 문지방(안팎 사이) = 半表半裏 · 소시지 + 호랑이 → 「소시 · 호」 → 소시호 → 小柴胡湯(시계 호랑이 = 柴胡) · 악수 = 和法",
+   "target": "少陽(소양) · 小柴胡湯(소시호탕)"
+  },
+  {
+   "n": 10,
+   "obj": "문지방 남자의 몸 — 세로로 왼쪽 반은 고드름 달린 푸른 얼음, 오른쪽 반은 불꽃 이는 붉은 열",
+   "fact": "寒熱往來 — 오한과 발열이 번갈아 옴(少陽病 · 瘧疾)",
+   "hook": "반은 얼음 · 반은 불 = 추위와 열이 번갈아 오감(예약표 368)"
+  },
+  {
+   "n": 11,
+   "obj": "문지방 남자가 다른 손으로 갈비 아래를 단단히 움켜쥠",
+   "fact": "胸脇苦滿 — 가슴과 옆구리가 그득하고 괴로움(少陽經 부위)",
+   "hook": "갈비 아래 움켜쥠 = 가슴 · 옆구리가 그득하고 괴로움"
+  },
+  {
+   "n": 12,
+   "obj": "문지방 남자의 얼굴 — 쓴 초록 혀를 내밀고 두 눈이 소용돌이 · 문지방 앞에 줄이 팽팽한 거문고",
+   "fact": "少陽之爲病 口苦 咽乾 目眩也 — 少陽病 提綱(263조) · 脈弦",
+   "hook": "초록 쓴 혀 = 口苦 · 마른 목 = 咽乾 · 소용돌이 눈 = 目眩(발밑 소용돌이 = 少陽과 한 무늬) · 거문고 줄 = 脈弦(덱 공용)",
+   "target": "少陽病 提綱"
+  },
+  {
+   "n": 13,
+   "kind": "review",
+   "obj": "한옥 바깥채 한 바퀴 — 패널 대문 / 스님 풍경 · 상한 바나나와 마왕 / 소용돌이 문지방 · 소시지 시계 호랑이 / 양면팬 · 경운기 흰 호랑이 · 우승기 황소",
+   "fact": "太陽 表: 中風 桂枝·傷寒 麻黃 / 陽明 裏: 經證 白虎·腑證 承氣 / 少陽 半表半裏: 小柴胡",
+   "hook": "태양광 — 중 풍경(계피) · 상한 바나나(마왕) / 양면팬 — 경운기(흰 호랑이) · 부푼 배(우승기 황소) / 소용돌이 — 소시지 시계 호랑이"
+  }
+ ],
+ "dictionary": [
+  {
+   "target": "太陽",
+   "reading": "태양",
+   "cue": "대문 지붕의 태양광 패널",
+   "decode": "태양광 → 태양 → 太陽",
+   "type": "포함",
+   "carriers": [
+    "태양광",
+    "패널"
+   ],
+   "score": 24,
+   "from": "p1 · p2 · p3 · p5"
+  },
+  {
+   "target": "中風",
+   "reading": "중풍",
+   "cue": "땀 흘리는 스님 지팡이 끝 풍경",
+   "decode": "중(스님) + 풍경 → 중풍",
+   "type": "잇기",
+   "carriers": [
+    "스님(중)",
+    "풍경"
+   ],
+   "score": 22,
+   "from": "p1 · p3"
+  },
+  {
+   "target": "桂枝湯",
+   "reading": "계지탕",
+   "cue": "계피 나뭇가지 지팡이",
+   "decode": "계피 가지 → 계지",
+   "type": "실물",
+   "carriers": [
+    "계피 나뭇가지 지팡이"
+   ],
+   "score": 21,
+   "from": "사전 · 여섯 안"
+  },
+  {
+   "target": "傷寒",
+   "reading": "상한",
+   "cue": "담요 남자가 내민 상한 바나나",
+   "decode": "상한 → 傷寒",
+   "type": "통째",
+   "carriers": [
+    "상한 바나나",
+    "담요(공용)"
+   ],
+   "score": 23,
+   "from": "p4 · p5 · p1(담요)"
+  },
+  {
+   "target": "麻黃湯",
+   "reading": "마황탕",
+   "cue": "허리를 조이는 노란 망토 마왕",
+   "decode": "마왕 → 마황",
+   "type": "가까운",
+   "carriers": [
+    "노란 망토 마왕"
+   ],
+   "score": 21,
+   "from": "사전 · p3"
+  },
+  {
+   "target": "陽明",
+   "reading": "양명",
+   "cue": "胃 요리사가 닫아 누르는 꽉 찬 양면팬",
+   "decode": "양면 → 양명",
+   "type": "가까운",
+   "carriers": [
+    "양면팬"
+   ],
+   "score": 19,
+   "from": "p1 · p3 · p4 · p5"
+  },
+  {
+   "target": "經證",
+   "reading": "경증",
+   "cue": "경운기 위 땀 쏟는 남자",
+   "decode": "경운기 → 경 → 經證(부증과 갈림)",
+   "type": "포함",
+   "carriers": [
+    "경운기"
+   ],
+   "score": 19,
+   "from": "p4"
+  },
+  {
+   "target": "白虎湯",
+   "reading": "백호탕",
+   "cue": "경운기 짐칸 흰 호랑이의 냉기",
+   "decode": "흰 호랑이 → 백호",
+   "type": "통째",
+   "carriers": [
+    "흰 호랑이"
+   ],
+   "score": 22,
+   "from": "공용 · 여섯 안"
+  },
+  {
+   "target": "腑證",
+   "reading": "부증",
+   "cue": "북처럼 부푼 맨배",
+   "decode": "부푼 → 부 → 腑證(경증과 갈림)",
+   "type": "포함",
+   "carriers": [
+    "부푼 배"
+   ],
+   "score": 20,
+   "from": "p4 · p6 · 보존"
+  },
+  {
+   "target": "承氣湯",
+   "reading": "승기탕",
+   "cue": "대왕 황소가 배를 누르는 우승기",
+   "decode": "우승기 → 승기",
+   "type": "포함",
+   "carriers": [
+    "우승기",
+    "우승컵"
+   ],
+   "score": 22,
+   "from": "p1 · p5"
+  },
+  {
+   "target": "大黃",
+   "reading": "대황",
+   "cue": "금관 쓴 대왕 누런 황소",
+   "decode": "대왕 황소 → 대황",
+   "type": "잇기",
+   "carriers": [
+    "황소(大黃 전용)"
+   ],
+   "score": 22,
+   "from": "사전"
+  },
+  {
+   "target": "芒硝",
+   "reading": "망초",
+   "cue": "망치 든 흰 초",
+   "decode": "망치 + 초 → 망초",
+   "type": "잇기",
+   "carriers": [
+    "망치 든 초"
+   ],
+   "score": 20,
+   "from": "사전"
+  },
+  {
+   "target": "少陽",
+   "reading": "소양",
+   "cue": "문지방 발밑 소용돌이",
+   "decode": "소용 → 소양",
+   "type": "가까운",
+   "carriers": [
+    "소용돌이"
+   ],
+   "score": 19,
+   "from": "p2"
+  },
+  {
+   "target": "小柴胡湯",
+   "reading": "소시호탕",
+   "cue": "소시지 문 시계 호랑이",
+   "decode": "소시(지) + 호(랑이) → 소시호",
+   "type": "잇기",
+   "carriers": [
+    "소시지",
+    "시계 호랑이(柴胡 사전)"
+   ],
+   "score": 24,
+   "from": "p5"
+  }
+ ],
+ "prompt_en": "Wide 16:9 bright detailed cartoon illustration, clean readable shapes. A traditional Korean hanok outer courtyard in warm late-afternoon light, shown as three zones from left to right. LEFT THIRD, outside the wooden main gate on a windy dirt road: on the tiled gate roof a large dark-blue solar panel glints in the sun; beside the gate post one worker in black clothes carrying a wooden water yoke with two buckets on his shoulders reaches up with one hand to steady the solar panel. Above the gate a small round plaque painted with one big sun. On the dirt road, two men in a row, each gripping the back of his stiff neck with one hand and shivering: (1) a bald Buddhist monk in gray robes, face dripping with sweat, leaning on a walking staff made of a brown cinnamon-bark branch, a small bronze wind chime hanging from the staff tip and swinging in the wind; at his feet a wooden water bucket with a rope floating slack and loose on the water surface. (2) a thin dry-faced man wrapped in a gray blanket, no sweat at all, panting white breath, holding out a bunch of rotten black bananas with flies; behind him a demon king in a long yellow cape squeezes his waist tightly with both hands, a red lightning-bolt shape at his lower back; at his feet a wooden water bucket with a rope floating pulled tight and straight on the water surface. CENTER THIRD, the inner middle gate: above it a small plaque painted with a small sun. One man stands straddling the wooden threshold; his body is split vertically, his left half pale-blue ice with icicles, his right half red with flames; his eyes are spirals and he sticks out a green tongue; one hand clutches his lower ribs; with the other hand he shakes the paw of a tiger whose round body is an alarm clock face with plain tick marks and whose whiskers are clock hands, the clock tiger holding a sausage in its mouth. Under the man's feet, water swirls in a small whirlpool on the threshold. On the ground in front of the threshold lies a Korean zither with tight strings. RIGHT THIRD, inside the wall, a deep courtyard glowing with sunset, a low setting sun on the horizon and a small plaque with a sun and a crescent moon above the courtyard gate: at top center a cook in a yellow apron holding a ladle presses shut a hinged two-sided grill pan stuffed so full that food bulges out. Lower left: a small two-wheeled Korean power tiller pulling a little cart; a fully clothed man sits on it, red heat waves rising from him and large sweat drops pouring, gulping water from a big plain white bowl; in the cart a white tiger with black stripes breathes a blue cold mist onto him. Lower right: a man lying on his back with a bare, hugely bloated drum-tight belly, face shocked; a big golden-brown bull wearing a small gold crown presses down on the belly with the pole of a triangular championship pennant topped by a small golden trophy cup; beside them a small white candle with a tiny face holds a little hammer. Exactly 12 figures: 7 men (worker, monk, blanket man, threshold man, cook, tiller man, belly man), the demon king, the clock tiger, the white tiger, the bull, the candle. No other people. No text, no letters, no numbers, no symbols anywhere in the image.",
+ "risks": [
+  "태양광 패널이 한옥 지붕 기와와 섞여 안 보일 수 있음 — 짙은 파란 격자 판으로 크게, 반사 빛. 안 되면 구역 편집",
+  "물지게 일꾼이 지게를 진 채 패널을 받치는 자세가 어색할 수 있음 — 패널은 이미 지붕에 있고 한 손만 닿아도 됨(지게 = 膀胱 정본은 꼭 남김)",
+  "스님 지팡이 끝 풍경이 너무 작거나 종(張從正 「종을 치는 장정」)처럼 크게 나올 수 있음 — 처마 풍경 꼴(작은 청동 물고기 추)로, 치는 동작 없이 바람에 흔들리게",
+  "상한 바나나가 그냥 익은 바나나로 읽힐 수 있음 — 시커멓게 무르고 파리가 나는 꼴로. 마왕 망토 노랑과 바나나 노랑이 섞이지 않게 바나나는 거의 검게",
+  "寒熱往來 반 얼음 반 불은 반드시 세로(왼쪽 · 오른쪽) — zds-15 厥陰 「머리 불 · 발 얼음 대야」(上熱下寒)와 헷갈리지 않게 발에 얼음 대야를 두지 않음",
+  "두 호랑이 혼동 — 흰 호랑이는 오른쪽 경운기 짐칸(흰 털 · 검은 줄), 시계 호랑이는 가운데 문지방(둥근 자명종 몸통 · 시곗바늘 수염 · 입에 소시지). 자명종 판에 숫자가 그려지면 구역 편집으로 눈금만",
+  "경운기가 트랙터 · 자동차로 나올 수 있음 — 두 바퀴 손잡이 긴 한국식 경운기 + 작은 짐수레. 경운기에서 김(증기)을 뿜게 하지 않음(증기 = 氣)",
+  "우승기가 그냥 깃발로 읽혀 引經 길잡이 · 天干 깃발과 섞일 수 있음 — 장대 꼭대기 금빛 우승컵 · 술 달린 삼각기, 글자 · 숫자 없이",
+  "큰 흰 사발이 zds-15 사약 사발로 읽히지 않게 붉은 소반 없이 손에만",
+  "양면팬이 보통 프라이팬(hp-04 炒 팬 셋)으로 나올 수 있음 — 경첩으로 위아래가 닫히는 두 쪽 팬",
+  "사람 · 짐승 12, 덩어리 7 — 한계 안이지만 오른쪽 안마당이 셋이라 빽빽함. 요리사 덩어리를 위로 올려 정거장 상자(짧은 변 240px)를 확보",
+  "소용돌이가 문지방에서 물웅덩이로 안 그려질 수 있음 — 안 되면 구역 편집. 소용돌이 눈(目眩)과 같은 무늬여야 함",
+  "글자 · 숫자 · 기호(도장 안의 해 · 달 그림 외) 금지 — 패널 격자 · 거문고 줄 수 · 시계 눈금은 세지 않음"
+ ],
+ "to_user": [
+  "小柴胡湯 꼴을 「작은 땔나무 + 호리병」에서 사전의 시계 호랑이(+ 소시지 = 소시호)로 바꿈 — 같은 자리 약속을 빌리는 hp-07(문지방 섶 단 = 小柴胡湯) · new-etc-30(장작 = 柴胡)은 아직 땔나무 꼴이다. 그 두 과도 시계 호랑이로 맞출지?",
+  "少陽 고리를 「소용돌이(소용 ≈ 소양)」로 정함 — 효자손 「소양(搔痒)」은 가려움이 少陽 증상처럼 외워질 위험 때문에 뺐다. 소용돌이가 약하다고 느끼면 재공모 대상"
+ ]
+}

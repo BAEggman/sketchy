@@ -1,0 +1,206 @@
+{
+ "lesson": "new-jq-14",
+ "title": "本神 ② 사유의 여섯 단계 — 心 → 意 → 志 → 思 → 慮 → 智 · 五臟 정신경향",
+ "place": "2층 사유 본부 — 아랫층 여섯 사람의 물건 연쇄 · 윗층 오장 세 방",
+ "layout": "위 1/3 = 윗층 세 방(왼쪽 초록 장군 칠판 · 가운데 융단 위 밀짚모자 농부 퍼즐 · 오른쪽 대머리 장사 도장과 검은 금고). 아래 2/3 = 아랫층 한 줄 여섯 칸, 왼쪽→오른쪽: ① 심장 임금 + 청록 상자 ② 의족 기록자 + 구슬 · 손가락 실 ③ 갈라진 바닥(지진) 위 꼼짝 않는 사람 + 돌좌대 구슬 · 황금 기둥 ④ 기둥 짚고 사포질 + 나무 토막 셋 ⑤ 여권 든 여행자 + 세발 망원경 · 창밖 황금 산 ⑥ 망원경 낀 노인 지휘봉 + 열린 청록 상자 · 보석 선반. 정거장 상자: 아랫층 칸마다 사람 전신(#2~#7), 윗층 방마다 하나(#8~#10), #1은 아랫층 전체 띠.",
+ "stations": [
+  {
+   "n": 0,
+   "kind": "frame",
+   "obj": "2층 사유 본부 단면 — 아랫층 여섯 사람이 앞 사람의 물건을 받아 쥔 채 제 물건으로 일하는 한 줄, 윗층 세 방에 초록 장군 · 밀짚모자 농부 · 대머리 장사",
+   "fact": "本神 사유 6단계(任物→處物 바통 연쇄)와 五臟(肝·脾·腎) 정신경향",
+   "hook": "앞 단계 물건을 쥔 손 = 因(말미암아) 연쇄 · 윗층 세 방 = 肝 · 脾 · 腎 경향"
+  },
+  {
+   "n": 1,
+   "obj": "아랫층 여섯 사람의 손 · 발 물건 한 줄 — 심장 · 나무 의족 · 갈라진 바닥(지진) · 사포 · 여권 · 지휘봉",
+   "fact": "사유 순서 = 心 → 意 → 志 → 思 → 慮 → 智 (意 · 志 순서 함정)",
+   "hook": "심장 · 의족 · 지진 · 사포 · 여권 · 지휘봉 → 첫 음절 「심 · 의 · 지 · 사 · 여 · 지」 → 「심, 의지, 사려, 지」 — 意志 · 思慮 두 낱말이 차례를 잡는다(의가 지보다 앞)",
+   "target": "心意志思慮智(심의지사려지)"
+  },
+  {
+   "n": 2,
+   "obj": "붉은 용포 · 작은 금관 임금 — 가슴에 빛나는 붉은 심장, 닫힌 청록 보물상자를 두 팔로 품에 맡고 심장에서 황금 구슬을 오른쪽으로 쏘아 보냄",
+   "fact": "所以任物者謂之心",
+   "hook": "가슴의 심장 → 「심장」 → 심 → 心 · 상자(物)를 품에 맡음 = 任物",
+   "target": "心(심)"
+  },
+  {
+   "n": 3,
+   "obj": "나무 의족을 한 기록자 — 날아온 황금 구슬을 왼손으로 받고, 오른손 집게손가락에 붉은 실을 꽁꽁 묶음",
+   "fact": "心有所憶謂之意 · 記而不忘者謂之意",
+   "hook": "나무 의족 → 「의족」 → 의 → 意 · 심장의 구슬을 받음 = 心有所憶 · 손가락에 실 = 記而不忘(new-jq-13 意와 같은 뜻)",
+   "target": "意(의)"
+  },
+  {
+   "n": 4,
+   "obj": "지진으로 발밑 바닥이 쩍 갈라지고 뒤 선반이 기울어도, 황금 구슬을 돌좌대에 박아 두고 우뚝 선 황금 기둥 곁에 두 발 딛고 꼼짝 않는 사람",
+   "fact": "意之所存謂之志 · 專意而不移者謂之志 · 意已決而卓有所立",
+   "hook": "갈라진 바닥 → 「지진」 → 지 → 志 · 앞 칸 「의족」과 이어 「의지(意志)」 · 구슬을 둠 = 所存 · 지진에도 안 움직임 = 專意而不移 · 우뚝 선 기둥 = 卓有所立",
+   "target": "志(지)"
+  },
+  {
+   "n": 5,
+   "obj": "왼손으로 앞 칸 황금 기둥을 짚은 채 오른손 사포로 나무 토막을 문질러 모양을 바꾸는 사람 · 발치에 모양이 다른 토막 셋",
+   "fact": "因志而存變謂之思",
+   "hook": "사포 → 「사포」 → 사 → 思 · 기둥을 짚음 = 因志 · 갈아 모양을 바꿈 = 存變",
+   "target": "思(사)"
+  },
+  {
+   "n": 6,
+   "obj": "사포질한 나무 토막을 겨드랑이에 끼고 한 손에 여권을 펼쳐 든 채 세발 받침 황동 망원경으로 창밖 먼 황금 산을 내다보는 여행자",
+   "fact": "因思而遠慕謂之慮",
+   "hook": "여권 → 「여권」 → 여(두음 · 본음 려) → 慮 · 앞 칸 「사포」와 이어 「사려(思慮)」 · 나무 토막을 낌 = 因思 · 망원경으로 먼 산 = 遠慕",
+   "target": "慮(려 · 여)"
+  },
+  {
+   "n": 7,
+   "obj": "황동 망원경을 겨드랑이에 낀 노인이 지휘봉을 휘두르자, 임금이 품었던 것과 같은 청록 보물상자에서 보석이 줄지어 날아올라 칸칸이 제자리로 들어감",
+   "fact": "因慮而處物謂之智",
+   "hook": "지휘봉 → 「지휘봉」 → 지 → 智 · 망원경을 낌 = 因慮 · 처음 그 상자의 물건을 부려 정리 = 處物 · 志(지진 — 땅이 흔들려도 멈춤, 셋째) ↔ 智(지휘봉 — 휘둘러 움직임, 마지막)",
+   "target": "智(지)"
+  },
+  {
+   "n": 8,
+   "obj": "윗층 왼쪽 방 — 초록 갑옷 장군이 신나서 펄쩍 뛰며 칠판에 도형과 화살표 계획도를 그림",
+   "fact": "肝 = 충동경향(관능 · 운동) — 계획 수립 · 창작",
+   "hook": "신나서 계획도를 그리는 초록 장군 = 肝 충동경향",
+   "target": "肝 충동경향"
+  },
+  {
+   "n": 9,
+   "obj": "윗층 가운데 방 — 무늬 융단 위에 앉은 밀짚모자 노란 옷 농부가 돋보기로 퍼즐 조각을 비교해 한 그림으로 맞춤",
+   "fact": "脾 = 융화경향(비교분석 · 심사숙고) — 기억을 통합 · 자기화",
+   "hook": "융단 → 「융단」 → 융 → 융화경향 · 돋보기로 비교해 퍼즐을 하나로 = 비교분석 · 통합 → 脾",
+   "target": "脾 융화경향"
+  },
+  {
+   "n": 10,
+   "obj": "윗층 오른쪽 방 — 검은 옷 대머리 장사가 서류에 붉은 도장을 꾹 눌러 찍고, 옆 문 열린 검은 쇠 금고에 두루마리를 넣음",
+   "fact": "腎 = 창조경향(작강관능 · 배설) — 최종 결정 · 저장",
+   "hook": "붉은 도장 꾹 · 검은 금고 보관 = 腎 최종 결정 · 저장",
+   "target": "腎 창조경향"
+  },
+  {
+   "n": 11,
+   "kind": "review",
+   "obj": "2층 본부 한 바퀴 — 아랫층 심장 → 의족 → 지진 → 사포 → 여권 → 지휘봉(청록 상자가 처음과 끝에) / 윗층 장군 · 융단 위 농부 · 장사",
+   "fact": "任物 心 → 憶·記而不忘 意 → 所存·不移·卓立 志 → 存變 思 → 遠慕 慮 → 處物 智 / 肝충동·脾융화·腎창조",
+   "hook": "심, 의지, 사려, 지 — 지진에 멈춘 志 · 지휘봉 휘두른 智"
+  }
+ ],
+ "dictionary": [
+  {
+   "target": "心",
+   "reading": "심",
+   "cue": "임금 가슴에서 빛나는 심장",
+   "decode": "심장 → 심 → 心(뜻도 같음)",
+   "type": "포함",
+   "carriers": [
+    "심장"
+   ],
+   "score": 23,
+   "from": "p1~p6"
+  },
+  {
+   "target": "意",
+   "reading": "의",
+   "cue": "나무 의족을 한 기록자",
+   "decode": "의족 → 의 → 意",
+   "type": "포함",
+   "carriers": [
+    "의족"
+   ],
+   "score": 23,
+   "from": "p5"
+  },
+  {
+   "target": "志",
+   "reading": "지",
+   "cue": "지진에 갈라진 바닥 위에서 꼼짝 않는 사람",
+   "decode": "지진 → 지 → 志 · 안 움직임 = 專意而不移",
+   "type": "포함",
+   "carriers": [
+    "지진"
+   ],
+   "score": 24,
+   "from": "p2"
+  },
+  {
+   "target": "思",
+   "reading": "사",
+   "cue": "사포로 나무 토막 모양을 바꿈",
+   "decode": "사포 → 사 → 思 · 모양 바꿈 = 存變",
+   "type": "포함",
+   "carriers": [
+    "사포"
+   ],
+   "score": 22,
+   "from": "p1~p6"
+  },
+  {
+   "target": "慮",
+   "reading": "려 · 여",
+   "cue": "여권을 펼쳐 들고 망원경으로 먼 산",
+   "decode": "여권 → 여(두음) → 려 → 慮",
+   "type": "포함",
+   "carriers": [
+    "여권"
+   ],
+   "score": 23,
+   "from": "p1~p6"
+  },
+  {
+   "target": "智",
+   "reading": "지",
+   "cue": "지휘봉을 휘둘러 상자 보석을 제자리로",
+   "decode": "지휘봉 → 지 → 智 · 부림 = 處物",
+   "type": "포함",
+   "carriers": [
+    "지휘봉"
+   ],
+   "score": 25,
+   "from": "p1 · p2 · p3 · p4"
+  },
+  {
+   "target": "心→意→志→思→慮→智",
+   "reading": "심의지사려지",
+   "cue": "의족→지진 · 사포→여권 이웃",
+   "decode": "심, 의지(意志), 사려(思慮), 지",
+   "type": "잇기",
+   "carriers": [
+    "의족",
+    "지진",
+    "사포",
+    "여권"
+   ],
+   "score": 23,
+   "from": "p1 · p4 · p5 합침"
+  },
+  {
+   "target": "脾 융화경향",
+   "reading": "융화",
+   "cue": "융단 위에서 퍼즐 맞추는 농부",
+   "decode": "융단 → 융 → 융화",
+   "type": "포함",
+   "carriers": [
+    "융단"
+   ],
+   "score": 17,
+   "from": "p2 · p4"
+  }
+ ],
+ "prompt_en": "Wide 16:9 cutaway illustration of a two-story 'thinking headquarters' building, seen from the front like a dollhouse with the front wall removed. GROUND FLOOR (bottom two-thirds of the image): one long room with six people standing in a single row from left to right, evenly spaced, each in its own clear area, each figure large (about half the image height). A small golden glowing ball travels from person 1 to person 4. Person 1 (far left): a king in a red royal robe with a small gold crown; a bright glowing red anatomical-style heart shape on his chest; he hugs a closed teal treasure chest in both arms; a small golden ball shoots out from the heart toward the right. Person 2: a scribe in a blue tunic with one clearly visible wooden peg leg instead of a lower right leg; he catches the golden ball in his left hand and is tightly tying a red string around the index finger of his right hand. Person 3: a man standing rock-still with both feet planted while an earthquake happens under him: the floor in his area only is cracked wide open with a jagged split, a shelf behind him tilts with a falling vase; beside him the golden ball sits fixed on a stone pedestal, and a tall upright golden pillar stands straight next to him. Person 4: a woman resting her left hand on person 3's golden pillar while her right hand rubs a sheet of sandpaper over a wooden block; three wooden blocks of different shapes lie at her feet with wood shavings. Person 5: a traveler in a hat with a sanded wooden block tucked under one arm, holding open a small plain dark-red passport booklet in the other hand, looking through a brass telescope on a tripod out of a window at a far-away golden mountain peak. Person 6 (far right): an old man in a brown long coat with a brass telescope tucked under his arm, waving a slender conductor's baton; a teal treasure chest identical to the king's stands open before him and colorful jewels fly out in a neat arc into the slots of a wooden sorting shelf. UPPER FLOOR (top third): three side-by-side rooms. Left room: a cheerful general in green armor jumping with excitement while drawing shapes and arrows on a chalkboard (no writing). Middle room: a farmer in yellow clothes and a straw hat sitting on a patterned woven rug, comparing jigsaw puzzle pieces with a magnifying glass and fitting them into one picture. Right room: a bald strong man in black clothes pressing a red stamp hard onto a paper, next to an open black iron safe holding rolled scrolls. Exactly nine people in total: six on the ground floor, three upstairs. Bright detailed cartoon illustration, clean readable shapes, warm lighting, each object large and clear. No text, no letters, no numbers, no symbols anywhere in the image.",
+ "risks": [
+  "의족 — 나무 의족이 작게 그려지거나 두 다리가 다 멀쩡하게 나올 수 있음: 편집으로 오른쪽 아랫다리를 굵은 나무 막대로",
+  "지진 금이 아랫층 전체로 번지거나 사람이 넘어지게 그려질 수 있음 — 셋째 칸 바닥에만, 사람은 꼿꼿이(구역 편집)",
+  "여권에 글자 · 문장(紋章)이 들어갈 수 있음 — 무늬 없는 붉은 수첩으로 지움",
+  "사포가 종이 · 수건처럼 보일 수 있음 — 거친 알갱이 질감과 나무 가루를 키움",
+  "지휘봉 끝 보석 날기가 마법봉처럼 보여도 됨 — 다만 별 · 반짝이 기호 금지",
+  "사람 수 아홉 — 창밖 · 윗층에 덤 인물이 생기면 지움",
+  "공용 인물 모습(임금 금관 · 장군 초록 갑옷 · 농부 밀짚모자 · 장사 대머리 검은 옷)이 바뀌지 않았는지 확인"
+ ],
+ "to_user": [
+  "윗층 肝 충동 · 腎 창조는 감사가 「교재 확인 필요」로 남긴 곳이라 소리 고리를 덧대지 않았다(脾만 융단). 교재에서 肝 = 계획 · 창작, 腎 = 결정 · 저장이 맞는지 확인되면 다음 판에 소리 고리를 붙일지 정해 주세요(충전기는 이미 두 번 쓰여 못 씀)."
+ ]
+}

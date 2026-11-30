@@ -2143,29 +2143,6 @@
       "original_wav_sha256": "baf4cd3417a5681a79b3cb51b3aba0e823c4c6a519da0605ae1c177d09ad8a8d",
       "original_wav_filename": "new-jq-06.full.wav"
     },
-    "new-jq-07#0": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s0__27c05d78ceb9.mp3",
-      "text": "들판을 달리는 증기기관차다. 증기, 곧 기가 기차를 움직인다. 오른쪽 기관차의 여섯 부분이 기의 여섯 기능이고, 왼쪽으로 끌려오는 화차 다섯은 붙들지 못해 새는 것들, 고섭 실조다. 기관차부터 보고, 화차를 앞에서 뒤로 본다.",
-      "text_sha256": "27c05d78ceb9c1ba707c8a34bcf51364d013c20b6885d0e9c96d2c6729dbe4b0",
-      "audio_sha256": "65aff97edaa0fb7a30503aa9040393db61dd2f0f1ee650101c72500a3a63b2d0",
-      "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
-      "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
-      "station_sha256": "cc0300502108cc6c25609c538d34c9b8483f4b61d4db83aaa25182136c03f8fe",
-      "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
-      "original_wav_filename": "new-jq-07.full.wav"
-    },
-    "new-jq-07#1": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s1__33471de0ac4b.mp3",
-      "text": "기관차 여섯 부분을 한 번에 짚는다. 피스톤이 밀고, 추동, 화실이 데우고, 온후, 배장기가 막고, 방어, 사슬이 붙들고, 고섭, 보일러가 바꾸고, 기화, 석탄이 먹인다, 영양. 기의 여섯 기능, 추동, 온후, 방어, 고섭, 기화, 영양.",
-      "text_sha256": "33471de0ac4b2743453ffacb5ed69561de848b18eaae73ae3dd8280270440c80",
-      "audio_sha256": "a9deb5050d17d7c93808a5a7e3f93788195918fbff7d431b28d22496fa433cc0",
-      "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
-      "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
-      "station_sha256": "ecbd1560a8369084bbb52bd344b12b4f9b5397f61dc44b6d4070f4cbbcd5f709",
-      "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
-      "original_wav_filename": "new-jq-07.full.wav",
-      "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로"
-    },
     "new-jq-07#2": {
       "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s2__5b079286b287.mp3",
       "text": "피스톤 막대가 큰 바퀴를 밀어 돌린다, 추동. 생장과 발육, 장부와 경락의 활동을 밀고, 혈을 만들어 돌리고 진액을 만들어 퍼뜨린다. 미는 힘이 약하면 혈이 멈춰 혈어가 된다.",
@@ -2186,18 +2163,6 @@
       "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
       "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
       "station_sha256": "f69a75ffe62ed23a0dc1fe02e1413218486ff8905ea43140beb6fb83c09448af",
-      "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
-      "original_wav_filename": "new-jq-07.full.wav",
-      "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로"
-    },
-    "new-jq-07#4": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s4__5501793a5733.mp3",
-      "text": "맨 앞 빨간 배장기가 선로를 가로막은 나뭇가지를 밀어내고 돌은 옆으로 흩어졌다, 방어. 위기가 몸 겉을 지키고 땀구멍을 여닫아 외사를 막는다. 사기소주 기기필허, 사기가 모여든 곳은 반드시 기가 허하다. 막는 힘이 약하면 감기에 잘 걸리고 저절로 땀이 난다.",
-      "text_sha256": "5501793a5733f50e4e82c15e9c3e16b5196ff1b68746b0bf37e235dd08486225",
-      "audio_sha256": "85b372ca8ffb7a4367a59d6565098abb67257165010619a22f8ef2d2fee81c27",
-      "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
-      "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
-      "station_sha256": "a47fc5eb4e63a4b9488c4e997f79867d86cf8fb9b50df502f9c59433bca4caf2",
       "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
       "original_wav_filename": "new-jq-07.full.wav",
       "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로"
@@ -2225,17 +2190,6 @@
       "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
       "original_wav_filename": "new-jq-07.full.wav",
       "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로"
-    },
-    "new-jq-07#7": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s7__e4532a52d633.mp3",
-      "text": "탄수차의 석탄 더미에서 삽이 석탄을 떠 올린다, 기관차에 먹일 밥이다. 영양, 먹여 준다. 기자 정신지근체야, 기는 정과 신의 뿌리와 꼭지다. 몸 곳곳에 영양을 대 준다.",
-      "text_sha256": "e4532a52d633339c2177890908c8798521ff1a1c4fe7f9bc1dadc6c4e498eacd",
-      "audio_sha256": "5116a365f9d9261dd53e036860013baf82c3c378e17362cfbef41bb3aa061c34",
-      "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
-      "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
-      "station_sha256": "33a15f60b41f375eb6a787462b39b6b94288df503bb3888812d91f4d594dcc83",
-      "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
-      "original_wav_filename": "new-jq-07.full.wav"
     },
     "new-jq-07#8": {
       "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s8__d3eee03493e8.mp3",
@@ -2294,17 +2248,6 @@
       "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
       "original_wav_filename": "new-jq-07.full.wav",
       "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로"
-    },
-    "new-jq-07#13": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s13__2bd019627c66.mp3",
-      "text": "다시 본다. 피스톤이 미는 추동, 화실이 데우는 온후 기주후지, 배장기가 막는 방어 사기소주 기기필허, 사슬이 붙드는 고섭 비통혈, 보일러가 바꾸는 기화 양화기 음성형, 석탄이 먹이는 영양 기자정신지근체. 붙들지 못하면, 붉은 탱크 출혈, 물탱크 유뇨, 야뇨, 한출, 진주 유정, 활정, 조설, 검은 깔때기 천식, 처진 화차 위하수, 탈항, 탈음.",
-      "text_sha256": "2bd019627c66153cff6b4e60c638ddf0f97c0e8630c49b5fb7f07b87c1471c78",
-      "audio_sha256": "bcd9264a797581dbd906aa844080708e75bac8fae821207afb8f04e15e981cee",
-      "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
-      "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
-      "station_sha256": "597b8072c3ffa6c283e1c11addee5ebe1c4c0fe5f36f19891d3c1da8813107ac",
-      "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
-      "original_wav_filename": "new-jq-07.full.wav"
     },
     "new-jq-08#0": {
       "src": "https://baeggman.github.io/sketchy-audio/new-jq-08__s0__d161a5f9bb94.mp3",
@@ -2431,18 +2374,6 @@
       "station_sha256": "a4b456fbc395aaaf4d4d09342a6a9961486fe57d892bd695cbdbfa1cb6250e7f",
       "original_wav_sha256": "e88e597fcd3b704aa7f56508a90792d21dd9dbbd04a8eb8046b71574dd9695ba",
       "original_wav_filename": "new-jq-09.full.wav"
-    },
-    "new-jq-09#3": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-jq-09__s3__edab66f13174.mp3",
-      "text": "돔 발치의 붉은 금고문, 생명의 문, 명문이다. 문 안 작은 방에 등불, 신과 흰 쌀자루, 정이 깃들었다, 제신정지소사, 온갖 신과 정이 머무는 집. 노심에 묶인 금빛 밧줄이 돔 벽을 타고 이 문까지 내려왔다, 노심이 문에 매여 있다. 원기지소계야, 원기가 매인 곳. 문 옆 주사위 3과 6, 난경 36난. 경악전서는 명문위원기지본이라 한다.",
-      "text_sha256": "edab66f131742df3bb6a4cec9d8d1b0b3815bbf26b3ef176e701a8adb8d85b5c",
-      "audio_sha256": "2bd6494a87efabb6ca399f39ff40da7e88cde1e2e9ab2a45911eebd0b494255d",
-      "image_sha256": "31edfeda7ab599d2d1bab002393d899c21a3975f91083801cd5cb6034c9c2285",
-      "source_commit": "2bc8494b849cbabffc9be1ec99dd0d2218443956",
-      "station_sha256": "1165ac9e7722bb943e68dbc2a2d5cb5e5011c4ab99e3bc062a0784cf7b6796b8",
-      "original_wav_sha256": "e88e597fcd3b704aa7f56508a90792d21dd9dbbd04a8eb8046b71574dd9695ba",
-      "original_wav_filename": "new-jq-09.full.wav",
-      "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로"
     },
     "new-jq-09#4": {
       "src": "https://baeggman.github.io/sketchy-audio/new-jq-09__s4__1f15f0b2741b.mp3",
@@ -2735,18 +2666,6 @@
       "original_wav_sha256": "7e96d326c94c4ba0c080e12d1c64d5c9891fdd2a298bbc901870c26dc68a426d",
       "original_wav_filename": "new-jq-16.full.wav"
     },
-    "new-jq-16#1": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-jq-16__s1__2f40b419eace.mp3",
-      "text": "흐름을 따라간다. 착즙기에서 짠 즙, 비위가 만든 수곡정기가 영기가 되어, 흰 옷 노인 폐의 풀무를 타고, 임금 심의 솥에 들어가 새빨갛게 변한다. 그리고 붉은 실, 맥을 따라 돈다, 심과 기가 밀어 맥관 안을 순행한다. 부맥자혈지부야, 맥은 혈의 곳간이자 길이다.",
-      "text_sha256": "2f40b419eace31b91ea0ee2f47759a78a979d601c9be477f13b7b323db64d128",
-      "audio_sha256": "9ef05ebc28b3341e9a1148a2e5005f2da8df25879a1182986a81b2b90d9b47f2",
-      "image_sha256": "ada5be9ba12581880930cfa4b747ec5fb44dc53a89933e93b61d358c5b4887c8",
-      "source_commit": "45d5387b86f370845bdb2f33f5f247f67b95420d",
-      "station_sha256": "322befeadfe97b539869253081f71dd442e384e95e94eccf3d9bde2cc985fecc",
-      "original_wav_sha256": "7e96d326c94c4ba0c080e12d1c64d5c9891fdd2a298bbc901870c26dc68a426d",
-      "original_wav_filename": "new-jq-16.full.wav",
-      "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로"
-    },
     "new-jq-16#2": {
       "src": "https://baeggman.github.io/sketchy-audio/new-jq-16__s2__1e99426f12bf.mp3",
       "text": "착즙기, 중초다. 농부 비가 곡식을 붓고, 영기, 요리사 위가 맑은 물을 붓는다, 진액. 둘을 짜서 즙을 받는다. 중초수기취즙 변화이적 시위혈, 혈의 두 성분은 영기와 진액이다. 영기자 비기진액 주지어맥 화이위혈도 같은 말이다.",
@@ -2755,17 +2674,6 @@
       "image_sha256": "ada5be9ba12581880930cfa4b747ec5fb44dc53a89933e93b61d358c5b4887c8",
       "source_commit": "45d5387b86f370845bdb2f33f5f247f67b95420d",
       "station_sha256": "831f949ca92c98acba2626b5ddfe685b99061124602c14bef8430a33f17dfedf",
-      "original_wav_sha256": "7e96d326c94c4ba0c080e12d1c64d5c9891fdd2a298bbc901870c26dc68a426d",
-      "original_wav_filename": "new-jq-16.full.wav"
-    },
-    "new-jq-16#3": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-jq-16__s3__0397c7591190.mp3",
-      "text": "임금, 심이 솥 밑 불을 지핀다, 심의 군화. 그 불에 즙이 쪄지듯 끓어 새빨개진다. 화의 색, 적색이다. 그래서 혈은 붉고 열기를 지닌 채 맥으로 들어간다.",
-      "text_sha256": "0397c7591190389f846f4de543c75c1de14173b0c31e4dc35ecffe2647ff5da6",
-      "audio_sha256": "23c2fb30f203efda784c0e19e668d9d1238e70ecf98afcc4a6b9c36a773211c1",
-      "image_sha256": "ada5be9ba12581880930cfa4b747ec5fb44dc53a89933e93b61d358c5b4887c8",
-      "source_commit": "45d5387b86f370845bdb2f33f5f247f67b95420d",
-      "station_sha256": "2588ffbac57cde12abfc252f9d2691f721d8a4f82ec2c7f60d8d2a0a085a26bf",
       "original_wav_sha256": "7e96d326c94c4ba0c080e12d1c64d5c9891fdd2a298bbc901870c26dc68a426d",
       "original_wav_filename": "new-jq-16.full.wav"
     },
@@ -3794,17 +3702,6 @@
       "original_wav_sha256": "0231801b227fc57ca0cb720aba7a1de7df4a5f3bf3ce4061dcf7ad5e0c248b53",
       "original_wav_filename": "new-gr-04.full.wav"
     },
-    "new-gr-04#5": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-gr-04__s5__5e05a0e7da57.mp3",
-      "text": "공장 전체를 본다. 날실 경맥, 얽는 실 낙맥, 그리고 안쪽 깊이 베틀에 실을 대는 방적기, 안으로 장부에 속하는 부분. 바깥 마네킹이 입은 천, 밖으로 체표에 이어지는 부분. 경락계통은 이 넷으로 짜였다.",
-      "text_sha256": "5e05a0e7da57fbefc3e9d93a758bca9f9ef3153dd94493a32a908b99c161e40a",
-      "audio_sha256": "ebbb37736b2cbbb9333cbbc7e2226f56ac87672ddf2859ee166b0ea524862727",
-      "image_sha256": "68f2524c8bcbefc2aaeb4dba1bafb1bb5555ecd69dffef355e4cf67f49ca9d54",
-      "source_commit": "cf2c1bb791f4f08ab3ffeac8a791d5c7ee7ef8fc",
-      "station_sha256": "47e57982e1a551ff82d09bad2bc2cb6ba25bf5dcd6eaf6e58b57ccb8681396a0",
-      "original_wav_sha256": "0231801b227fc57ca0cb720aba7a1de7df4a5f3bf3ce4061dcf7ad5e0c248b53",
-      "original_wav_filename": "new-gr-04.full.wav"
-    },
     "new-gr-04#6": {
       "src": "https://baeggman.github.io/sketchy-audio/new-gr-04__s6__7ac76096c0eb.mp3",
       "text": "왼쪽 남색 실패 선반이 경맥계통이다. 굵은 실패, 십이정경. 실 한 가닥이 갈라져 나와 아래 칸으로 내려간 실패, 십이경별, 정경에서 따로 갈라져 나가 깊이 들어간다. 모양이 별난 금빛 실패, 기경팔맥. 십이경별은 경맥계통이다, 반복 함정.",
@@ -3850,17 +3747,6 @@
       "original_wav_sha256": "0231801b227fc57ca0cb720aba7a1de7df4a5f3bf3ce4061dcf7ad5e0c248b53",
       "original_wav_filename": "new-gr-04.full.wav"
     },
-    "new-gr-03#0": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-gr-03__s0__ff3a6d34e54b.mp3",
-      "text": "육상 경기장이다, 경기장, 경기. 경락을 도는 기운이 경기다. 트랙을 돌고, 종소리에 출발하고, 발전기가 조명을 켠다. 경락이 하는 다섯 가지 일과, 경기를 이루는 영, 위, 종, 원을 차례로 본다.",
-      "text_sha256": "ff3a6d34e54bb59c1f4ee900dc83d3071532cccd0c964ca0724f699fea077c37",
-      "audio_sha256": "aec25d8a8523c707d25d6e5d16a342802183a9e792cbd7763176bfe8595a642c",
-      "image_sha256": "2cf2da6220fb5b34fcfd4ee1b96cb628eb3ae37ab49cc1086eba9a958707a425",
-      "source_commit": "a9d350f5a3e6a1813a506e75ff7f22f50672a667",
-      "station_sha256": "09e090dda7754120ae87ef8ed7a5825ea1a0509b92f54b908bca163383132003",
-      "original_wav_sha256": "0f1bde6ce3390219b39dc3c1a0f75b280a8da3f6b4752b9b63caf6ebb90c8a5b",
-      "original_wav_filename": "new-gr-03.full.wav"
-    },
     "new-gr-03#1": {
       "src": "https://baeggman.github.io/sketchy-audio/new-gr-03__s1__653886f3e548.mp3",
       "text": "트랙 위, 계주 선수가 바통을 넘긴다, 손과 손이 이어진다. 경락의 생리기능 다섯은 소통, 운수조절, 감응전도, 반응, 평형 유지. 첫째 소통, 안팎과 위아래, 장부와 기관을 이어 몸을 하나의 유기적 정체로 만든다.",
@@ -3891,17 +3777,6 @@
       "image_sha256": "2cf2da6220fb5b34fcfd4ee1b96cb628eb3ae37ab49cc1086eba9a958707a425",
       "source_commit": "a9d350f5a3e6a1813a506e75ff7f22f50672a667",
       "station_sha256": "70e933b8c884e0141dbbabbc524cbe065d62a67d94eaf8f6a029065ad1de4993",
-      "original_wav_sha256": "0f1bde6ce3390219b39dc3c1a0f75b280a8da3f6b4752b9b63caf6ebb90c8a5b",
-      "original_wav_filename": "new-gr-03.full.wav"
-    },
-    "new-gr-03#4": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-gr-03__s4__805df1ca081d.mp3",
-      "text": "오른쪽 둘째 칸, 어깨에 빨간 점이 떠올라 누르면 아프다, 반응. 경락은 병사를 막고, 속의 병을 겉 살갗에 드러낸다, 압통, 반응점. 병이 났을 때의 일이니 경락의 병리 작용은 반응이다.",
-      "text_sha256": "805df1ca081d50cbe590325f83b9b2f28e29da0ab8e9d8d9a705fd32c69ec8af",
-      "audio_sha256": "d1bf3559fc63b2c32db8ab656b7f4df7bcbf6043355b621500a5466564c38662",
-      "image_sha256": "2cf2da6220fb5b34fcfd4ee1b96cb628eb3ae37ab49cc1086eba9a958707a425",
-      "source_commit": "a9d350f5a3e6a1813a506e75ff7f22f50672a667",
-      "station_sha256": "00e2f148a8b9ea8870d79dc9fb2bea91c7ee676f117c52e604d94d30fdda8912",
       "original_wav_sha256": "0f1bde6ce3390219b39dc3c1a0f75b280a8da3f6b4752b9b63caf6ebb90c8a5b",
       "original_wav_filename": "new-gr-03.full.wav"
     },
@@ -3946,17 +3821,6 @@
       "image_sha256": "2cf2da6220fb5b34fcfd4ee1b96cb628eb3ae37ab49cc1086eba9a958707a425",
       "source_commit": "a9d350f5a3e6a1813a506e75ff7f22f50672a667",
       "station_sha256": "fcc0b180d32a69663e5da5b9472790fb8d252e44f75191a3d0189a2bd17365df",
-      "original_wav_sha256": "0f1bde6ce3390219b39dc3c1a0f75b280a8da3f6b4752b9b63caf6ebb90c8a5b",
-      "original_wav_filename": "new-gr-03.full.wav"
-    },
-    "new-gr-03#11": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-gr-03__s11__9fc292848159.mp3",
-      "text": "다시 본다. 계주 바통, 소통. 물 수레, 운수조절, 생리. 침에 찌릿, 감응전도, 치료. 붉은 아픈 점, 반응, 병리. 평균대, 평형 유지. 파란 선수와 갈색 개, 영, 위가 경락을 따라 돈다. 종소리, 종기, 추진. 왼쪽 가슴 손바닥, 허리. 발전기, 원기, 기초. 끝없는 트랙, 하루 오십 바퀴, 여환무단.",
-      "text_sha256": "9fc292848159e79084555582074ffe7b267fa23b29a6066ce677d8f5b7e71a2d",
-      "audio_sha256": "02bdf79e412ddea0adf91704b1342d6281251314acb06358c37c2dc1d92c8bef",
-      "image_sha256": "2cf2da6220fb5b34fcfd4ee1b96cb628eb3ae37ab49cc1086eba9a958707a425",
-      "source_commit": "a9d350f5a3e6a1813a506e75ff7f22f50672a667",
-      "station_sha256": "59f48e29e76d2dd8c8f8cf8392ba9b4b2403694e6bd71a25f3c04bd03b746081",
       "original_wav_sha256": "0f1bde6ce3390219b39dc3c1a0f75b280a8da3f6b4752b9b63caf6ebb90c8a5b",
       "original_wav_filename": "new-gr-03.full.wav"
     },
@@ -5975,28 +5839,6 @@
       "station_sha256": "ea2a33bef9a572cfc4ac4731021b2b21457a4328c5e8863e02073138c905f992",
       "original_wav_sha256": "e13b87aaa3bd914936aff5816eab3b98e4a417dd8843ad59c783564c8f21bc2b",
       "original_wav_filename": "new-gr-14.full.wav"
-    },
-    "new-gr-14#6": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-gr-14__s6__62d22dfa7d24.mp3",
-      "text": "기시와 종지를 광대 몸에 짚는다. 해 배지 광대, 양교는 바깥 복사뼈 아래 신맥에서 일어나 목덜미 풍지에 이른다. 교재 표의 끝은 풍지이고, 순행은 풍지를 지나 풍부에서 뇌로 들어간다. 문제집은 신맥, 풍부 짝도 맞는 보기로 둔다. 달 배지 광대, 음교는 발 안쪽 연곡에서 일어나 눈 안쪽 구석 정명에 이른다. 잠과 눈이 걸린 맥이라 끝이 눈과 머리다. 함께 묻는 것, 대는 계협에서 일어나고, 음유는 축빈에서 염천까지, 병은 고심통.",
-      "text_sha256": "62d22dfa7d243cd676e4703fe62db30be5f72d0f61bf4cd7613d57d7c02287a5",
-      "audio_sha256": "9bb16490d45b90eb3aca9d0915ffc8d162198b81dfd89e5b33c35992b25e0fdb",
-      "image_sha256": "ab7defee5642871a442fd64dfc197ee33ec506756ffa880fada337c7f6238ee0",
-      "source_commit": "ddb719167d1d744bf70dbcdc2ad8a9e756cf55da",
-      "station_sha256": "573a07448bb72682174ccfd6fc9a494e0840084bf03e3a55782c7eaf9b8f367c",
-      "original_wav_sha256": "88ac350f9bdae21ef1fc8471fe8e8c96508d60069527c7a71e03cbf066e7c9bb",
-      "original_wav_filename": "new-gr-14_s6-7.wav"
-    },
-    "new-gr-14#7": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-gr-14__s7__88af00069041.mp3",
-      "text": "다시 본다. 세로 리본을 묶는 가로 띠, 대맥, 유일한 횡행, 약속제맥, 병은 월사불화, 적백대하. 징 셋과 재판관, 계협에서 한 바퀴, 담경의 대맥, 오추, 유도. 안쪽 무리를 감싼 달 그물, 음유, 제음, 주리, 속영, 가슴 통증은 고심통. 바깥에 펼친 해 그물과 개, 양유, 제양, 주표, 속위. 죽마 광대, 뜬 눈과 감은 눈, 교맥, 안검 개합, 하지 운동, 오매. 양교 신맥, 풍지, 지나서 풍부, 뇌. 음교 연곡, 정명.",
-      "text_sha256": "88af00069041e2aed18e3bd183a8498d43d93312ea9ba5b1ec86da03f70af04d",
-      "audio_sha256": "2fc773eeec6271a0d96af76b8deaf3cdacc0e963f769e35e0365901d41ddb71e",
-      "image_sha256": "ab7defee5642871a442fd64dfc197ee33ec506756ffa880fada337c7f6238ee0",
-      "source_commit": "ddb719167d1d744bf70dbcdc2ad8a9e756cf55da",
-      "station_sha256": "7553906da065129b8bfcb3aff0d3b0f81e409d23848497e42d1a4b413257c5f7",
-      "original_wav_sha256": "88ac350f9bdae21ef1fc8471fe8e8c96508d60069527c7a71e03cbf066e7c9bb",
-      "original_wav_filename": "new-gr-14_s6-7.wav"
     },
     "new-gr-06#0": {
       "src": "https://baeggman.github.io/sketchy-audio/new-gr-06__s0__f126c4b3f860.mp3",
@@ -8791,5 +8633,192 @@
       "original_wav_filename": "hist-07a.full.wav"
     }
   },
-  "pending_review": {}
+  "pending_review": {
+    "new-gr-03#0": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-gr-03__s0__ff3a6d34e54b.mp3",
+      "text": "육상 경기장이다, 경기장, 경기. 경락을 도는 기운이 경기다. 트랙을 돌고, 종소리에 출발하고, 발전기가 조명을 켠다. 경락이 하는 다섯 가지 일과, 경기를 이루는 영, 위, 종, 원을 차례로 본다.",
+      "text_sha256": "ff3a6d34e54bb59c1f4ee900dc83d3071532cccd0c964ca0724f699fea077c37",
+      "audio_sha256": "aec25d8a8523c707d25d6e5d16a342802183a9e792cbd7763176bfe8595a642c",
+      "image_sha256": "2cf2da6220fb5b34fcfd4ee1b96cb628eb3ae37ab49cc1086eba9a958707a425",
+      "source_commit": "a9d350f5a3e6a1813a506e75ff7f22f50672a667",
+      "station_sha256": "09e090dda7754120ae87ef8ed7a5825ea1a0509b92f54b908bca163383132003",
+      "original_wav_sha256": "0f1bde6ce3390219b39dc3c1a0f75b280a8da3f6b4752b9b63caf6ebb90c8a5b",
+      "original_wav_filename": "new-gr-03.full.wav",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact · say · tts) — 다시 녹음"
+    },
+    "new-gr-03#4": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-gr-03__s4__805df1ca081d.mp3",
+      "text": "오른쪽 둘째 칸, 어깨에 빨간 점이 떠올라 누르면 아프다, 반응. 경락은 병사를 막고, 속의 병을 겉 살갗에 드러낸다, 압통, 반응점. 병이 났을 때의 일이니 경락의 병리 작용은 반응이다.",
+      "text_sha256": "805df1ca081d50cbe590325f83b9b2f28e29da0ab8e9d8d9a705fd32c69ec8af",
+      "audio_sha256": "d1bf3559fc63b2c32db8ab656b7f4df7bcbf6043355b621500a5466564c38662",
+      "image_sha256": "2cf2da6220fb5b34fcfd4ee1b96cb628eb3ae37ab49cc1086eba9a958707a425",
+      "source_commit": "a9d350f5a3e6a1813a506e75ff7f22f50672a667",
+      "station_sha256": "00e2f148a8b9ea8870d79dc9fb2bea91c7ee676f117c52e604d94d30fdda8912",
+      "original_wav_sha256": "0f1bde6ce3390219b39dc3c1a0f75b280a8da3f6b4752b9b63caf6ebb90c8a5b",
+      "original_wav_filename": "new-gr-03.full.wav",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact · say · tts) — 다시 녹음"
+    },
+    "new-gr-03#11": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-gr-03__s11__9fc292848159.mp3",
+      "text": "다시 본다. 계주 바통, 소통. 물 수레, 운수조절, 생리. 침에 찌릿, 감응전도, 치료. 붉은 아픈 점, 반응, 병리. 평균대, 평형 유지. 파란 선수와 갈색 개, 영, 위가 경락을 따라 돈다. 종소리, 종기, 추진. 왼쪽 가슴 손바닥, 허리. 발전기, 원기, 기초. 끝없는 트랙, 하루 오십 바퀴, 여환무단.",
+      "text_sha256": "9fc292848159e79084555582074ffe7b267fa23b29a6066ce677d8f5b7e71a2d",
+      "audio_sha256": "02bdf79e412ddea0adf91704b1342d6281251314acb06358c37c2dc1d92c8bef",
+      "image_sha256": "2cf2da6220fb5b34fcfd4ee1b96cb628eb3ae37ab49cc1086eba9a958707a425",
+      "source_commit": "a9d350f5a3e6a1813a506e75ff7f22f50672a667",
+      "station_sha256": "59f48e29e76d2dd8c8f8cf8392ba9b4b2403694e6bd71a25f3c04bd03b746081",
+      "original_wav_sha256": "0f1bde6ce3390219b39dc3c1a0f75b280a8da3f6b4752b9b63caf6ebb90c8a5b",
+      "original_wav_filename": "new-gr-03.full.wav",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact) — 다시 녹음"
+    },
+    "new-gr-04#5": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-gr-04__s5__5e05a0e7da57.mp3",
+      "text": "공장 전체를 본다. 날실 경맥, 얽는 실 낙맥, 그리고 안쪽 깊이 베틀에 실을 대는 방적기, 안으로 장부에 속하는 부분. 바깥 마네킹이 입은 천, 밖으로 체표에 이어지는 부분. 경락계통은 이 넷으로 짜였다.",
+      "text_sha256": "5e05a0e7da57fbefc3e9d93a758bca9f9ef3153dd94493a32a908b99c161e40a",
+      "audio_sha256": "ebbb37736b2cbbb9333cbbc7e2226f56ac87672ddf2859ee166b0ea524862727",
+      "image_sha256": "68f2524c8bcbefc2aaeb4dba1bafb1bb5555ecd69dffef355e4cf67f49ca9d54",
+      "source_commit": "cf2c1bb791f4f08ab3ffeac8a791d5c7ee7ef8fc",
+      "station_sha256": "47e57982e1a551ff82d09bad2bc2cb6ba25bf5dcd6eaf6e58b57ccb8681396a0",
+      "original_wav_sha256": "0231801b227fc57ca0cb720aba7a1de7df4a5f3bf3ce4061dcf7ad5e0c248b53",
+      "original_wav_filename": "new-gr-04.full.wav",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact · say · tts) — 다시 녹음"
+    },
+    "new-gr-14#6": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-gr-14__s6__62d22dfa7d24.mp3",
+      "text": "기시와 종지를 광대 몸에 짚는다. 해 배지 광대, 양교는 바깥 복사뼈 아래 신맥에서 일어나 목덜미 풍지에 이른다. 교재 표의 끝은 풍지이고, 순행은 풍지를 지나 풍부에서 뇌로 들어간다. 문제집은 신맥, 풍부 짝도 맞는 보기로 둔다. 달 배지 광대, 음교는 발 안쪽 연곡에서 일어나 눈 안쪽 구석 정명에 이른다. 잠과 눈이 걸린 맥이라 끝이 눈과 머리다. 함께 묻는 것, 대는 계협에서 일어나고, 음유는 축빈에서 염천까지, 병은 고심통.",
+      "text_sha256": "62d22dfa7d243cd676e4703fe62db30be5f72d0f61bf4cd7613d57d7c02287a5",
+      "audio_sha256": "9bb16490d45b90eb3aca9d0915ffc8d162198b81dfd89e5b33c35992b25e0fdb",
+      "image_sha256": "ab7defee5642871a442fd64dfc197ee33ec506756ffa880fada337c7f6238ee0",
+      "source_commit": "ddb719167d1d744bf70dbcdc2ad8a9e756cf55da",
+      "station_sha256": "573a07448bb72682174ccfd6fc9a494e0840084bf03e3a55782c7eaf9b8f367c",
+      "original_wav_sha256": "88ac350f9bdae21ef1fc8471fe8e8c96508d60069527c7a71e03cbf066e7c9bb",
+      "original_wav_filename": "new-gr-14_s6-7.wav",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact · say · tts) — 다시 녹음"
+    },
+    "new-gr-14#7": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-gr-14__s7__88af00069041.mp3",
+      "text": "다시 본다. 세로 리본을 묶는 가로 띠, 대맥, 유일한 횡행, 약속제맥, 병은 월사불화, 적백대하. 징 셋과 재판관, 계협에서 한 바퀴, 담경의 대맥, 오추, 유도. 안쪽 무리를 감싼 달 그물, 음유, 제음, 주리, 속영, 가슴 통증은 고심통. 바깥에 펼친 해 그물과 개, 양유, 제양, 주표, 속위. 죽마 광대, 뜬 눈과 감은 눈, 교맥, 안검 개합, 하지 운동, 오매. 양교 신맥, 풍지, 지나서 풍부, 뇌. 음교 연곡, 정명.",
+      "text_sha256": "88af00069041e2aed18e3bd183a8498d43d93312ea9ba5b1ec86da03f70af04d",
+      "audio_sha256": "2fc773eeec6271a0d96af76b8deaf3cdacc0e963f769e35e0365901d41ddb71e",
+      "image_sha256": "ab7defee5642871a442fd64dfc197ee33ec506756ffa880fada337c7f6238ee0",
+      "source_commit": "ddb719167d1d744bf70dbcdc2ad8a9e756cf55da",
+      "station_sha256": "7553906da065129b8bfcb3aff0d3b0f81e409d23848497e42d1a4b413257c5f7",
+      "original_wav_sha256": "88ac350f9bdae21ef1fc8471fe8e8c96508d60069527c7a71e03cbf066e7c9bb",
+      "original_wav_filename": "new-gr-14_s6-7.wav",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(say · tts) — 다시 녹음"
+    },
+    "new-jq-07#0": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s0__27c05d78ceb9.mp3",
+      "text": "들판을 달리는 증기기관차다. 증기, 곧 기가 기차를 움직인다. 오른쪽 기관차의 여섯 부분이 기의 여섯 기능이고, 왼쪽으로 끌려오는 화차 다섯은 붙들지 못해 새는 것들, 고섭 실조다. 기관차부터 보고, 화차를 앞에서 뒤로 본다.",
+      "text_sha256": "27c05d78ceb9c1ba707c8a34bcf51364d013c20b6885d0e9c96d2c6729dbe4b0",
+      "audio_sha256": "65aff97edaa0fb7a30503aa9040393db61dd2f0f1ee650101c72500a3a63b2d0",
+      "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
+      "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
+      "station_sha256": "cc0300502108cc6c25609c538d34c9b8483f4b61d4db83aaa25182136c03f8fe",
+      "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
+      "original_wav_filename": "new-jq-07.full.wav",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(say · tts) — 다시 녹음"
+    },
+    "new-jq-07#1": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s1__33471de0ac4b.mp3",
+      "text": "기관차 여섯 부분을 한 번에 짚는다. 피스톤이 밀고, 추동, 화실이 데우고, 온후, 배장기가 막고, 방어, 사슬이 붙들고, 고섭, 보일러가 바꾸고, 기화, 석탄이 먹인다, 영양. 기의 여섯 기능, 추동, 온후, 방어, 고섭, 기화, 영양.",
+      "text_sha256": "33471de0ac4b2743453ffacb5ed69561de848b18eaae73ae3dd8280270440c80",
+      "audio_sha256": "a9deb5050d17d7c93808a5a7e3f93788195918fbff7d431b28d22496fa433cc0",
+      "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
+      "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
+      "station_sha256": "ecbd1560a8369084bbb52bd344b12b4f9b5397f61dc44b6d4070f4cbbcd5f709",
+      "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
+      "original_wav_filename": "new-jq-07.full.wav",
+      "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact · say · tts) — 다시 녹음"
+    },
+    "new-jq-07#4": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s4__5501793a5733.mp3",
+      "text": "맨 앞 빨간 배장기가 선로를 가로막은 나뭇가지를 밀어내고 돌은 옆으로 흩어졌다, 방어. 위기가 몸 겉을 지키고 땀구멍을 여닫아 외사를 막는다. 사기소주 기기필허, 사기가 모여든 곳은 반드시 기가 허하다. 막는 힘이 약하면 감기에 잘 걸리고 저절로 땀이 난다.",
+      "text_sha256": "5501793a5733f50e4e82c15e9c3e16b5196ff1b68746b0bf37e235dd08486225",
+      "audio_sha256": "85b372ca8ffb7a4367a59d6565098abb67257165010619a22f8ef2d2fee81c27",
+      "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
+      "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
+      "station_sha256": "a47fc5eb4e63a4b9488c4e997f79867d86cf8fb9b50df502f9c59433bca4caf2",
+      "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
+      "original_wav_filename": "new-jq-07.full.wav",
+      "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact · say · tts) — 다시 녹음"
+    },
+    "new-jq-07#7": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s7__e4532a52d633.mp3",
+      "text": "탄수차의 석탄 더미에서 삽이 석탄을 떠 올린다, 기관차에 먹일 밥이다. 영양, 먹여 준다. 기자 정신지근체야, 기는 정과 신의 뿌리와 꼭지다. 몸 곳곳에 영양을 대 준다.",
+      "text_sha256": "e4532a52d633339c2177890908c8798521ff1a1c4fe7f9bc1dadc6c4e498eacd",
+      "audio_sha256": "5116a365f9d9261dd53e036860013baf82c3c378e17362cfbef41bb3aa061c34",
+      "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
+      "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
+      "station_sha256": "33a15f60b41f375eb6a787462b39b6b94288df503bb3888812d91f4d594dcc83",
+      "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
+      "original_wav_filename": "new-jq-07.full.wav",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact) — 다시 녹음"
+    },
+    "new-jq-07#13": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-jq-07__s13__2bd019627c66.mp3",
+      "text": "다시 본다. 피스톤이 미는 추동, 화실이 데우는 온후 기주후지, 배장기가 막는 방어 사기소주 기기필허, 사슬이 붙드는 고섭 비통혈, 보일러가 바꾸는 기화 양화기 음성형, 석탄이 먹이는 영양 기자정신지근체. 붙들지 못하면, 붉은 탱크 출혈, 물탱크 유뇨, 야뇨, 한출, 진주 유정, 활정, 조설, 검은 깔때기 천식, 처진 화차 위하수, 탈항, 탈음.",
+      "text_sha256": "2bd019627c66153cff6b4e60c638ddf0f97c0e8630c49b5fb7f07b87c1471c78",
+      "audio_sha256": "bcd9264a797581dbd906aa844080708e75bac8fae821207afb8f04e15e981cee",
+      "image_sha256": "70a07a8bcd6219a761c4892e3701d4934bac5c03812ca970765e3a22e307e8a5",
+      "source_commit": "a9b2822db8e4481c56481792c489530f0f33307b",
+      "station_sha256": "597b8072c3ffa6c283e1c11addee5ebe1c4c0fe5f36f19891d3c1da8813107ac",
+      "original_wav_sha256": "321b7a80b72dc4d473ddf704d9d4b73974490ba80b95567a33c6cdec224e0169",
+      "original_wav_filename": "new-jq-07.full.wav",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact · say · tts) — 다시 녹음"
+    },
+    "new-jq-09#3": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-jq-09__s3__edab66f13174.mp3",
+      "text": "돔 발치의 붉은 금고문, 생명의 문, 명문이다. 문 안 작은 방에 등불, 신과 흰 쌀자루, 정이 깃들었다, 제신정지소사, 온갖 신과 정이 머무는 집. 노심에 묶인 금빛 밧줄이 돔 벽을 타고 이 문까지 내려왔다, 노심이 문에 매여 있다. 원기지소계야, 원기가 매인 곳. 문 옆 주사위 3과 6, 난경 36난. 경악전서는 명문위원기지본이라 한다.",
+      "text_sha256": "edab66f131742df3bb6a4cec9d8d1b0b3815bbf26b3ef176e701a8adb8d85b5c",
+      "audio_sha256": "2bd6494a87efabb6ca399f39ff40da7e88cde1e2e9ab2a45911eebd0b494255d",
+      "image_sha256": "31edfeda7ab599d2d1bab002393d899c21a3975f91083801cd5cb6034c9c2285",
+      "source_commit": "2bc8494b849cbabffc9be1ec99dd0d2218443956",
+      "station_sha256": "1165ac9e7722bb943e68dbc2a2d5cb5e5011c4ab99e3bc062a0784cf7b6796b8",
+      "original_wav_sha256": "e88e597fcd3b704aa7f56508a90792d21dd9dbbd04a8eb8046b71574dd9695ba",
+      "original_wav_filename": "new-jq-09.full.wav",
+      "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact · say · tts) — 다시 녹음"
+    },
+    "new-jq-16#1": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-jq-16__s1__2f40b419eace.mp3",
+      "text": "흐름을 따라간다. 착즙기에서 짠 즙, 비위가 만든 수곡정기가 영기가 되어, 흰 옷 노인 폐의 풀무를 타고, 임금 심의 솥에 들어가 새빨갛게 변한다. 그리고 붉은 실, 맥을 따라 돈다, 심과 기가 밀어 맥관 안을 순행한다. 부맥자혈지부야, 맥은 혈의 곳간이자 길이다.",
+      "text_sha256": "2f40b419eace31b91ea0ee2f47759a78a979d601c9be477f13b7b323db64d128",
+      "audio_sha256": "9ef05ebc28b3341e9a1148a2e5005f2da8df25879a1182986a81b2b90d9b47f2",
+      "image_sha256": "ada5be9ba12581880930cfa4b747ec5fb44dc53a89933e93b61d358c5b4887c8",
+      "source_commit": "45d5387b86f370845bdb2f33f5f247f67b95420d",
+      "station_sha256": "322befeadfe97b539869253081f71dd442e384e95e94eccf3d9bde2cc985fecc",
+      "original_wav_sha256": "7e96d326c94c4ba0c080e12d1c64d5c9891fdd2a298bbc901870c26dc68a426d",
+      "original_wav_filename": "new-jq-16.full.wav",
+      "restamped": "2026-11-28 나 선 ①: 고리 · 속성 줄만 바뀜, 낭독 글 그대로",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact · say · tts) — 다시 녹음"
+    },
+    "new-jq-16#3": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-jq-16__s3__0397c7591190.mp3",
+      "text": "임금, 심이 솥 밑 불을 지핀다, 심의 군화. 그 불에 즙이 쪄지듯 끓어 새빨개진다. 화의 색, 적색이다. 그래서 혈은 붉고 열기를 지닌 채 맥으로 들어간다.",
+      "text_sha256": "0397c7591190389f846f4de543c75c1de14173b0c31e4dc35ecffe2647ff5da6",
+      "audio_sha256": "23c2fb30f203efda784c0e19e668d9d1238e70ecf98afcc4a6b9c36a773211c1",
+      "image_sha256": "ada5be9ba12581880930cfa4b747ec5fb44dc53a89933e93b61d358c5b4887c8",
+      "source_commit": "45d5387b86f370845bdb2f33f5f247f67b95420d",
+      "station_sha256": "2588ffbac57cde12abfc252f9d2691f721d8a4f82ec2c7f60d8d2a0a085a26bf",
+      "original_wav_sha256": "7e96d326c94c4ba0c080e12d1c64d5c9891fdd2a298bbc901870c26dc68a426d",
+      "original_wav_filename": "new-jq-16.full.wav",
+      "pending_since": "2026-11-30",
+      "pending_reason": "총강 대조 다름 28건(총강 기준): 정거장 글 바뀜(fact · say · tts) — 다시 녹음"
+    }
+  }
 }

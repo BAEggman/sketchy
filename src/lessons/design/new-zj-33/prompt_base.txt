@@ -1,0 +1,42 @@
+=== new-zj-33 三焦 ③ 有名無形 · 有形 논쟁 — Gemini 그림 지시문 (설계 2026-11-30 · new-zj-32 에서 나눔 · 아직 안 그림) ===
+차례: ① 바탕(B) 한 장 → ② 구역 편집 E1~E4(편집마다 새 물건 셋까지). 편집 때 나머지는 그대로 두라고 매번 적는다.
+모든 판: 16:9 가로 · 굵은 검은 윤곽 · 평평하고 밝은 색 · 글자 · 숫자 · 기호 · 간판 글씨 · 로고 · 효과음 글자 없음. 실존 인물 · 아는 캐릭터 · 상표 없음.
+new-zj-32 그림(사막 3층 빨래방)을 참고 그림으로 함께 넣고 「같은 건물 · 같은 인물 옷」이라고 적는다.
+
+--- B. 바탕 (한국어) ---
+16:9 가로 만화 그림. 굵은 검은 윤곽, 평평하고 밝은 색, 단순한 모양, 가벼운 유머. 글자 · 숫자 · 기호 · 간판 글씨 · 로고 · 효과음 글자를 어디에도 넣지 마라.
+장면: 참고 그림의 사막 3층 코인 빨래방을 조금 물러서서 본 모습. 건물은 화면 위쪽 가운데에 작게(화면 높이의 절반쯤), 앞벽 없는 단면 그대로. 건물의 **왼쪽 반**은 아지랑이 속 신기루처럼 반투명하게 아른거리고 윤곽이 물결친다. **오른쪽 반**은 두툼한 노란 기름막 벽으로 단단하다.
+- 층 안: 위층 안개, 가운데층 거품 통, 아래층 도랑과 횃불을 든 검은 옷 대머리 장사 · 큰 물탱크 곁 물장수. 입구 차양 위 선반에 고깃덩이 하나.
+- 건물 뒤 발전기와 주황 작업복 인부, 층마다 이어진 긴 전선.
+- 건물 앞 넓은 모래밭: 왼쪽에 아무것도 없는 빈 액자를 든 사람들의 줄(아직 얼굴만 단순하게), 오른쪽에 세탁기가 그려진 액자를 든 사람들의 줄. 두 줄 사이 바닥은 맑은 유리판.
+나머지 배경: 모래 언덕, 맑은 하늘. 글자 · 숫자 · 기호 없음.
+
+--- B. base (English) ---
+Please generate an image. A wide 16:9 landscape cartoon illustration. Bold black ink outlines, flat bright colors, simple clear shapes, gentle humor. Absolutely no text, no letters, no numbers, no signs, no logos, no labels, no sound-effect words, no writing anywhere.
+Scene: the same three-storey coin laundromat in the desert as in the reference image, seen from further back. The building is small, upper centre (about half the image height), still a cutaway with no front wall. The LEFT half of the building shimmers half-transparent like a mirage in heat haze, its outlines wavy. The RIGHT half has thick solid walls made of a yellow fatty membrane.
+- Inside: fog on the top floor, a foaming tub on the middle floor, a drain on the bottom floor with a bald strongman in black holding a torch and a water carrier next to a large water tank. On a shelf above the entrance awning, a chunk of meat.
+- Behind the building a generator and a worker in orange overalls, long cables running to each floor.
+- Wide sand in front: on the left a queue of people each holding an EMPTY picture frame (simple faces for now); on the right a queue of people each holding a picture frame with a washing machine in it. Between the two queues the ground is a clear glass plate.
+Background: dunes, clear sky. No text, letters, numbers or symbols anywhere.
+
+--- E1. 왼쪽 줄 앞 (새 물건 3) ---
+KO: 왼쪽 빈 액자 줄 앞쪽만 고쳐라. ① 맨 앞에 보라 난초 화분을 안고 펼친 책을 든 안경 노인, 발치에 빨간 이층 버스 위에 올라앉은 오징어. ② 그 곁에 붉은 갑옷 호위무사와 주황 작업복 인부가 빈 액자 하나를 함께 맞든다. ③ 줄 다음 자리에 가슴에 큰 붉은 꽃을 단 사람, 그 뒤에 커다란 알사탕 쟁반 위에서 낙타를 탄 아이가 금덩이를 안고 있다.
+EN: Edit only the front of the left queue (empty frames). 1) At the very front, an old man with glasses hugging a purple orchid pot and holding an open book; at his feet a squid sitting on top of a red double-decker bus. 2) Beside him a bodyguard in red armour and the worker in orange overalls hold ONE empty frame together. 3) Next in line a person with a big red flower pinned on his chest, and behind him a child riding a camel on a giant round-candy tray, hugging a gold nugget.
+
+--- E2. 왼쪽 줄 끝 (새 물건 3) ---
+KO: 왼쪽 빈 액자 줄 뒤쪽만 고쳐라. ① 왼쪽 위에 네 기둥 초가 원두막과 그로부터 내려오는 무지개색 미끄럼틀, 청록 비단 조끼의 흰 수염 노인이 겉에 줄만 그어지고 속은 텅 빈 투명 공을 내민다. ② 머리에 큰 자두 한 알을 얹고 자두 무늬 긴 천을 어깨에 두른 학자가 두툼한 붉은 입술이 달린 문 모양 책을 펼치자, 그가 든 빈 액자에서 안개 · 거품 · 물줄기가 쏟아져 나온다. ③ 천둥 구름이 걸린 작은 산을 등에 진 학자가, 메모 쪽지가 빼곡히 붙은 책을 겨드랑이에 끼고, 한 손으로 건물 왼쪽 반의 신기루 누각을 가리키며 다른 손으로 주황 인부의 발전기 전선 플러그를 뽑는다.
+EN: Edit only the back of the left queue. 1) Upper left, a four-post thatched melon-field hut with a rainbow-coloured slide coming down from it; an old man with a white beard in a teal silk vest holds out a clear ball with lines drawn only on its surface and nothing inside. 2) A scholar with one big plum on his head and a long plum-patterned cloth over his shoulders opens a book shaped like a door with big red lips; fog, foam and a stream of water pour out of the empty frame he holds. 3) A scholar carrying on his back a small mountain with a thunder cloud on top, a book stuffed with sticky note slips under his arm, points with one hand at the mirage pavilion of the building's left half and with the other pulls out the plug of the orange worker's generator cable.
+
+--- E3. 오른쪽 줄 (새 물건 3) ---
+KO: 오른쪽 세탁기 액자 줄만 고쳐라. ① 붉은 우산을 쓴 학자가 건물 오른쪽 반의 꺼진 전등 아래를 손전등으로 비추며 다른 손의 책을 펼쳐, 벽 안쪽을 두른 노란 기름막이 모든 방을 싸고 있음을 보인다. ② 그 곁 학자가 아코디언처럼 펼쳐져 바닥까지 길게 끌리는 그림책을 들고, 대머리 장사의 오른쪽 허리 아래 매달린 손바닥만 한 노란 기름 주머니를 가리킨다 — 주머니는 물장수 탱크와 마주 보고, 흰 줄 둘이 장사의 등을 따라 위로 올라간다. ③ 가슴에 장미를 단 놀란 얼굴 학자가 강아지를 데리고 건물 세 층을 통째로 감싼 커다란 투명 포장막을 두 팔로 안아 보인다.
+EN: Edit only the right queue (washing-machine frames). 1) A scholar under a red umbrella shines a flashlight into the dark right half of the building (lights off) while holding open a book in his other hand, showing a yellow fatty membrane lining the inner walls and wrapping every room. 2) Next to him a scholar holds a picture book folded like an accordion that unfolds all the way down to the ground, pointing at a palm-sized yellow fat pouch hanging below the RIGHT side of the bald strongman's waist — the pouch faces the water carrier's tank, and two white lines run up along the strongman's back. 3) A startled-looking scholar with a rose on his chest, with a puppy, hugs with both arms a huge clear wrapping film that wraps all three floors of the building at once.
+
+--- E4. 오른쪽 줄 끝 · 가운데 (새 물건 3) ---
+KO: 오른쪽 줄 끝과 두 줄 사이만 고쳐라. ① 당근을 들고 파도 무늬 옷을 입은 학자가 입구 선반의 고깃덩이에서 얇은 기름막을 벗겨 들고, 겨드랑이에 핏방울 하나 그려진 책을 낀다. ② 장화를 신은 순록이 말굽 자석으로 구멍이 송송 난 기름막 한 장을 끌어당긴다. ③ 두 줄 사이 맑은 유리 바닥 위에, 어깨에 앵무새를 얹은 학자가 두꺼운 법전 책을 펼치고, 대머리 장사가 아래층에서 든 횃불의 불길이 가운데 거품 통을 데우고 위층 가슴 높이까지 올라가는 것을 가리킨다.
+EN: Edit only the end of the right queue and the space between the two queues. 1) A scholar holding a carrot and wearing a wave-patterned robe peels a thin fatty film off the chunk of meat on the entrance shelf, with a book showing a single blood drop under his arm. 2) A reindeer wearing rubber boots pulls a fatty membrane full of little holes toward itself with a horseshoe magnet. 3) Between the queues, standing on a clear glass floor, a scholar with a parrot on his shoulder opens a thick law book and points at the flame of a torch held by the bald strongman on the bottom floor, rising to heat the foam tub in the middle and up to chest height on the top floor.
+
+--- 검수 ---
+- 왼쪽 반은 끝까지 아른거림(無形), 오른쪽 반은 끝까지 단단한 기름막(有形)인지.
+- 숫자 물건(이층 버스 + 오징어 · 삼지창)이 각자 한 쌍씩만인지.
+- 건물 · 장사 · 인부가 new-zj-32 와 같은 모양 · 옷인지.
+- 글자 꼴 획(책 표지 · 쪽지 · 법전)이 생기면 그 구역만 「무늬 없는 빈 면으로」 다시 편집.

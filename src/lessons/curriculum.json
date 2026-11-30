@@ -1116,6 +1116,22 @@
               "sub": "6. 命門"
             },
             {
+              "lesson": "new-zj-30",
+              "level": 2,
+              "prereq": [
+                "new-zj-07"
+              ],
+              "sub": "6. 命門"
+            },
+            {
+              "lesson": "new-zj-31",
+              "level": 3,
+              "prereq": [
+                "new-zj-30"
+              ],
+              "sub": "6. 命門"
+            },
+            {
               "lesson": "new-zj-08",
               "level": 2,
               "sub": "本神(五臟 공통)"
@@ -1136,6 +1152,22 @@
             {
               "lesson": "new-zj-10",
               "level": 2,
+              "sub": "六腑 · 7. 三焦"
+            },
+            {
+              "lesson": "new-zj-32",
+              "level": 2,
+              "prereq": [
+                "new-zj-10"
+              ],
+              "sub": "六腑 · 7. 三焦"
+            },
+            {
+              "lesson": "new-zj-33",
+              "level": 3,
+              "prereq": [
+                "new-zj-32"
+              ],
               "sub": "六腑 · 7. 三焦"
             },
             {
@@ -1476,6 +1508,22 @@
                 "zds-16"
               ],
               "sub": "外感熱病 — 三焦"
+            },
+            {
+              "lesson": "new-etc-32",
+              "level": 2,
+              "prereq": [
+                "new-etc-31"
+              ],
+              "sub": "外感熱病 — 溫病"
+            },
+            {
+              "lesson": "new-etc-33",
+              "level": 2,
+              "prereq": [
+                "new-etc-32"
+              ],
+              "sub": "外感熱病 — 溫病"
             }
           ]
         }

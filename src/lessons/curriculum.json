@@ -1508,6 +1508,22 @@
                 "zds-16"
               ],
               "sub": "外感熱病 — 三焦"
+            },
+            {
+              "lesson": "new-etc-32",
+              "level": 2,
+              "prereq": [
+                "new-etc-31"
+              ],
+              "sub": "外感熱病 — 溫病"
+            },
+            {
+              "lesson": "new-etc-33",
+              "level": 2,
+              "prereq": [
+                "new-etc-32"
+              ],
+              "sub": "外感熱病 — 溫病"
             }
           ]
         }

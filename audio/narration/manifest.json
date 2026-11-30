@@ -8668,6 +8668,127 @@
       "original_wav_filename": "B12.wav",
       "listening_checked": false,
       "recorded": "2026-11-29 가 선 ⑤ B12"
+    },
+    "hist-07a#0": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s0__5039c29bc735.mp3",
+      "text": "옆에서 본 돌계단이다. 맨 아래 진달래 칸에서 한 칸 올라 보름달, 또 한 칸 올라 넓은 평지에서 고리를 그대로 넘기고, 반 칸 위 유리문 앞에서 오리가 바둑판에 금감자를 놓는다. 높이가 곧 혈 수다.",
+      "text_sha256": "5039c29bc7355697eac5d7a3d66d137965c1a538d8b1df64794c260ceb71f5a9",
+      "audio_sha256": "3eac6e952714e497a9905ccd96a215aa3a0a305e471b79398530b2ec2e2d9c75",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "c7d8d292fd134c419728c0ec6f2dd2004d7ab769fdf0190e64dbd953b9ed5ca7",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
+    },
+    "hist-07a#1": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s1__70af6c76c8c9.mp3",
+      "text": "진달래 밭, 진나라다. 귀에 밀 이삭. 밀, 황보밀. 품에 갑옷 입은 새. 갑, 새 을, 갑을경. 교재 경락 장 한 줄은 왕조를 진시황의 진으로 적었다. 두 표기를 함께 둔다.",
+      "text_sha256": "70af6c76c8c9f3a3783aa5abdc8835a80035a3fe0cabc836875f3ebced423997",
+      "audio_sha256": "fa799c5f4657c5771d900dae64cb7da6969ba539cbc40ef1421225039946db5e",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "9e4a4966d13df68782dedc35eb7420fd39ba612b66483d11a77b2ddca6fdb3d4",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
+    },
+    "hist-07a#2": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s2__45757c7ed53a.mp3",
+      "text": "진달래 피는 삼사월에 구경. 삼, 사, 구, 삼백사십구 혈. 갑옷 덕에 지금껏 살아남았다. 현존하는 최초의 침구서. 교재 다른 줄은 최초 침구 교과서라 적는다.",
+      "text_sha256": "45757c7ed53a86cca51d9abd48cf07fa329d098afdbbafbff5f2c8185bf14016",
+      "audio_sha256": "8eee4674be88cf1d095496584279afd826571d29f2718db524db82abc60097c7",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "c43814edbf76c012e34cb89da0a6432c0545d7993e4b58de28f224c01b28625d",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
+    },
+    "hist-07a#3": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s3__6c9a8156e704.mp3",
+      "text": "문 위 솔가지, 북송. 주조공이 구리 쌍둥이를 빚었다. 동인 두 구. 쌍둥이인데 손가락 하나 들고 유일! 유일, 왕유일. 교재 한 줄은 생각할 유 자 왕유일로 적는다.",
+      "text_sha256": "6c9a8156e7046d6760a2065771d2491f59e43abf4f0c0a2f09652f0bf66dabfa",
+      "audio_sha256": "b760f5098c9ad92e301f1d17d8e6e642cc7fecb1ef5ec2463385f3a30cebaa74",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "6567d45a0777d1bec427a8c9b95f553738c1a875bc74922450ece6fdc6c37d9a",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
+    },
+    "hist-07a#4": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s4__c175cdb6f491.mp3",
+      "text": "쌍둥이가 보름달을 들어 올린다. 달이 열두 번 차면 음력 한 해, 삼백오십사 일. 삼백오십사 혈. 보기의 삼백오십이는 이유가 없는 수다.",
+      "text_sha256": "c175cdb6f491b669f333c3374eef03d0c83e87bce64767bf43fa2a5c6a5ae3a6",
+      "audio_sha256": "ba9b6a86c53eff5e317a3487acaab3088758d13dae1bf4b93cf52ece6c6524de",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "112f806f2a807b6d44082393bbcea802578f15469cd090c32bb358ee87a873cd",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
+    },
+    "hist-07a#5": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s5__a590991b3cc6.mp3",
+      "text": "문턱 밑 솔가지, 남송. 눈 찌푸리고 집중. 집중, 왕집중. 자에 싹이 절로 났다. 자생, 침구자생경. 제 몸 치수로 혈을 잡는 동신촌 취혈의 표준을 세웠다. 동인은 이 사람 것이 아니다.",
+      "text_sha256": "a590991b3cc61e5412fd7345e3ff27143a59a9a3bea262447072847a91817806",
+      "audio_sha256": "3c16c36e4f9ed15abaeaad7d8127bf5cc27ec773821133f3e5bab93aec2ce91e",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "2534cdfabf54dd668d974768fcbac29994d5123b2aff86b57b0b0a968aeb4811",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
+    },
+    "hist-07a#6": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s6__e2b3f719a65f.mp3",
+      "text": "넘기는 고리가 한 끗 벌어졌다. 한 바퀴 삼백육십에서 하나 모자라 삼백오십구. 자는 왕집중 손에 남고 넘어가는 것은 수뿐이다. 이 수는 교재 경락 장에만 있고, 교재 앞쪽 의학사 목록과 문제집 혈 수 문항에는 없다.",
+      "text_sha256": "e2b3f719a65f396e6cbf0a7bfd499863a54eef4091dce9be36d2b7e2902544bc",
+      "audio_sha256": "63d09127111620892e3279f9a8ddda88db19013cae5a55ab129860a1b0080074",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "580dddc73cb99c8bac67184ab86ad13ffe1427da26ce995d9ae3e8da436ab611",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
+    },
+    "hist-07a#7": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s7__08c312c38d18.mp3",
+      "text": "붉은 등롱 단 수양버들 섬, 명나라. 버들 양, 계주. 양계주. 겨드랑이에 대성당. 침구대성. 계주는 받은 바통 그대로 달리니 삼백오십구 그대로다.",
+      "text_sha256": "08c312c38d1825d5080b89c8c57cd028e1b93ff58dc099497d5e69703f620929",
+      "audio_sha256": "1471546e0b2e2a4fba4b52b975b6ad655585f04bac350ca8f3e2ab3f53abb73c",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "c5d821675d31c4d2c302d5e81dc8ffcdfeb71d4e5673b3aa7d7b8998bef97d13",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
+    },
+    "hist-07a#8": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s8__2394015a73d1.mp3",
+      "text": "맑은 유리문, 청나라. 흰 오리가 넙죽 절한다. 오리, 절, 오겸. 바둑판에 금감자. 의종금감. 바둑판은 본래 열아홉 줄씩, 점이 십구 곱하기 십구, 삼백육십일이다.",
+      "text_sha256": "2394015a73d1a604699b0758d3d6d0e652371bdc47cc25095aaae1649682b911",
+      "audio_sha256": "c1f5c00245354cfff7386e3a99f40b69c0bb53bf30da5019cefdbc36344864c3",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "0f912f9f14bcc737e41fbf963c6f29521f5e043a953cc5df0783e98c35c9aa73",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
+    },
+    "hist-07a#9": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s9__bfeb272eedbb.mp3",
+      "text": "양계주 침구대전, 이 보기는 틀린다. 대성당이 대성, 다음 과 서랍이 서봉의 대전이다. 왕집중 동인, 이 보기도 틀린다. 쌍둥이에 손 얹은 이는 주조공, 왕집중은 새싹 자만 쥔다. 백육십은 내경의 수로 이 계단 밖이다.",
+      "text_sha256": "bfeb272eedbb2f9be43b562984c0108be43a66188a9e5793464ba8c6cc46d4a3",
+      "audio_sha256": "9710265477e71d1d42d229675ff39c851056f853261f1f7b1559774f2654348d",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "217498bb0df11329ce6561fe78bebeadee5d38146c79218e3d67947cd578b2c6",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
+    },
+    "hist-07a#10": {
+      "src": "https://baeggman.github.io/sketchy-audio/hist-07a__s10__c7cea48fcfc5.mp3",
+      "text": "진달래 삼사월 구경, 보름달, 한 끗 벌어진 고리, 그대로 달리는 계주, 바둑판. 삼백사십구, 삼백오십사, 삼백오십구, 삼백오십구, 삼백육십일.",
+      "text_sha256": "c7cea48fcfc569ca46e5a01fe3f2ee975101baab0a2868a7fa3d4b5c00594913",
+      "audio_sha256": "71ccb430fafae57dbb41128860e3d1ac98b91c2fe8ed75a292fc0ac3ca6a0b1e",
+      "image_sha256": "1fd3e54beea6c153ce4c0fd801fc07765bd54b9e09323cfde1625df751812678",
+      "source_commit": "58dfad8b57c3513baebe74ad0cd53e6d7b6b783a",
+      "station_sha256": "f5576d98ce06ee989e633808f1efa6db8fab59e020f19c3bd407fdc03d7662e4",
+      "original_wav_sha256": "bf0e7b7f9b16f1b9f7c075faa8fca29d660e967ef9271c7d18e96919ddc1facc",
+      "original_wav_filename": "hist-07a.full.wav"
     }
   },
   "pending_review": {}

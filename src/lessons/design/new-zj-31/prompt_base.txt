@@ -1,0 +1,45 @@
+=== new-zj-31 命門 ③ 相火와 命門學說 — Gemini 그림 지시문 (설계 2026-11-30 · 아직 안 그림) ===
+차례: ① 바탕(B) 한 장 → ② 구역 편집 E1~E4(편집마다 새 물건 셋까지, 「~을 그려 넣어라」 꼴). 편집 때 나머지는 그대로 두라고 매번 적는다.
+모든 판: 16:9 가로 · 굵은 검은 윤곽 · 평평하고 밝은 색 · 글자 · 숫자 · 기호 · 간판 글씨 · 로고 · 효과음 글자 없음. 실존 인물 · 아는 캐릭터 · 상표 없음. 메달 · 성화대에 오륜 같은 상징 금지.
+
+--- B. 바탕 (한국어) ---
+16:9 가로 만화 그림. 굵은 검은 윤곽, 평평하고 밝은 색, 단순한 모양, 가벼운 유머. 글자 · 숫자 · 기호 · 간판 글씨 · 로고 · 효과음 글자를 어디에도 넣지 마라.
+장면: 가랑비 오는 대학 운동장. 왼쪽에 계단식 관중석이 있고 그 위에만 동그란 회색 비구름이 떠서 빗줄기를 내린다(운동장 나머지는 밝음). 가운데에 붉은 트랙이 타원으로 돈다. 오른쪽 끝에 강낭콩 모양 탑 두 채를 붙여 세운 모형이 있고, 그 꼭대기에 큰 금빛 성화대(아직 불 없음)가 있다. 그 앞에 세 단짜리 시상대(숫자 없음).
+트랙 위 횃불 이어달리기(왼쪽 → 오른쪽):
+- 첫 구간: 소나무 가지 아래, 동그란 부침개 한 장을 든 아기.
+- 둘째 구간: 금광 갱도 입구 앞, 옆구리에 젖소 무늬 우유 통을 차고 팔에 빨간 완장을 찬 주자가 횃불을 들고 달린다.
+- 셋째 구간: 작은 원두막 곁 붉은 물빛 시냇물을 건너, 격자무늬 표지의 책을 옆구리에 낀 주자가 횃불을 들고 쉬지 않고 달린다. 그의 횃불 곁 땅에만 초록 새싹이 돋는다.
+- 결승점: 봄꽃이 활짝 핀 강가에서 한 사람이 횃불을 높이 들어 성화대 쪽으로 뻗는다.
+나머지 배경: 잔디, 깃발 줄, 작은 응원 학생들. 글자 · 숫자 · 기호 없음.
+
+--- B. base (English) ---
+Please generate an image. A wide 16:9 landscape cartoon illustration. Bold black ink outlines, flat bright colors, simple clear shapes, gentle humor. Absolutely no text, no letters, no numbers, no signs, no logos, no labels, no rings symbol, no sound-effect words, no writing anywhere.
+Scene: a university sports ground in a light drizzle. On the left, tiered spectator stands; a single round grey rain cloud floats ONLY above the stands, raining on them (the rest of the field is bright). In the middle a red oval running track. At the far right a model of two kidney-bean-shaped towers joined side by side, with a big golden cauldron on top (no fire yet). In front of it a three-step winners' podium (no numbers).
+A torch relay runs on the track from left to right:
+- First leg: under a pine branch, a baby holding one round savoury pancake.
+- Second leg: in front of a gold-mine tunnel entrance, a runner with a cow-patterned milk can at his hip and a red armband carries a torch.
+- Third leg: next to a small thatched melon-field hut, a runner crosses a red-tinted stream with a book with a lattice-patterned cover tucked under his arm, carrying a torch, never stopping; green sprouts grow from the ground only near his torch.
+- Finish: on a river bank full of spring blossoms, a person stretches a torch high toward the cauldron.
+Background: grass, bunting, small cheering students. No text, letters, numbers or symbols anywhere.
+
+--- E1. 관중석 (새 물건 3) ---
+KO: 왼쪽 관중석만 고쳐라. 나머지는 그대로 둬라. ① 비구름 아래 관중석 앞줄에 빗물 받는 통 여섯을 놓아라: 흰 통과 붉은 통 한 쌍, 붉은 초승달 무늬 통 하나 — 이 셋은 엎어져 물이 쏟아졌다 / 짧은 관으로 서로 이어진 통 셋 / 그리고 속에 작은 황금 팽이가 도는 통 하나, 그 곁에 받침 막대 위 둥근 금 거울을 두고 다투는 두 사람. ② 검은 옷 대머리 장사가 비구름 쪽으로 입김을 길게 분다. ③ 투명한 물방울 속에 웅크린 아직 태어나지 않은 아기가 작은 물병을 쥐고 떠오르고, 그 곁 쇠사슬 감긴 금고에서 쌀빛 김이 비구름으로 올라간다. 글자 · 숫자 없음.
+EN: Edit only the stands on the left; keep everything else unchanged. 1) Under the rain cloud put six rain-catching buckets in the front row: a white bucket and a red bucket as a pair, and one bucket with a red crescent-moon pattern — these three are knocked over and spilling; three buckets joined to each other by short pipes; and one bucket with a small golden spinning top turning inside it, next to which two people argue over a round golden mirror on a stand. 2) A bald strongman in black clothes blows a long breath up toward the rain cloud. 3) An unborn baby curled inside a clear bubble floats up holding a small water bottle, and beside it rice-coloured steam rises from a chain-wrapped safe into the rain cloud. No text, no numbers.
+
+--- E2. 입구 · 출발선 (새 물건 3) ---
+KO: 트랙 출발선(왼쪽 아래)과 그 위 하늘만 고쳐라. ① 출발선 곁에 이끼 낀 돌문을 세우고 문 위에 커다란 눈 하나를 새겨라. 문 앞에서 보라 난초 화분을 안고 펼친 책을 든 안경 노인이 불 꺼진 횃불을 검은 옷 대머리 장사에게 건네는데, 둘이 서로 헷갈린 얼굴로 마주 본다. ② 출발선 위 하늘 구름 위에, 밝은 등불을 든 붉은 용포의 금관 임금과 그 곁 제자리에 횃불을 똑바로 세워 든 신하. ③ 출발선 땅에 다섯 가지 색 타일(초록 · 빨강 · 노랑 · 흰 · 검정)을 깔고, 그 가운데 횃불 하나가 꽂혀 있으며, 곁에 낡은 나무 세발 걸상 하나.
+EN: Edit only the starting line (lower left of the track) and the sky above it. 1) Beside the start, a mossy stone gate with one big eye carved above the doorway. In front of it, an old man with glasses hugging a purple orchid pot and holding an open book hands an unlit torch to a bald strongman in black clothes; the two look at each other, confused. 2) On a cloud in the sky above the start, a king in a red robe with a small gold crown holds up a bright lamp, and beside him a minister holds a torch straight up, standing in place. 3) On the ground at the start, tiles of five colours (green, red, yellow, white, black) with one torch planted in the middle, and next to it an old worn wooden three-legged stool.
+
+--- E3. 첫 구간 (새 물건 3) ---
+KO: 트랙 첫 구간(소나무 가지 아래 아기 둘레)만 고쳐라. ① 초록 갑옷 장군이 횃불을 들고 서 있고, 부침개 든 아기가 다른 손의 물바가지로 그 횃불에 물을 끼얹으며, 발로 기름통을 밀어낸다. ② 그 곁 아래쪽 소나무 가지 밑에, 앞치마 두른 엄마가 작은 용을 어깨에 얹고 등에 화살통을 메고, 팔에 구명 튜브를 걸었다. ③ 엄마 앞에서 검은 옷 대머리 장사의 배 위 작은 화로에서 오른 김이, 노란 옷 농부가 든 밥솥을 아래에서 데운다.
+EN: Edit only the first leg of the track (around the baby under the pine branch). 1) A general in green armour stands holding a torch; the pancake baby pours water onto that torch from a dipper in the other hand and pushes away an oil can with his foot. 2) Nearby under a lower pine branch, a mother in an apron with a small dragon on her shoulder and a quiver of arrows on her back, a life ring hanging on her arm. 3) In front of her, steam rising from a small brazier on the belly of a bald strongman in black clothes heats from below a rice pot held by a farmer in yellow.
+
+--- E4. 결승점 · 시상대 (새 물건 3) ---
+KO: 오른쪽 결승점과 시상대만 고쳐라. ① 강가 사람의 다른 손이 성화대 곁에서 조개를 옆구리에 낀 학자의 꼬치에 꿴 책을 가리키게 하고, 성화대에 불이 붙게 해라. ② 시상대 맨 위에 다 익은 갈색 도토리가 가득 찬 바구니를 든 사람이 벽에 걸린 해부 괘도(그림만, 글자 없음)를 손사래로 밀어내고, 그 발 앞 맞붙은 두 콩 위에서 대머리 장사의 물 주전자가 성화 불씨로 데워진다. ③ 시상대 곁에 낡은 청바지 천으로 지은 새 신발을 신은 사람이 쌓인 종이 더미를 상자 넷에 갈라 담는다: 오른쪽 콩에만 붉은 등 · 두 콩 사이 하트 모양 불씨 · 금빛 밧줄로 묶은 두 콩 · 콩 없이 불꽃만. 오륜 · 글자 · 숫자 없음.
+EN: Edit only the finish and the podium on the right. 1) The river-bank person's other hand points to a book threaded on a skewer held by a scholar with a big clam under his arm beside the cauldron; the cauldron now catches fire. 2) On the top step of the podium, a person holding a basket overflowing with ripe brown acorns waves away an anatomy wall chart (pictures only, no writing) with one hand, and at his feet, on two beans pressed together, a bald strongman's water kettle is being warmed by an ember from the cauldron. 3) Beside the podium, a person wearing new shoes made of old worn denim sorts a pile of papers into four boxes: one with a red lamp only on the right bean, one with a heart-shaped ember between two beans, one with two beans tied by a golden rope, and one with only a flame and no beans. No rings symbol, no text, no numbers.
+
+--- 검수 ---
+- 비구름은 관중석 위에만(트랙 · 성화대는 밝음) — 비(天癸)와 불(相火)이 섞이지 않게.
+- 횃불은 주자마다 하나 · 성화대 불은 E4 에서만.
+- 상자 넷 그림이 new-zj-30 부스 1 · 3 · 2 · 3번 유리 아래 돌방과 같은 꼴인지.
+- 글자 꼴 획(괘도 · 책 표지 · 깃발)이 생기면 그 구역만 「무늬 없는 빈 면으로」 다시 편집.

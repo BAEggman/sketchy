@@ -1,0 +1,54 @@
+=== new-zj-32 三焦 ② 有名無形 · 有形 논쟁과 부위 — Gemini 그림 지시문 (설계 2026-11-30 · 아직 안 그림) ===
+차례: ① 바탕(B) 한 장 → ② 구역 편집 E1~E6(편집마다 새 물건 셋까지). 편집 때 나머지는 그대로 두라고 매번 적는다.
+모든 판: 16:9 가로 · 굵은 검은 윤곽 · 평평하고 밝은 색 · 글자 · 숫자 · 기호 · 간판 글씨 · 로고 · 효과음 글자 없음. 실존 인물 · 아는 캐릭터 · 상표 없음.
+new-zj-10 그림(3층 코인 빨래방)이 있으면 그 건물 모양 · 층 색을 참고 그림으로 함께 넣는다.
+
+--- B. 바탕 (한국어) ---
+16:9 가로 만화 그림. 굵은 검은 윤곽, 평평하고 밝은 색, 단순한 모양, 가벼운 유머. 글자 · 숫자 · 기호 · 간판 글씨 · 로고 · 효과음 글자를 어디에도 넣지 마라.
+장면: 끝없는 모래 사막 한가운데, 이웃 건물 하나 없이 홀로 선 3층 코인 빨래방의 단면(앞벽이 없어 세 층 안이 보임). 건물의 **왼쪽 반**은 아지랑이 속 신기루처럼 반투명하게 아른거리고 윤곽이 물결친다. **오른쪽 반**은 두툼한 노란 기름막 벽으로 단단하다.
+- 위층: 다리미 김이 안개처럼 가득하고 그 김이 이슬로 맺혀 화분과 빨래를 적신다. 흰 도포의 노인과 붉은 용포에 작은 금관을 쓴 임금이 있다. 지붕에 짐이 들어오기만 하는 투입구(나가는 구멍 없음)로 쌀자루가 들어온다.
+- 가운데층: 거품이 부글부글 이는 큰 불림 통을 노란 옷 농부와 국자 든 요리사가 젓는다. 계단참에 초록 갑옷 장군.
+- 아래층: 배수 도랑으로 물과 찌꺼기가 쏟아져 한 방향 미끄럼 출구로 나간다. 검은 옷 대머리 장사와 큰 물탱크 곁 물장수.
+- 건물 뒤에 발전기가 있고, 삽 멘 주황 작업복 인부가 거기서 긴 전선을 층마다 잇는다.
+- 건물 앞 모래밭 왼쪽에 아무것도 없는 빈 액자를 든 사람들의 줄(아직 얼굴만 단순하게), 오른쪽에 세탁기가 그려진 액자를 든 사람들의 줄.
+나머지 배경: 모래 언덕, 맑은 하늘. 글자 · 숫자 · 기호 없음.
+
+--- B. base (English) ---
+Please generate an image. A wide 16:9 landscape cartoon illustration. Bold black ink outlines, flat bright colors, simple clear shapes, gentle humor. Absolutely no text, no letters, no numbers, no signs, no logos, no labels, no sound-effect words, no writing anywhere.
+Scene: in the middle of an endless sand desert, a three-storey coin laundromat stands completely alone, shown as a cutaway (no front wall, all three floors visible). The LEFT half of the building shimmers half-transparent like a mirage in heat haze, its outlines wavy. The RIGHT half has thick solid walls made of a yellow fatty membrane.
+- Top floor: steam from irons fills it like fog and condenses as dew drops on potted plants and laundry. An old man in a white robe and a king in a red robe with a small gold crown. On the roof an intake hatch that only lets things in (no exit hole) receives a rice sack.
+- Middle floor: a big soaking tub bubbling with foam, stirred by a farmer in yellow and a cook with a ladle. A general in green armour stands on the stair landing.
+- Bottom floor: a drain channel pours water and scraps out through a one-way slide exit. A bald strongman in black clothes, and a water carrier next to a large water tank.
+- Behind the building a generator; a worker in orange overalls with a shovel on his shoulder runs long cables from it to each floor.
+- On the sand in front: on the left a queue of people each holding an EMPTY picture frame (simple faces for now); on the right a queue of people each holding a picture frame with a washing machine in it.
+Background: dunes, clear sky. No text, letters, numbers or symbols anywhere.
+
+--- E1. 입구 · 경계 · 발전기 (새 물건 3) ---
+KO: 건물 입구 위와 층 경계, 발전기만 고쳐라. 나머지는 그대로 둬라. ① 입구 차양 위 선반에 셋을 나란히: 고깃덩이 하나 · 일렁이는 불꽃 하나 · 도끼 멘 나무꾼이 세 마디로 자른 통나무. ② 가운데층과 아래층 사이, 배꼽 모양 둥근 창 한 뼘 위에 Y자 물 가름 밸브 — 찌꺼기는 뒤쪽 도랑으로, 맑은 물은 앞쪽 물탱크로 갈라 보낸다. 곁에 가슴에 장미를 단 놀란 얼굴 학자가 강아지와 함께, 열두 칸짜리 서랍 없는 장에서 책 한 권을 꺼내 펼친다. ③ 발전기 위에 황금 삼지창을 세우고 그 끝에 물감 팔레트를 걸쳐라. 쌀이 지나가는 계단 기둥에는 황금 삼지창에 일렉기타를 기대 세워라. 글자 · 숫자 없음.
+EN: Edit only above the entrance, the floor boundaries and the generator; keep everything else unchanged. 1) On a shelf above the entrance awning, three things side by side: a chunk of meat, a flickering flame, and a woodcutter with an axe holding a log cut into three segments. 2) Between the middle and bottom floors, one hand-width above a round navel-shaped window, a Y-shaped water-splitting valve sending scraps back to the drain and clear water forward to the water tank. Beside it a startled-looking scholar with a rose on his chest, with a puppy, takes a book from a twelve-compartment cabinet (no drawers) and opens it. 3) Stand a golden trident on the generator with a paint palette hung on its tip; at the stair post where the rice passes, lean an electric guitar against another golden trident. No text, no numbers.
+
+--- E2. 왼쪽 줄 앞 (새 물건 3) ---
+KO: 왼쪽 빈 액자 줄 앞쪽만 고쳐라. ① 맨 앞에 보라 난초 화분을 안고 펼친 책을 든 안경 노인, 발치에 빨간 이층 버스 위에 올라앉은 오징어. ② 그 곁에 붉은 갑옷 호위무사와 주황 작업복 인부가 빈 액자 하나를 함께 맞든다. ③ 줄 다음 자리에 가슴에 큰 붉은 꽃을 단 사람, 그 뒤에 커다란 알사탕 쟁반 위에서 낙타를 탄 아이가 금덩이를 안고 있다.
+EN: Edit only the front of the left queue (empty frames). 1) At the very front, an old man with glasses hugging a purple orchid pot and holding an open book; at his feet a squid sitting on top of a red double-decker bus. 2) Beside him a bodyguard in red armour and the worker in orange overalls hold ONE empty frame together. 3) Next in line a person with a big red flower pinned on his chest, and behind him a child riding a camel on a giant round-candy tray, hugging a gold nugget.
+
+--- E3. 왼쪽 줄 끝 (새 물건 3) ---
+KO: 왼쪽 빈 액자 줄 뒤쪽만 고쳐라. ① 왼쪽 위에 네 기둥 초가 원두막과 그로부터 내려오는 무지개색 미끄럼틀, 청록 비단 조끼의 흰 수염 노인이 겉에 줄만 그어지고 속은 텅 빈 투명 공을 내민다. ② 긴 천을 어깨에 두르고 그 위로 커다란 만화풍 이 한 마리가 기어가는 학자가 두툼한 붉은 입술이 달린 문 모양 책을 펼치자, 그가 든 빈 액자에서 안개 · 거품 · 물줄기가 쏟아져 나온다. ③ 천둥 구름이 걸린 작은 산을 등에 진 학자가, 메모 쪽지가 빼곡히 붙은 책을 겨드랑이에 끼고, 한 손으로 건물 왼쪽 반의 신기루 누각을 가리키며 다른 손으로 주황 인부의 발전기 전선 플러그를 뽑는다.
+EN: Edit only the back of the left queue. 1) Upper left, a four-post thatched melon-field hut with a rainbow-coloured slide coming down from it; an old man with a white beard in a teal silk vest holds out a clear ball with lines drawn only on its surface and nothing inside. 2) A scholar with a long cloth over his shoulders, a big cartoon louse crawling on it, opens a book shaped like a door with big red lips; fog, foam and a stream of water pour out of the empty frame he holds. 3) A scholar carrying on his back a small mountain with a thunder cloud on top, a book stuffed with sticky note slips under his arm, points with one hand at the mirage pavilion of the building's left half and with the other pulls out the plug of the orange worker's generator cable.
+
+--- E4. 오른쪽 줄 (새 물건 3) ---
+KO: 오른쪽 세탁기 액자 줄만 고쳐라. ① 붉은 우산을 쓴 학자가 건물 오른쪽 반의 꺼진 전등 아래를 손전등으로 비추며 다른 손의 책을 펼쳐, 벽 안쪽을 두른 노란 기름막이 모든 방을 싸고 있음을 보인다. ② 그 곁 학자가 아코디언처럼 펼쳐져 바닥까지 길게 끌리는 그림책을 들고, 대머리 장사의 오른쪽 허리 아래 매달린 손바닥만 한 노란 기름 주머니를 가리킨다 — 주머니는 물장수 탱크와 마주 보고, 흰 줄 둘이 장사의 등을 따라 위로 올라간다. ③ 장미 강아지 학자(E1 과 같은 얼굴 · 옷)가 건물 세 층을 통째로 감싼 커다란 투명 포장막을 두 팔로 안아 보인다.
+EN: Edit only the right queue (washing-machine frames). 1) A scholar under a red umbrella shines a flashlight into the dark right half of the building (lights off) while holding open a book in his other hand, showing a yellow fatty membrane lining the inner walls and wrapping every room. 2) Next to him a scholar holds a picture book folded like an accordion that unfolds all the way down to the ground, pointing at a palm-sized yellow fat pouch hanging below the RIGHT side of the bald strongman's waist — the pouch faces the water carrier's tank, and two white lines run up along the strongman's back. 3) The rose-and-puppy scholar (same face and clothes as in E1) hugs with both arms a huge clear wrapping film that wraps all three floors of the building at once.
+
+--- E5. 오른쪽 줄 끝 · 가운데 (새 물건 3) ---
+KO: 오른쪽 줄 끝과 두 줄 사이만 고쳐라. ① 당근을 들고 파도 무늬 옷을 입은 학자가 입구 선반의 고깃덩이에서 얇은 기름막을 벗겨 들고, 겨드랑이에 핏방울 하나 그려진 책을 낀다. ② 장화를 신은 순록이 말굽 자석으로 구멍이 송송 난 기름막 한 장을 끌어당긴다. ③ 두 줄 사이 맑은 유리 바닥 위에, 어깨에 앵무새를 얹은 학자가 두꺼운 법전 책을 펼치고, 대머리 장사가 아래층에서 든 횃불의 불길이 가운데 거품 통을 데우고 위층 가슴 높이까지 올라가는 것을 가리킨다.
+EN: Edit only the end of the right queue and the space between the two queues. 1) A scholar holding a carrot and wearing a wave-patterned robe peels a thin fatty film off the chunk of meat on the entrance shelf, with a book showing a single blood drop under his arm. 2) A reindeer wearing rubber boots pulls a fatty membrane full of little holes toward itself with a horseshoe magnet. 3) Between the queues, standing on a clear glass floor, a scholar with a parrot on his shoulder opens a thick law book and points at the flame of a torch held by the bald strongman on the bottom floor, rising to heat the foam tub in the middle and up to chest height on the top floor.
+
+--- E6. 계단 (새 물건 2) ---
+KO: 가운데층 계단참만 고쳐라. ① 왕처럼 덩치 큰 아저씨가 진달래 떨기를 밟고 서서 초록 갑옷 장군의 어깨를 눌러 가운데층 의자 없는 바닥에 앉혀 둔다. ② 세 단짜리 큰 밀랍 초를 든 사람이 장군의 손을 잡아 아래층 쪽 계단으로 데려간다(장군은 반쯤 일어나 따라감).
+EN: Edit only the stair landing of the middle floor. 1) A big burly uncle built like a king, standing on a bunch of pink azaleas, presses down on the shoulders of the green-armoured general to keep him seated on the middle floor. 2) A person holding a big three-tier wax candle takes the general by the hand and leads him toward the stairs down to the bottom floor (the general half rises and follows).
+
+--- 검수 ---
+- 왼쪽 반은 끝까지 아른거림(無形), 오른쪽 반은 끝까지 단단한 기름막(有形)인지.
+- 숫자 물건(이층 버스 + 오징어 · 삼지창 + 팔레트 · 삼지창 + 일렉기타)이 각자 한 쌍씩만인지.
+- 장미 학자 두 번이 같은 얼굴 · 옷인지.
+- 글자 꼴 획(책 표지 · 쪽지 · 법전)이 생기면 그 구역만 「무늬 없는 빈 면으로」 다시 편집.

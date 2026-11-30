@@ -1,0 +1,50 @@
+=== new-zj-30 命門 ② 다섯 學說 — Gemini 그림 지시문 (설계 2026-11-30 · 아직 안 그림) ===
+차례: ① 바탕(B) 한 장 → ② 구역 편집 E1~E5(편집마다 새 물건 셋까지, 「~을 그려 넣어라」 꼴). 편집 때 나머지는 그대로 두라고 매번 적는다.
+모든 판: 16:9 가로 · 굵은 검은 윤곽 · 평평하고 밝은 색 · 글자 · 숫자 · 기호 · 간판 글씨 · 로고 · 효과음 글자 없음. 실존 인물 · 아는 캐릭터 · 상표 없음.
+
+--- B. 바탕 (한국어) ---
+16:9 가로 만화 그림. 굵은 검은 윤곽, 평평하고 밝은 색, 단순한 모양, 가벼운 유머. 글자 · 숫자 · 기호 · 간판 글씨 · 로고 · 효과음 글자를 어디에도 넣지 마라.
+장면: 대학교 잔디밭의 학술 축제. 화면 위쪽 가운데 멀리, 강낭콩 모양의 큰 탑 두 채가 나란히 선 대학 정문이 보인다. 앞쪽 잔디밭에 천막 지붕을 얹은 작은 부스 다섯 개가 왼쪽에서 오른쪽으로 한 줄로 서 있다. 부스마다 탁자 위에 **똑같은 강낭콩 모양 모형 한 쌍**(왼쪽 콩 · 오른쪽 콩)이 놓여 있다.
+- 1번 부스(맨 왼쪽): 오른쪽 콩에만 붉은 전등이 켜졌고 왼쪽 콩은 어둡다. 보라 난초 화분을 한 팔에 안고 다른 손에 펼친 책을 든 안경 쓴 노인. 그 앞에 분홍 진달래 떨기를 밟고 선, 왕처럼 덩치 큰 아저씨가 의자에 앉은 환자의 오른 손목 끝을 손가락으로 짚는다. 부스 뒤 붉게 켜진 초롱 위에, 긴 천을 어깨에 두른 학자가 두루마리를 펼쳐 노래한다.
+- 1번 부스 지붕 위에 네 기둥 초가 원두막이 있고, 거기서 2번 부스로 내려가는 무지개색 미끄럼틀이 걸려 있다. 청록 비단 조끼를 입은 흰 수염 노인이 흰 씨앗 두 알을 손에 쥐고 미끄러져 내려오며, 다른 손으로 금빛 밧줄 끝을 내민다.
+- 2번 부스: 금빛 밧줄이 두 콩을 하나로 단단히 감았다. 붉은 우산을 쓴 학자가 밧줄을 당긴다. 그 오른쪽에 가슴에 장미를 달고 강아지 곁에 선, 깜짝 놀란 얼굴의 학자.
+- 3번 부스(가운데): 두 콩 사이 공중에 작은 하트 모양 불씨가 불꽃 속에서 빛난다. 큰 조개를 옆구리에 끼고 꼬치에 꿴 책을 내미는 학자. 3번 부스 오른쪽 바닥은 맑은 유리로 되어 있다.
+- 4번 부스: 머리에 귤을 얹은 소년이 무릎에 펼친 책에 한 손을 얹고, 다른 손으로 두 콩 사이에서 속이 비쳐 보이는 황금 팽이를 돌린다.
+- 5번 부스(맨 오른쪽): 두 콩 아래에 작은 아치 문이 열려 있고 그 안에 따뜻한 불빛 속 아기 요람이 보인다. 2번 부스와 같은 장미 · 강아지 · 놀란 얼굴의 학자가 그 문 곁에 선다(같은 옷, 같은 얼굴).
+나머지 배경: 잔디, 깃발 줄, 구경하는 작은 학생들. 글자 · 숫자 · 기호 없음.
+
+--- B. base (English) ---
+Please generate an image. A wide 16:9 landscape cartoon illustration. Bold black ink outlines, flat bright colors, simple clear shapes, gentle humor. Absolutely no text, no letters, no numbers, no signs, no logos, no labels, no sound-effect words, no writing anywhere.
+Scene: an academic festival on a university lawn. Far away at the top centre stands a university gate made of two big kidney-bean-shaped towers side by side. In the foreground five small tent-roofed booths stand in one row from left to right. On every booth table sits the SAME pair of kidney-bean models (a left bean and a right bean).
+- Booth 1 (far left): only the RIGHT bean has a red lamp glowing; the left bean is dark. An old man with glasses hugs a purple orchid pot in one arm and holds an open book in the other hand. In front of the booth a big burly uncle, built like a king, stands on a bunch of pink azaleas and presses two fingers on the far end of the RIGHT wrist of a seated patient. Behind the booth, standing on a glowing red paper lantern, a scholar with a long cloth draped over his shoulders unrolls a scroll and sings.
+- On the roof of booth 1 stands a small four-post thatched melon-field hut; from it a rainbow-coloured slide runs down into booth 2. An old man with a white beard in a teal silk vest slides down holding two white seeds in one hand and holding out the end of a golden rope with the other.
+- Booth 2: the golden rope wraps both beans tightly together. A scholar under a red umbrella pulls the rope. To his right, a startled-looking scholar with a rose pinned on his chest stands next to a puppy.
+- Booth 3 (centre): between the two beans a tiny heart-shaped ember glows inside a small flame, floating in the air. A scholar carries a big clam under one arm and holds out a book threaded on a skewer. The floor on the right side of booth 3 is clear glass.
+- Booth 4: a boy with a tangerine on his head rests one hand on an open book on his lap and spins a see-through golden spinning top between the two beans with the other hand.
+- Booth 5 (far right): under the two beans a small arched door stands open, showing a baby cradle in warm light. The same rose-and-puppy startled scholar from booth 2 (same clothes, same face) stands beside this door.
+Background: grass, bunting, small student visitors. No text, letters, numbers or symbols anywhere.
+
+--- E1. 1번 부스 (새 물건 3) ---
+KO: 이 그림에서 1번 부스(맨 왼쪽)만 고쳐라. 나머지는 그대로 둬라. ① 안경 노인 발치에 황금 삼지창을 세워 꽂고, 그 가로대 위에 꼬리 여럿 달린 흰 여우가 웅크리게 해라. ② 오른쪽 콩 모형 꼭대기에, 그 콩을 껍데기 삼아 얹혀 사는 소라게를 그려라. ③ 초롱 위 학자의 어깨 천 위로 커다란 만화풍 이(머릿니) 한 마리가 기어가게 하고, 학자의 다른 손에 두툼한 붉은 입술이 달린 문 모양의 책을 쥐여라. 글자 · 숫자 없음.
+EN: Edit only booth 1 (far left); keep everything else unchanged. 1) Plant a golden trident upright at the old man's feet with a white many-tailed fox curled on its crossbar. 2) On top of the right bean model, draw a hermit crab living on it as if the bean were its borrowed shell. 3) Let one big cartoon louse crawl across the long cloth on the singing scholar's shoulders, and put in his other hand a book shaped like a small door with big red lips on it. No text, no numbers.
+
+--- E2. 2번 부스 (새 물건 3) ---
+KO: 2번 부스만 고쳐라. ① 부스의 줄 전등을 모두 꺼서 부스 안을 어둡게 하고, 우산 학자가 한 손에 든 책을 다른 손의 손전등으로 비추게 해라. ② 두 콩 아래에 유리 물탱크를 놓고, 그 물속에서 붉은 불로 된 작은 용이 헤엄치게 해라. ③ 장미 학자의 팔에 작은 새 날개가 덧붙은 책을 끼우고, 다른 손에 아래 반은 파란 물 · 위 반은 불꽃인 초롱을 두 콩 사이로 받쳐 들게 해라.
+EN: Edit only booth 2. 1) Switch off the booth's string lights so the booth is dark, and have the umbrella scholar shine a flashlight onto a book he holds in his other hand. 2) Put a glass water tank under the two beans with a small dragon made of red fire swimming inside the water. 3) Tuck a book with small bird wings attached to its spine under the rose scholar's arm, and in his other hand a lantern whose lower half is blue water and upper half is a flame, held up between the two beans.
+
+--- E3. 3번 부스 왼쪽 (새 물건 2) ---
+KO: 3번 부스 왼쪽만 고쳐라. ① 세운 척추 뼈 모형을 두고, 맨 아래에서 부채 꼬리 칠면조가 고개 숙여 절하는데, 그 칠면조 곁 마디에서 작은 하트 불씨가 빛나게 해라. ② 두 콩 사이 하트 불씨를 향해 줄지어 허리 굽혀 절하는 작은 관리 인형들, 그 줄 맨 끝에 작은 금관 쓴 붉은 용포 임금 인형도 절한다.
+EN: Edit only the left side of booth 3. 1) Add an upright spine-bone model; at its very bottom a fan-tailed turkey bows its head, and the vertebra right next to the turkey glows with a tiny heart-shaped ember. 2) A row of small official figurines bowing deeply toward the heart ember between the beans; at the end of the row even a king figurine in a red robe with a small gold crown bows.
+
+--- E4. 3번 부스 오른쪽 유리 바닥 아래 (새 물건 3) ---
+KO: 3번 부스 오른쪽의 맑은 유리 바닥 아래만 고쳐라. ① 유리 아래 작은 돌방, 그 안 웅덩이 물 위에 불꽃 하나가 떠 있다. ② 돌방 안 선비가 한 손에 돌판 책을 펼쳐 들고, 다른 손으로 붉은 가루가 묻은 목탁을 두드린다. ③ 돌방 곁 작은 탁자에 진수성찬(여러 그릇 가득 차린 잔칫상).
+EN: Edit only the area under the clear glass floor at the right of booth 3. 1) A small stone chamber under the glass, with a single flame floating on a pool of water inside. 2) A scholar inside the chamber holds an open stone-slab book in one hand and taps a wooden temple block (moktak) dusted with red powder with the other. 3) Next to the chamber, a small table laid with a lavish feast of many dishes.
+
+--- E5. 5번 부스 (새 물건 2) ---
+KO: 5번 부스만 고쳐라. ① 장미 학자 앞에 손을 번쩍 든 질문자 학생 하나. ② 장미 학자가 그 질문을 녹색 공책에 받아 적는다(공책은 학자 손에).
+EN: Edit only booth 5. 1) One student in front of the rose scholar raising a hand high to ask a question. 2) The rose scholar writes the question down in a green notebook held in his hand.
+
+--- 검수 ---
+- 부스 다섯의 콩 모형이 모두 같은 꼴인지(불 켜진 곳만 다름).
+- 장미 학자 두 번이 같은 얼굴 · 옷인지.
+- 글자 꼴 획(간판 · 책 표지 · 깃발)이 생기면 그 구역만 「무늬 없는 빈 면으로」 다시 편집.

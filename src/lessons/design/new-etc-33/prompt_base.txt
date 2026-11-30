@@ -1,0 +1,59 @@
+=== new-etc-33 溫病 각론 — Gemini 그림 지시문 (설계 2026-11-30 · 아직 안 그림) ===
+차례: ① 바탕(B) 한 장 → ② 구역 편집 E1~E6(편집마다 새 물건 셋까지). 편집 때 나머지는 그대로 두라고 매번 적는다.
+모든 판: 16:9 가로 · 굵은 검은 윤곽 · 평평하고 밝은 색 · 글자 · 숫자 · 기호 · 간판 글씨 · 로고 · 효과음 글자 없음. 실존 인물 · 아는 캐릭터 · 상표 없음.
+
+--- B. 바탕 (한국어) ---
+16:9 가로 만화 그림. 굵은 검은 윤곽, 평평하고 밝은 색, 단순한 모양, 가벼운 유머. 글자 · 숫자 · 기호 · 간판 글씨 · 로고 · 효과음 글자를 어디에도 넣지 마라.
+장면: 큰 유리 온실 농장의 안쪽 마당. 가운데 둥근 흙길이 있고, 그 둘레에 작은 유리 온실 여덟 동이 왼쪽 아래에서 시계 방향으로 둘러선다(앞쪽 줄 넷 · 뒤쪽 줄 넷, 단면이라 안이 보임). 동마다 계절 색이 다르다.
+1) 봄 동: 지붕에 풍차가 돈다. 한쪽 창은 벚꽃 바람, 맞은쪽 창은 눈이 쌓였는데 안은 따뜻해 김이 서렸다. 흰 도포 노인이 기침하며 어깨를 움츠린다.
+2) 봄 동: 새싹 화분이 가득한 온실.
+3) 여름 동: 지붕에 큰 수박. 땀범벅 남자가 물병을 들이켜고 국자 든 요리사가 화덕 앞에 섰다.
+4) 늦여름 동: 오후 볕이 낮게 비치고, 머리에 젖은 수건을 쓴 손님이 축 늘어져 앉았다.
+5) 가을 · 겨울 경계 동: 바닥에 낙엽과 첫눈이 섞였다.
+6) 가을 동: 맑은 볕 단풍 창과 서리 낀 창이 마주 본다.
+7) 겨울 · 봄 동: 비어 있다(편집에서 채움).
+8) 겨울 · 봄 동: 비어 있다(편집에서 채움).
+길 입구 한쪽에 빈 화분 넷이 엎어져 치워져 있다. 글자 · 숫자 · 기호 없음.
+
+--- B. base (English) ---
+Please generate an image. A wide 16:9 landscape cartoon illustration. Bold black ink outlines, flat bright colors, simple clear shapes, gentle humor. Absolutely no text, no letters, no numbers, no signs, no logos, no labels, no sound-effect words, no writing anywhere.
+Scene: the inner yard of a large glass greenhouse farm. A round dirt path in the middle, and around it eight small glass greenhouses arranged clockwise from the lower left (four in front, four behind, shown as cutaways so the insides are visible). Each house has its own season colour.
+1) Spring house: a windmill turns on its roof. One window shows cherry-blossom wind; the opposite window has snow piled outside but the inside is warm and steamy. An old man in a white robe coughs with hunched shoulders.
+2) Spring house: full of pots with green sprouts.
+3) Summer house: a big watermelon on the roof. A sweaty man gulps a water bottle; a cook with a ladle stands at a hearth.
+4) Late-summer house: low afternoon sunlight; a guest with a wet towel on his head sits slumped.
+5) Autumn/winter house: fallen leaves and first snow mixed on the floor.
+6) Autumn house: a sunny window with autumn maple leaves faces a frosted window.
+7) Winter/spring house: empty for now.
+8) Winter/spring house: empty for now.
+At the path entrance, four empty flower pots lie knocked over and pushed aside. No text, letters, numbers or symbols anywhere.
+
+--- E1. 봄 두 동 (새 물건 3) ---
+KO: 1번 · 2번 봄 동만 고쳐라. 나머지는 그대로 둬라. ① 1번 동 구석 낡은 둥지에 털이 조금 빠진 흰 비둘기가 앉아 펼친 책을 한 발로 누른다(선물 상자 없음). ② 1번 동에 큰 나뭇잎을 우산처럼 받치고 등에 흰 천사 날개를 단 사내가, 지붕에서 내려온 붉은 화살이 기침하는 노인을 먼저 치고 두 갈래로 갈라지는 것을 가리킨다 — 한 갈래는 국자 요리사 쪽으로 곧게, 한 갈래는 붉은 갑옷 호위무사 쪽으로 날카롭게 꺾인다. ③ 2번 동 바닥 흙 속에 눈송이가 묻힌 화분 둘: 하나는 저절로 불꽃이 솟아 새싹이 그을리고, 다른 하나는 문으로 들어온 손님이 툭 건드리자 불꽃이 솟는다. 곁에 검은 옷 대머리 장사가 바싹 마른 물동이를 들고 섰다.
+EN: Edit only spring houses 1 and 2; keep everything else unchanged. 1) In a corner of house 1, a slightly scruffy white dove sits on an old worn nest, pressing an open book with one foot (no gift box). 2) In house 1, a man holding a huge leaf as an umbrella with white angel wings on his back points at a red arrow that comes down from the roof, hits the coughing old man first, then splits in two — one branch goes straight to a cook with a ladle, the other bends sharply toward a bodyguard in red armour. 3) In house 2, two pots with a snowflake buried in the soil: one shoots a flame by itself, scorching its sprout; the other shoots a flame when a guest who just came in taps it. Beside them a bald strongman in black clothes holds a completely dry water jar.
+
+--- E2. 여름 동 (새 물건 3) ---
+KO: 3번 여름 동만 고쳐라. ① 수박을 든 손님이 문을 지나자마자 바닥의 파랑 칸을 건너뛰어 곧장 요리사 화덕으로 가고, 그 곁에 일꾼 하나가 바람 빠지듯 주저앉는다. ② 흙담 곁에서 자두를 든 사람이 굶주려 지친 그 일꾼을 가리킨다. 천장에서 내리쬐는 더운 볕과 바닥에서 피어오르는 축축한 김이 만나 수박 하나에 젖은 수건이 덮인다. ③ 다른 구석에서 수박 손님 하나가 얼음 띄운 음료를 들이켜며 찬바람 선풍기 앞에 서 있다.
+EN: Edit only summer house 3. 1) A guest carrying a watermelon, right after the door, skips over a blue floor tile and goes straight to the cook's hearth; next to it a worker collapses like a deflating balloon. 2) Beside an earthen wall, a person holding a plum points at that hungry, exhausted worker. Hot sun pressing down from the ceiling meets damp steam rising from the floor, and a wet towel falls over one watermelon. 3) In another corner, a watermelon guest gulps an iced drink while standing in front of a cold-air fan.
+
+--- E3. 여름 동 출구 (새 물건 3) ---
+KO: 3번 여름 동의 출구만 고쳐라. ① 장미 덩굴이 감긴 문 위에 봉황 한 마리가 앉아 잔 셋을 차례로 내민다: 얼음 띄운 맑은 물 잔 · 단 배즙 잔 · 검은 매실 잔. ② 출구 곁 미끄럼틀 입구를 밧줄로 막아 두었다. ③ 문밖에 작은 곁방 다섯이 서로 떨어져 서 있고 문은 모두 닫혀 있다.
+EN: Edit only the exit of summer house 3. 1) A phoenix sits on a door wrapped in rose vines and holds out three cups one after another: a clear iced water cup, a sweet pear-juice cup, and a cup with a black plum. 2) Beside the exit, the entrance of a slide is roped off. 3) Outside the door, five small side rooms stand apart from each other, all doors closed.
+
+--- E4. 늦여름 동 (새 물건 3) ---
+KO: 4번 늦여름 동만 고쳐라. ① 김을 내며 녹는 눈사람(가슴에 흰 백합)이 노란 옷 농부의 배 속에 고인 물과 창밖 젖은 바람이 서로 끌어당기는 것을 가리킨다. ② 벽에 빈 골짜기 모형이 걸렸고, 거기서 흘러온 물방울들이 결국 농부와 국자 요리사 방으로 모인다. ③ 오리가 축구공을 발로 누른 채 세 문 앞을 막아선다: 사우나 문 · 미끄럼틀 입구 · 보습 로션 통. 젖은 수건 손님의 수건 끝이 말라 김이 피고, 그 아래 붉은 핏방울 하나.
+EN: Edit only late-summer house 4. 1) A melting snowman giving off steam (a white lily on his chest) points at water pooled in the belly of a farmer in yellow and a wet wind from outside the window pulling toward each other. 2) An empty valley model hangs on the wall; water drops flowing from it all end up in the farmer's and the ladle cook's room. 3) A duck with one foot on a soccer ball blocks three doors: a sauna door, a slide entrance, and a moisturising lotion jar. The wet-towel guest's towel tip has dried and steams, with one red blood drop below it.
+
+--- E5. 가을 두 동 (새 물건 3) ---
+KO: 5번 · 6번 동만 고쳐라. ① 5번 동 바닥 흙을 뚫고 웅크렸던 권투 선수(장갑은 작게)가 늦게 일어난다 — 겉옷엔 서리, 가슴 주머니엔 작은 수박 조각과 젖은 수건. ② 그 곁에서 하프를 켜는 신하가 2번 동의 새싹 화분 쪽과 이 권투 선수를 두 손으로 나란히 가리킨다. ③ 6번 동: 단풍 창 아래 손님 곁엔 작은 풍차, 서리 창 아래 손님 곁엔 담요 — 둘 다 입술 · 코 · 손등이 갈라졌다. 서리 창 손님이 따뜻해지자 단풍 창 쪽으로 의자를 옮겨 앉는다.
+EN: Edit only houses 5 and 6. 1) In house 5, a crouching boxer (gloves small) breaks up through the soil and gets up late — frost on his coat, a small watermelon slice and a wet towel in his chest pocket. 2) Next to him a court minister playing a harp points with both hands, side by side, toward the sprout pots of house 2 and at this boxer. 3) In house 6: a guest under the maple window has a small windmill beside him, a guest under the frosted window has a blanket — both with cracked lips, noses and hands. As the frosted-window guest warms up, he moves his seat toward the maple window.
+
+--- E6. 겨울 · 봄 두 동 (새 물건 3) ---
+KO: 7번 · 8번 동만 고쳐라. ① 7번 동: 머리가 커다랗게 붉게 부어오른 사람이 문간에서 옆 사람에게 붓기를 옮기고, 어깨에 걸쳤던 담요가 흘러내리며, 머리 위 작은 풍차가 휙 돈다. 곁에 구명 튜브와 소독 스프레이 병. ② 8번 동: 목에 헌 붕대를 두른 아이들, 살갗에 붉은 모래알 같은 발진이 빽빽하다. 한 아이가 붉은 털 오랑우탄 인형을 안았다. ③ 8번 동 벽에 회중시계 하나와 기차역 건널목 · 신호등 그림 하나.
+EN: Edit only houses 7 and 8. 1) In house 7: a person whose head is hugely swollen and red passes the swelling to the person beside him at the doorway; a blanket slips off his shoulders and a small windmill spins fast above his head. Beside him a life ring and a disinfectant spray bottle. 2) In house 8: children with ragged bandages around their throats, their skin densely covered with red sand-grain-like rash. One child hugs a red-haired orangutan doll. 3) On the wall of house 8, a pocket watch and a picture of a railway crossing with a traffic light.
+
+--- 검수 ---
+- 동 여덟이 계절 차례(봄 · 봄 · 여름 · 늦여름 · 가을겨울 · 가을 · 겨울봄 · 겨울봄)인지.
+- 수박은 3번(과 5번 주머니 조각)에만, 젖은 수건은 4번(과 3번 덮개 · 5번 주머니)에만.
+- 권투 장갑이 두드러지지 않게(예약표 권투 장갑 = 甄權 · 運氣).
+- 글자 꼴 획(책 · 병 라벨 · 스프레이)이 생기면 그 구역만 「무늬 없는 빈 면으로」 다시 편집.

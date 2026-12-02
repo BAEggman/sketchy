@@ -948,7 +948,7 @@ main{ padding:14px var(--gut) 40px; max-width:1360px; margin:0 auto; }
     if (S.L !== L) {
       var carry = keepAuto && S.auto;
       stopAll(); setAuto(false); clearTimeout(lessonTimer); lessonGen++; paused = false; hideErr();
-      S.L = L; S.i = 0; S.sel = -1; S.heard = -1; S.lastId = id; mountStage(L);
+      S.L = L; S.i = wantStation(L); S.sel = -1; S.heard = -1; S.lastId = id; mountStage(L);
       if (carry) markAuto(true);
       ensurePlaylistFor(id);
     }
@@ -1248,9 +1248,17 @@ main{ padding:14px var(--gut) 40px; max-width:1360px; margin:0 auto; }
   function replaceUrl(id, mode) {
     try { history.replaceState(null, '', urlFor(id, mode)); } catch (e) { /* file:// 등 */ }
   }
+  // ?l=<과>&s=<정거장 번호> — SRS 카드에서 그 카드가 걸린 정거장으로 바로 연다(2026-12-02)
+  function wantStation(L) {
+    var s = new URLSearchParams(location.search).get('s');
+    if (s == null || !L || !L.stations) return 0;
+    for (var k = 0; k < L.stations.length; k++) if (String(L.stations[k].n) === s) return k;
+    return 0;
+  }
   function route() {
     var q = new URLSearchParams(location.search);
     var id = q.get('l') || (location.hash ? location.hash.slice(1) : '');
+    if (id && byId[id] && S.L === byId[id] && q.get('s') != null) S.i = wantStation(S.L);
     if (id && byId[id]) openLesson(id, q.get('m') || 'tour');
     else showList(id || null);
   }

@@ -1145,5 +1145,156 @@
    "zds-01"
   ],
   "from": "PR16 그림 고침 뒤"
+ },
+ "N147": {
+  "n": 11,
+  "chars": 1976,
+  "lessons": [
+   "hist-05a",
+   "hist-10"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N148": {
+  "n": 9,
+  "chars": 1785,
+  "lessons": [
+   "hist-10",
+   "hp-14"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N149": {
+  "n": 7,
+  "chars": 1960,
+  "lessons": [
+   "hp-14",
+   "new-etc-07"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N150": {
+  "n": 10,
+  "chars": 1951,
+  "lessons": [
+   "new-etc-07",
+   "new-etc-17"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N151": {
+  "n": 9,
+  "chars": 2073,
+  "lessons": [
+   "new-etc-17",
+   "new-etc-27"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N152": {
+  "n": 9,
+  "chars": 1964,
+  "lessons": [
+   "new-etc-27",
+   "new-jq-14"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N153": {
+  "n": 9,
+  "chars": 2033,
+  "lessons": [
+   "new-jq-14",
+   "new-uk-05"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N154": {
+  "n": 6,
+  "chars": 1837,
+  "lessons": [
+   "new-uk-05"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N155": {
+  "n": 8,
+  "chars": 2059,
+  "lessons": [
+   "new-uk-05",
+   "new-zj-03"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N156": {
+  "n": 9,
+  "chars": 2003,
+  "lessons": [
+   "new-zj-03",
+   "new-zj-10"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N157": {
+  "n": 11,
+  "chars": 2024,
+  "lessons": [
+   "new-zj-10",
+   "new-zj-22",
+   "new-zj-28"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N158": {
+  "n": 10,
+  "chars": 1876,
+  "lessons": [
+   "new-zj-28"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N159": {
+  "n": 12,
+  "chars": 2088,
+  "lessons": [
+   "new-zj-28",
+   "pilot-wangbing",
+   "suchi-gabo1"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N160": {
+  "n": 8,
+  "chars": 1941,
+  "lessons": [
+   "suchi-gabo1",
+   "yyox-10"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N161": {
+  "n": 10,
+  "chars": 2047,
+  "lessons": [
+   "yyox-10"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N162": {
+  "n": 8,
+  "chars": 2002,
+  "lessons": [
+   "yyox-10",
+   "zds-03"
+  ],
+  "from": "PR17 그림 고침 뒤"
+ },
+ "N163": {
+  "n": 1,
+  "chars": 618,
+  "lessons": [
+   "zds-03"
+  ],
+  "from": "PR17 그림 고침 뒤"
  }
 }

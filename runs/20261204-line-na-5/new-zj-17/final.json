@@ -1,0 +1,288 @@
+{
+ "lesson": "new-zj-17",
+ "title": "五輪 — 눈의 다섯 자리와 大惑論",
+ "place": "바닷가 바위 위 큰 잔가지 둥지에 누운 큰 만화 눈 — 다섯 장부 인물이 제 자리를 손질하고, 바다의 혹등고래가 흰 쌀을 뿜어 올림",
+ "layout": "16:9(2752×1536). 위는 하늘, 아래 5분의 1은 바다. 가운데 바다에서 솟은 둥근 바위 위 큰 잔가지 둥지(가로 약 18~75% · 세로 약 12~85%)에 큰 만화 눈(가로 약 20~71% · 세로 약 21~67%)이 뒤로 살짝 누움 — 윗눈꺼풀 · 아랫눈꺼풀 = 육포 두 장, 양 끝 눈구석 = 피자 조각 + 붉은 실, 가운데 검은자 고리(초록 바람 · 초록 힘줄 끈), 그 안 눈동자 = 파란 물웅덩이. 덩어리별(정거장 상자 기준): ① 위 가운데(가로 36~55% · 세로 2~30%) 윗눈꺼풀 육포 위에 무릎 꿇은 농부 — 새끼손가락 [3] · ② 왼쪽(가로 8~26% · 세로 27~70%) 눈 바깥 둥지 테두리의 임금 — 왼쪽 눈구석 피자 · 붉은 실 끝 [2] (오른쪽 눈구석 가로 66~71% · 세로 38~50%에 둘째 피자) · ③ 눈 안 왼쪽 흰자(가로 23~38% · 세로 25~64%) 장군 — 검은자에 감긴 초록 힘줄 끈을 당김 [1] · ④ 한가운데(가로 38~52% · 세로 23~57%) 물 눈동자에 허리까지 잠긴 장사 — 뼈 [5] · ⑤ 눈 안 오른쪽 흰자(가로 54~68% · 세로 23~64%) 노인 — 흰 풍선 [4] · ⑥ 가운데 아래(가로 20~73% · 세로 64~85%) 둥지 앞 테두리의 흰 쌀 더미 [7] · ⑦ 오른쪽 아래(가로 67~100% · 세로 30~100%) 바다의 혹등고래 — 숨구멍 쌀 기둥이 둥지 오른쪽으로 솟아 앞 오른쪽 테두리로 쏟아짐 [6]. 덩어리 7(둥지 + 눈 · 인물 다섯 · 고래). 정거장 0 · 8 = 그림 전체.",
+ "stations": [
+  {
+   "n": 0,
+   "kind": "frame",
+   "obj": "바닷가 — 바다에서 솟은 둥근 바위 위 큰 잔가지 둥지에 뒤로 살짝 누운 큰 만화 눈(얼굴 없이 눈매만) · 다섯 장부 인물이 눈의 다섯 자리(윗눈꺼풀 · 눈구석 · 검은자 · 눈동자 · 흰자)를 하나씩 맡아 손질 · 둥지 테두리에 흰 쌀 · 오른쪽 아래 바다의 혹등고래가 흰 쌀 기둥을 뿜어 둥지로 올림",
+   "fact": "五輪 — 눈을 다섯 바퀴로 나눠 五臟에 배속 / 大惑論 — 五臟六腑의 精이 눈에 모임",
+   "hook": "장부 인물 다섯이 하나씩 맡은 눈의 다섯 자리 = 五輪(다섯 바퀴) · 큰 혹등고래 → 대혹 = 大惑論 · 고래가 뿜은 흰 쌀(精)이 눈 둥지로 = 精이 눈에 모임"
+  },
+  {
+   "n": 1,
+   "obj": "눈 안 왼쪽 흰자 위 — 초록 갑옷 장군이 몸을 뒤로 젖히고, 검은자 고리에 한 바퀴 감긴 굵은 초록 힘줄 끈 끝을 두 손으로 홱 당김 · 검은자 고리가 바퀴처럼 돌며 초록 바람 소용돌이를 뿜음",
+   "fact": "肝 = 風輪 — 烏睛(黑睛) / 筋之精 黑眼",
+   "hook": "초록 갑옷 장군 = 肝 · 초록 바람이 도는 검은자 바퀴 → 「바람 바퀴」 → 風輪 · 검은자 → 검을 흑(烏 = 검을 오) → 黑睛 · 烏睛 · 장군 손의 힘줄 끈 → 힘줄 = 筋 → 筋之精 黑眼(같은 자리 — 五輪은 睛, 大惑論은 眼)",
+   "target": "風輪(풍륜) · 黑睛(흑정) · 烏睛(오정) · 黑眼(흑안)"
+  },
+  {
+   "n": 2,
+   "obj": "눈 왼쪽 바깥 둥지 테두리 — 붉은 용포 · 작은 금관 임금이 세모 토마토 피자 조각을 왼쪽 눈구석에 뾰족한 끝부터 밀어 넣고, 다른 손에 그 구석에 성기게 얽힌 가는 붉은 실의 끝을 쥠 · 오른쪽 눈구석에도 같은 피자 한 조각과 붉은 실",
+   "fact": "心 = 血輪 — 二眥(五輪 · 개론) · 총강은 目系 = 心 / 血之精 絡",
+   "hook": "붉은 용포 임금 = 心 · 두 눈구석의 피자 두 조각 → 「피자」 → 피(血 → 血輪) + 자, 두 조각 = 二 → 이자 → 二眥(세모 = 눈구석 꼴) · 구석에 얽힌 가는 붉은 실 → 실(糸) · 이을 락 → 絡(new-gr-04 붉은 실 = 絡과 같은 뜻) → 血之精 絡 · 目系 = 心은 사실 칸(임금 = 心)",
+   "target": "二眥(이자) · 血輪(혈륜) · 絡(락)"
+  },
+  {
+   "n": 3,
+   "obj": "눈 위 가운데 — 노란 옷 밀짚모자 농부가 윗눈꺼풀이 된 두툼한 적갈색 육포 위에 무릎 꿇고 한 손바닥으로 육포를 꾹 누름(아랫눈꺼풀도 육포 한 장) · 다른 손을 앞으로 내밀어 새끼손가락만 갈고리로 굽혀 약속을 청함(손 · 손가락에 실 없음)",
+   "fact": "脾 = 肉輪 — 上下胞(눈꺼풀) / 肌肉之精 約束",
+   "hook": "노란 옷 농부 = 脾 · 위 · 아래 눈꺼풀이 된 육포 두 장 → 「육포」 → 육(肉 → 肉輪) + 포(胞), 위 · 아래 = 上下 → 上下胞 · 농부가 내민 새끼손가락 → 「약속」 → 約束(肌肉 = 脾가 맡은 살 → 肌肉之精 約束)",
+   "target": "上下胞(상하포) · 肉輪(육륜) · 約束(약속)"
+  },
+  {
+   "n": 4,
+   "obj": "눈 안 오른쪽 흰자 위 — 흰 도포 흰 수염 노인이 볼을 빵빵하게 부풀려 둥근 흰 풍선 하나를 불고, 그 풍선이 흰자 위에 둥실 뜸",
+   "fact": "肺 = 氣輪 — 白睛 / 氣之精 白眼",
+   "hook": "흰 도포 노인 = 肺 · 노인이 부는 풍선 → 풍선 = 氣(공용) → 氣輪 · 氣之精 · 흰자 위의 흰 풍선 → 흰 = 白 → 白睛 · 白眼(같은 자리 — 五輪은 睛, 大惑論은 眼)",
+   "target": "氣輪(기륜) · 白睛(백정) · 白眼(백안)"
+  },
+  {
+   "n": 5,
+   "obj": "눈 한가운데 — 검은자 고리 안의 눈동자가 맑은 파란 물웅덩이, 검은 옷 대머리 장사가 허리까지 잠겨 큰 흰 뼈를 두 손으로 머리 위로 번쩍 듦",
+   "fact": "腎 = 水輪 — 瞳子 / 骨之精 瞳子",
+   "hook": "검은 옷 대머리 장사 = 腎 · 물이 찰랑이는 눈동자 → 「눈동자」 → 동자 → 瞳子 · 물 → 水輪 · 장사가 든 뼈 → 骨 → 骨之精 瞳子(五輪 · 大惑論 같은 이름)",
+   "target": "瞳子(동자) · 水輪(수륜)"
+  },
+  {
+   "n": 6,
+   "obj": "오른쪽 아래 바다 — 긴 흰 가슴지느러미 · 울퉁불퉁한 머리의 거대한 혹등고래가 떠올라 등 숨구멍으로 흰 쌀알 기둥을 위로 곧게 뿜고, 쌀 기둥이 둥지 오른쪽으로 솟았다가 둥지 앞 오른쪽 테두리로 쏟아짐",
+   "fact": "大惑論 — 五藏六腑之精氣 皆上注於目",
+   "hook": "거대한 혹등고래 → 「큰 혹등고래」 → 대(大) + 혹 → 대혹 → 大惑論 · 온몸(五藏六腑)의 흰 쌀(精)이 숨구멍에서 위로 솟아 눈 둥지로 쏟아짐 → 精氣 皆上注於目",
+   "target": "大惑論(대혹론)"
+  },
+  {
+   "n": 7,
+   "obj": "가운데 아래 — 눈을 담은 큰 잔가지 둥지, 눈 둘레 테두리에 흰 쌀알이 소복하고 앞 테두리에 가장 높이 쌓임",
+   "fact": "精之窠爲眼",
+   "hook": "둥지 → 새집 과 → 窠(보존) · 둥지에 소복한 흰 쌀 → 精(공용) → 精之窠爲眼 — 精이 깃든 둥지가 곧 눈",
+   "target": "精之窠爲眼(정지과위안)"
+  },
+  {
+   "n": 8,
+   "kind": "review",
+   "obj": "둥지 눈 한 바퀴 — 윗눈꺼풀 육포 위 새끼손가락 농부 · 왼쪽 눈구석에 피자를 넣고 붉은 실을 쥔 임금 · 힘줄 끈으로 검은자 바퀴를 돌리는 장군 · 물 눈동자에서 뼈를 든 장사 · 흰 풍선을 부는 노인 / 쌀을 뿜는 혹등고래 · 쌀 담긴 둥지",
+   "fact": "肝 風輪 黑睛 · 心 血輪 二眥 · 脾 肉輪 胞 · 肺 氣輪 白睛 · 腎 水輪 瞳子 / 精之窠爲眼 (총강 心 = 目系) / 骨之精 瞳子 · 筋之精 黑眼 · 血之精 絡 · 氣之精 白眼 · 肌肉之精 約束",
+   "hook": "인물 다섯 = 五輪 다섯 자리(바람 바퀴 · 피자 · 육포 · 풍선 · 눈동자), 그 손의 물건 = 大惑論 다섯 精(힘줄 · 붉은 실 · 새끼손가락 · 풍선 · 뼈) · 혹등고래 = 大惑論 · 쌀 둥지 = 精之窠爲眼"
+  }
+ ],
+ "dictionary": [
+  {
+   "target": "二眥",
+   "reading": "이자",
+   "cue": "두 눈구석에 끼운 세모 피자 두 조각",
+   "decode": "피자 → (피) + 자 · 두 조각 = 二 → 이자 → 二眥",
+   "type": "가까운",
+   "carriers": [
+    "피자"
+   ],
+   "score": 21,
+   "from": "p1 · p3 · p4"
+  },
+  {
+   "target": "血輪",
+   "reading": "혈륜",
+   "cue": "피자가 꽂힌 붉은 눈구석",
+   "decode": "피자의 피 = 血 → 血輪",
+   "type": "뜻",
+   "carriers": [
+    "피자"
+   ],
+   "score": 17,
+   "from": "p1"
+  },
+  {
+   "target": "絡",
+   "reading": "락",
+   "cue": "눈구석에 성기게 얽힌 가는 붉은 실(끝은 임금 손)",
+   "decode": "실 = 糸 · 이을 락 → 絡(血之精) — new-gr-04 붉은 실 = 絡과 같은 뜻",
+   "type": "뜻",
+   "carriers": [
+    "붉은 실"
+   ],
+   "score": 16,
+   "from": "지금 그림 · p1 · p4"
+  },
+  {
+   "target": "上下胞",
+   "reading": "상하포",
+   "cue": "위 · 아래 눈꺼풀이 된 육포 두 장",
+   "decode": "육포의 포 = 胞 · 위 · 아래 = 上下(글자 뜻) → 上下胞",
+   "type": "포함",
+   "carriers": [
+    "육포"
+   ],
+   "score": 20,
+   "from": "p1 · p3"
+  },
+  {
+   "target": "肉輪",
+   "reading": "육륜",
+   "cue": "눈꺼풀 육포",
+   "decode": "육포의 육 = 肉 → 肉輪",
+   "type": "포함",
+   "carriers": [
+    "육포"
+   ],
+   "score": 21,
+   "from": "p1 · p3"
+  },
+  {
+   "target": "約束",
+   "reading": "약속",
+   "cue": "농부가 앞으로 내민 갈고리 새끼손가락",
+   "decode": "새끼손가락 걸기 = 약속 → 約束(肌肉 = 脾 → 肌肉之精)",
+   "type": "통째",
+   "carriers": [
+    "약속(새끼손가락)"
+   ],
+   "score": 22,
+   "from": "p1"
+  },
+  {
+   "target": "大惑論",
+   "reading": "대혹론",
+   "cue": "흰 쌀 기둥을 뿜는 거대한 혹등고래",
+   "decode": "큰(大) + 혹등고래의 혹 → 대혹 → 大惑論",
+   "type": "포함",
+   "carriers": [
+    "혹등고래"
+   ],
+   "score": 20,
+   "from": "p1 · p2 · p3"
+  },
+  {
+   "target": "五藏六腑之精氣 皆上注於目",
+   "reading": "오장육부지정기 개상주어목",
+   "cue": "고래 숨구멍에서 위로 솟아 눈 둥지로 쏟아지는 흰 쌀",
+   "decode": "위로 = 上 · 쏟음 = 注 · 흰 쌀 = 精",
+   "type": "뜻",
+   "carriers": [
+    "흰 쌀"
+   ],
+   "score": 18,
+   "from": "p1 · p3"
+  },
+  {
+   "target": "精之窠爲眼",
+   "reading": "정지과위안",
+   "cue": "흰 쌀이 소복한 둥지에 담긴 눈",
+   "decode": "둥지 = 窠(새집) · 흰 쌀 = 精",
+   "type": "뜻",
+   "carriers": [
+    "둥지",
+    "흰 쌀"
+   ],
+   "score": 16,
+   "from": "보존(지금 그림)"
+  },
+  {
+   "target": "瞳子",
+   "reading": "동자",
+   "cue": "장사가 허리까지 잠긴 물 눈동자 · 장사가 든 뼈",
+   "decode": "눈동자 → 동자 → 瞳子 · 뼈 = 骨 → 骨之精 瞳子",
+   "type": "포함",
+   "carriers": [
+    "눈동자"
+   ],
+   "score": 25,
+   "from": "p1 · 지금 그림"
+  },
+  {
+   "target": "水輪",
+   "reading": "수륜",
+   "cue": "눈동자에 찰랑이는 파란 물",
+   "decode": "물 = 水 → 水輪",
+   "type": "뜻",
+   "carriers": [],
+   "score": 18,
+   "from": "지금 그림"
+  },
+  {
+   "target": "風輪",
+   "reading": "풍륜",
+   "cue": "초록 바람을 뿜으며 바퀴처럼 도는 검은자",
+   "decode": "바람 = 風 · 바퀴 = 輪(초록 바람 = 肝風, new-zj-20과 같은 뜻)",
+   "type": "뜻",
+   "carriers": [
+    "초록 바람"
+   ],
+   "score": 18,
+   "from": "지금 그림 · p3 · p4"
+  },
+  {
+   "target": "黑睛(烏睛)",
+   "reading": "흑정(오정)",
+   "cue": "검은자 고리",
+   "decode": "검은자 → 검을 흑 → 黑睛 · 烏 = 검을 오 → 烏睛",
+   "type": "뜻",
+   "carriers": [],
+   "score": 17,
+   "from": "지금 그림"
+  },
+  {
+   "target": "黑眼",
+   "reading": "흑안",
+   "cue": "장군이 당기는, 검은자에 감긴 초록 힘줄 끈",
+   "decode": "힘줄 = 筋 → 筋之精 · 검은자 → 黑眼",
+   "type": "뜻",
+   "carriers": [
+    "힘줄"
+   ],
+   "score": 17,
+   "from": "p3 · p4"
+  },
+  {
+   "target": "氣輪",
+   "reading": "기륜",
+   "cue": "노인이 부는 흰 풍선",
+   "decode": "풍선 = 氣(공용) → 氣輪",
+   "type": "뜻",
+   "carriers": [
+    "풍선"
+   ],
+   "score": 17,
+   "from": "p1"
+  },
+  {
+   "target": "白睛",
+   "reading": "백정",
+   "cue": "흰자 위에 뜬 흰 풍선",
+   "decode": "흰 = 白 · 흰자 → 白睛",
+   "type": "뜻",
+   "carriers": [
+    "풍선"
+   ],
+   "score": 17,
+   "from": "p1"
+  },
+  {
+   "target": "白眼",
+   "reading": "백안",
+   "cue": "흰자 위에 뜬 흰 풍선(같은 물건)",
+   "decode": "풍선 = 氣 → 氣之精 · 흰 = 白 → 白眼",
+   "type": "뜻",
+   "carriers": [
+    "풍선"
+   ],
+   "score": 17,
+   "from": "p1 · p4"
+  }
+ ],
+ "prompt_en": "Bright detailed cartoon illustration, clean readable shapes, bold dark outlines, cheerful flat colours. One wide 16:9 landscape picture.\n\nSETTING: a sunny seaside. Blue sky in the upper part; a calm blue sea across the bottom fifth of the picture. In the centre a big rounded grey rock rises out of the sea, and on top of it sits a huge bird's nest woven from brown twigs, spanning from about one fifth to three quarters of the picture width.\n\nTHE GIANT EYE (centre): inside the nest lies one giant, friendly, flat cartoon eye - only the almond-shaped eye opening, no face - about half the picture wide and one third of the picture tall, tilted back slightly so its surface faces the viewer and small people can stand on it. Its parts must be clearly separate and readable:\n- Upper eyelid: one long, thick, wrinkled slab of dark reddish-brown dried beef jerky lying along the top edge of the eye. Lower eyelid: a second matching beef-jerky slab along the bottom edge.\n- The two pointed corners of the eye (far left and far right): each corner has one triangular slice of tomato pizza pushed in tip-first (red sauce, no stretchy cheese), with a few fine bright-red sewing threads loosely laced around it.\n- The white of the eye: clean bright white.\n- Iris: a wide solid-black ring in the middle with light-green wind swirls whirling around it, and one thick green rope-like sinew cord wound once around the black ring.\n- Pupil: a large round pool of rippling clear blue water inside the black ring.\n\nEXACTLY FIVE PEOPLE, each clearly separate, each about one quarter of the picture tall:\n1. Top centre: a farmer in yellow clothes and a straw hat kneels on top of the upper jerky eyelid, pressing the jerky down with one palm; his other hand is held out toward the viewer with only the little finger hooked, offering a pinky promise (nothing tied to his fingers).\n2. Left: just outside the left corner of the eye, standing on the nest rim, a king in a red dragon robe with a small gold crown pushes the left pizza slice into the corner with one hand and holds the loose end of the red thread in his other hand.\n3. Inside the eye, on the white to the left of the black ring: a general in green armour leans back and yanks the free end of the green sinew cord with both hands, so the black ring spins like a wheel and throws off green wind. The cord stays between the black ring and his hands and never crosses the eyelids.\n4. Centre: a bald, muscular strongman in black clothes stands waist-deep in the blue water of the pupil, lifting a big white bone above his head with both hands.\n5. Inside the eye, on the white to the right of the black ring: an old man with a long white beard in a white robe puffs out his cheeks and blows up one big round white balloon that floats over the white of the eye.\n\nNEST RIM: heaps of plump white rice grains fill the nest rim all around the eye, piled highest along the front rim at the bottom centre.\n\nBOTTOM RIGHT: in the sea, one giant humpback whale (very long white flippers, knobbly head, dark back) surfaces and shoots a tall fountain of white rice grains straight up from its blowhole; the column of rice rises beside the nest on the right and showers down into the front-right part of the nest rim. The rice must look like separate white grains, not like water spray.\n\nExactly five people and one whale; no other people or animals. Everything cute and friendly, nothing scary or gross: no blood, no veins, no needles. No text, no letters, no numbers, no symbols anywhere in the image.",
+ "risks": [
+  "사람이 눈 위(흰자 · 눈동자)에 서는 구도 — 눈을 똑바로 세워 그리면 장군 · 노인이 눈 밖으로 밀리거나 공중에 뜸 → 구역 편집으로 장군(왼쪽 흰자) · 장사(눈동자) · 노인(오른쪽 흰자)이 제 자리에 닿게",
+  "쌀 분수가 물보라로 그려지면 水輪(물 눈동자)과 섞임 → 낟알이 하나하나 보이게 구역 편집",
+  "혹등고래가 그냥 고래로 나오면 「혹등」 소리가 약함 → 긴 흰 가슴지느러미 · 울퉁불퉁한 머리를 키움. 등 혹을 크게 부풀리지는 않음(혹 덩이 = 本 · 九候, 셋째가 됨)",
+  "농부의 새끼손가락 하나가 약속으로 안 읽힐 수 있음(손이 작거나 새끼손가락만 세운 손 · 🤙 꼴) → 손을 키우고, 그래도 약하면 농부 두 손의 새끼손가락 걸기로 편집. 농부 손 · 손가락에 실이 그려지면 意(손가락 실 · new-jq-13)와 섞이므로 지움",
+  "붉은 실이 핏줄 · 충혈로 보이면 징그럽고 피자 소스로 읽힘 → 실 끝을 임금 손에 또렷이, 실은 성긴 바느질 실 꼴로",
+  "초록 힘줄 끈이 눈꺼풀을 가로질러 감기면 「눈꺼풀을 묶음 = 約束」으로 읽힘 → 끈은 검은자와 장군 손 사이에만",
+  "육포가 햄 · 베이컨으로 나오면 「육포」 소리가 약함 → 짙은 적갈색, 마른 주름의 납작한 판으로 편집",
+  "피자 치즈가 늘어지면 梔子(치즈 자)와 겹침 · 풍선을 도넛 고리로 그리면 구명 튜브 = 濟 → 둘 다 편집으로 지움",
+  "사람 다섯 + 고래 하나를 넘거나 글자 · 숫자 · 기호가 들어가면 편집",
+  "目系 = 心은 그림 고리 없이 사실 칸에만(지금 그림과 같음) — 낭독에서 「임금 = 心」으로 갚음"
+ ],
+ "to_user": []
+}

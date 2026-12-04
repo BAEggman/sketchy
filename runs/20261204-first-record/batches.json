@@ -1296,5 +1296,146 @@
    "zds-03"
   ],
   "from": "PR17 그림 고침 뒤"
+ },
+ "N164": {
+  "n": 8,
+  "chars": 1919,
+  "lessons": [
+   "hist-01b"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N165": {
+  "n": 9,
+  "chars": 2016,
+  "lessons": [
+   "hist-01b",
+   "hist-02a"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N166": {
+  "n": 11,
+  "chars": 2005,
+  "lessons": [
+   "hist-02a",
+   "hist-04"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N167": {
+  "n": 8,
+  "chars": 1904,
+  "lessons": [
+   "hist-04",
+   "hist-06a"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N168": {
+  "n": 9,
+  "chars": 2061,
+  "lessons": [
+   "hist-06a"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N169": {
+  "n": 10,
+  "chars": 1965,
+  "lessons": [
+   "hist-08b",
+   "hist-09"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N170": {
+  "n": 8,
+  "chars": 2029,
+  "lessons": [
+   "hist-09"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N171": {
+  "n": 8,
+  "chars": 2014,
+  "lessons": [
+   "hist-09",
+   "hist-12"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N172": {
+  "n": 9,
+  "chars": 2056,
+  "lessons": [
+   "hist-12",
+   "new-etc-03"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N173": {
+  "n": 8,
+  "chars": 1982,
+  "lessons": [
+   "new-etc-03",
+   "new-etc-04"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N174": {
+  "n": 8,
+  "chars": 1838,
+  "lessons": [
+   "new-etc-04",
+   "new-etc-13"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N175": {
+  "n": 8,
+  "chars": 2011,
+  "lessons": [
+   "new-etc-13",
+   "new-etc-15"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N176": {
+  "n": 7,
+  "chars": 1934,
+  "lessons": [
+   "new-etc-15",
+   "new-etc-24"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N177": {
+  "n": 15,
+  "chars": 2081,
+  "lessons": [
+   "new-etc-24",
+   "pilot-tao",
+   "pilot-xue"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N178": {
+  "n": 12,
+  "chars": 2051,
+  "lessons": [
+   "pilot-xue",
+   "zds-12"
+  ],
+  "from": "PR18 그림 고침 뒤"
+ },
+ "N179": {
+  "n": 6,
+  "chars": 1441,
+  "lessons": [
+   "zds-12"
+  ],
+  "from": "PR18 그림 고침 뒤"
  }
 }

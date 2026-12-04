@@ -1007,5 +1007,143 @@
   "lessons": [
    "zds-16"
   ]
+ },
+ "N131": {
+  "n": 11,
+  "chars": 2074,
+  "lessons": [
+   "hist-01a"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N132": {
+  "n": 7,
+  "chars": 1946,
+  "lessons": [
+   "hist-01a",
+   "hp-17"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N133": {
+  "n": 9,
+  "chars": 1917,
+  "lessons": [
+   "new-etc-05"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N134": {
+  "n": 11,
+  "chars": 1987,
+  "lessons": [
+   "new-etc-18"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N135": {
+  "n": 10,
+  "chars": 2004,
+  "lessons": [
+   "new-etc-25",
+   "new-uk-07"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N136": {
+  "n": 9,
+  "chars": 1974,
+  "lessons": [
+   "new-uk-07",
+   "new-zj-12"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N137": {
+  "n": 9,
+  "chars": 1965,
+  "lessons": [
+   "new-zj-12",
+   "new-zj-13"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N138": {
+  "n": 9,
+  "chars": 2060,
+  "lessons": [
+   "new-zj-13",
+   "new-zj-14"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N139": {
+  "n": 10,
+  "chars": 2082,
+  "lessons": [
+   "new-zj-14",
+   "new-zj-25"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N140": {
+  "n": 7,
+  "chars": 1860,
+  "lessons": [
+   "new-zj-25",
+   "qiqing-conflict"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N141": {
+  "n": 6,
+  "chars": 1858,
+  "lessons": [
+   "qiqing-conflict"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N142": {
+  "n": 6,
+  "chars": 1975,
+  "lessons": [
+   "qiqing-conflict",
+   "qiqing-coop"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N143": {
+  "n": 7,
+  "chars": 1929,
+  "lessons": [
+   "qiqing-coop"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N144": {
+  "n": 7,
+  "chars": 1948,
+  "lessons": [
+   "qiqing-coop",
+   "yyox-06"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N145": {
+  "n": 8,
+  "chars": 1966,
+  "lessons": [
+   "yyox-06",
+   "zds-01"
+  ],
+  "from": "PR16 그림 고침 뒤"
+ },
+ "N146": {
+  "n": 6,
+  "chars": 1448,
+  "lessons": [
+   "zds-01"
+  ],
+  "from": "PR16 그림 고침 뒤"
  }
 }

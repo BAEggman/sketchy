@@ -1,0 +1,1011 @@
+{
+ "N001": {
+  "n": 5,
+  "chars": 1954,
+  "lessons": [
+   "fan18"
+  ]
+ },
+ "N002": {
+  "n": 8,
+  "chars": 1924,
+  "lessons": [
+   "fan18",
+   "hist-03a"
+  ]
+ },
+ "N003": {
+  "n": 12,
+  "chars": 2044,
+  "lessons": [
+   "hist-03a",
+   "hist-03b"
+  ]
+ },
+ "N004": {
+  "n": 11,
+  "chars": 2087,
+  "lessons": [
+   "hist-03b",
+   "hist-05b"
+  ]
+ },
+ "N005": {
+  "n": 14,
+  "chars": 2020,
+  "lessons": [
+   "hist-06b",
+   "hist-07b"
+  ]
+ },
+ "N006": {
+  "n": 12,
+  "chars": 2003,
+  "lessons": [
+   "hist-07b",
+   "hist-08a"
+  ]
+ },
+ "N007": {
+  "n": 9,
+  "chars": 1938,
+  "lessons": [
+   "hist-08a",
+   "hist-11"
+  ]
+ },
+ "N008": {
+  "n": 9,
+  "chars": 2000,
+  "lessons": [
+   "hist-11",
+   "hp-01"
+  ]
+ },
+ "N009": {
+  "n": 9,
+  "chars": 2030,
+  "lessons": [
+   "hp-01",
+   "hp-02"
+  ]
+ },
+ "N010": {
+  "n": 10,
+  "chars": 1993,
+  "lessons": [
+   "hp-02",
+   "hp-03"
+  ]
+ },
+ "N011": {
+  "n": 6,
+  "chars": 1902,
+  "lessons": [
+   "hp-03"
+  ]
+ },
+ "N012": {
+  "n": 11,
+  "chars": 2068,
+  "lessons": [
+   "hp-04"
+  ]
+ },
+ "N013": {
+  "n": 9,
+  "chars": 1982,
+  "lessons": [
+   "hp-04",
+   "hp-05"
+  ]
+ },
+ "N014": {
+  "n": 10,
+  "chars": 2028,
+  "lessons": [
+   "hp-05",
+   "hp-06"
+  ]
+ },
+ "N015": {
+  "n": 8,
+  "chars": 2002,
+  "lessons": [
+   "hp-06",
+   "hp-07"
+  ]
+ },
+ "N016": {
+  "n": 8,
+  "chars": 1941,
+  "lessons": [
+   "hp-07",
+   "hp-08"
+  ]
+ },
+ "N017": {
+  "n": 9,
+  "chars": 2014,
+  "lessons": [
+   "hp-08",
+   "hp-09"
+  ]
+ },
+ "N018": {
+  "n": 8,
+  "chars": 1890,
+  "lessons": [
+   "hp-09",
+   "hp-10"
+  ]
+ },
+ "N019": {
+  "n": 7,
+  "chars": 1999,
+  "lessons": [
+   "hp-10"
+  ]
+ },
+ "N020": {
+  "n": 9,
+  "chars": 1923,
+  "lessons": [
+   "hp-11",
+   "hp-12"
+  ]
+ },
+ "N021": {
+  "n": 4,
+  "chars": 1921,
+  "lessons": [
+   "hp-12"
+  ]
+ },
+ "N022": {
+  "n": 8,
+  "chars": 2020,
+  "lessons": [
+   "hp-12",
+   "hp-13"
+  ]
+ },
+ "N023": {
+  "n": 8,
+  "chars": 2028,
+  "lessons": [
+   "hp-13",
+   "hp-15"
+  ]
+ },
+ "N024": {
+  "n": 6,
+  "chars": 1880,
+  "lessons": [
+   "hp-15",
+   "hp-16"
+  ]
+ },
+ "N025": {
+  "n": 7,
+  "chars": 1964,
+  "lessons": [
+   "hp-16",
+   "hp-18"
+  ]
+ },
+ "N026": {
+  "n": 7,
+  "chars": 1944,
+  "lessons": [
+   "hp-18"
+  ]
+ },
+ "N027": {
+  "n": 6,
+  "chars": 1902,
+  "lessons": [
+   "hp-18",
+   "hp-19"
+  ]
+ },
+ "N028": {
+  "n": 6,
+  "chars": 1947,
+  "lessons": [
+   "hp-19",
+   "new-etc-01"
+  ]
+ },
+ "N029": {
+  "n": 8,
+  "chars": 2030,
+  "lessons": [
+   "new-etc-01"
+  ]
+ },
+ "N030": {
+  "n": 9,
+  "chars": 1994,
+  "lessons": [
+   "new-etc-01",
+   "new-etc-02"
+  ]
+ },
+ "N031": {
+  "n": 7,
+  "chars": 1873,
+  "lessons": [
+   "new-etc-06"
+  ]
+ },
+ "N032": {
+  "n": 8,
+  "chars": 1885,
+  "lessons": [
+   "new-etc-06",
+   "new-etc-08"
+  ]
+ },
+ "N033": {
+  "n": 12,
+  "chars": 2041,
+  "lessons": [
+   "new-etc-09a"
+  ]
+ },
+ "N034": {
+  "n": 12,
+  "chars": 2060,
+  "lessons": [
+   "new-etc-09a",
+   "new-etc-09b"
+  ]
+ },
+ "N035": {
+  "n": 7,
+  "chars": 1991,
+  "lessons": [
+   "new-etc-10"
+  ]
+ },
+ "N036": {
+  "n": 7,
+  "chars": 2013,
+  "lessons": [
+   "new-etc-10",
+   "new-etc-11"
+  ]
+ },
+ "N037": {
+  "n": 8,
+  "chars": 1929,
+  "lessons": [
+   "new-etc-12"
+  ]
+ },
+ "N038": {
+  "n": 9,
+  "chars": 1896,
+  "lessons": [
+   "new-etc-12",
+   "new-etc-14"
+  ]
+ },
+ "N039": {
+  "n": 9,
+  "chars": 1987,
+  "lessons": [
+   "new-etc-16",
+   "new-etc-19"
+  ]
+ },
+ "N040": {
+  "n": 11,
+  "chars": 2062,
+  "lessons": [
+   "new-etc-19",
+   "new-etc-20"
+  ]
+ },
+ "N041": {
+  "n": 10,
+  "chars": 1922,
+  "lessons": [
+   "new-etc-20",
+   "new-etc-21"
+  ]
+ },
+ "N042": {
+  "n": 10,
+  "chars": 2007,
+  "lessons": [
+   "new-etc-21",
+   "new-etc-22"
+  ]
+ },
+ "N043": {
+  "n": 9,
+  "chars": 2027,
+  "lessons": [
+   "new-etc-22",
+   "new-etc-23"
+  ]
+ },
+ "N044": {
+  "n": 10,
+  "chars": 2001,
+  "lessons": [
+   "new-etc-23",
+   "new-etc-26"
+  ]
+ },
+ "N045": {
+  "n": 8,
+  "chars": 1954,
+  "lessons": [
+   "new-etc-26",
+   "new-etc-28"
+  ]
+ },
+ "N046": {
+  "n": 8,
+  "chars": 1896,
+  "lessons": [
+   "new-etc-28",
+   "new-etc-29"
+  ]
+ },
+ "N047": {
+  "n": 6,
+  "chars": 1924,
+  "lessons": [
+   "new-etc-29",
+   "new-etc-30"
+  ]
+ },
+ "N048": {
+  "n": 8,
+  "chars": 1963,
+  "lessons": [
+   "new-etc-30",
+   "new-etc-31"
+  ]
+ },
+ "N049": {
+  "n": 7,
+  "chars": 1876,
+  "lessons": [
+   "new-etc-31",
+   "new-etc-32"
+  ]
+ },
+ "N050": {
+  "n": 7,
+  "chars": 2031,
+  "lessons": [
+   "new-etc-32"
+  ]
+ },
+ "N051": {
+  "n": 7,
+  "chars": 1979,
+  "lessons": [
+   "new-etc-32",
+   "new-etc-33"
+  ]
+ },
+ "N052": {
+  "n": 6,
+  "chars": 1988,
+  "lessons": [
+   "new-etc-33"
+  ]
+ },
+ "N053": {
+  "n": 8,
+  "chars": 1900,
+  "lessons": [
+   "new-etc-33",
+   "new-gr-19"
+  ]
+ },
+ "N054": {
+  "n": 8,
+  "chars": 1996,
+  "lessons": [
+   "new-gr-19",
+   "new-gr-20"
+  ]
+ },
+ "N055": {
+  "n": 8,
+  "chars": 2000,
+  "lessons": [
+   "new-gr-20",
+   "new-gr-21"
+  ]
+ },
+ "N056": {
+  "n": 8,
+  "chars": 1974,
+  "lessons": [
+   "new-gr-21",
+   "new-gr-22"
+  ]
+ },
+ "N057": {
+  "n": 8,
+  "chars": 2000,
+  "lessons": [
+   "new-gr-22",
+   "new-gr-23"
+  ]
+ },
+ "N058": {
+  "n": 8,
+  "chars": 2053,
+  "lessons": [
+   "new-gr-23",
+   "new-gr-24"
+  ]
+ },
+ "N059": {
+  "n": 8,
+  "chars": 2054,
+  "lessons": [
+   "new-gr-24",
+   "new-gr-25"
+  ]
+ },
+ "N060": {
+  "n": 8,
+  "chars": 2008,
+  "lessons": [
+   "new-gr-25",
+   "new-gr-26"
+  ]
+ },
+ "N061": {
+  "n": 8,
+  "chars": 1990,
+  "lessons": [
+   "new-gr-26",
+   "new-gr-27"
+  ]
+ },
+ "N062": {
+  "n": 8,
+  "chars": 1947,
+  "lessons": [
+   "new-gr-27",
+   "new-gr-28"
+  ]
+ },
+ "N063": {
+  "n": 8,
+  "chars": 1952,
+  "lessons": [
+   "new-gr-28",
+   "new-gr-29"
+  ]
+ },
+ "N064": {
+  "n": 8,
+  "chars": 1918,
+  "lessons": [
+   "new-gr-29",
+   "new-gr-30"
+  ]
+ },
+ "N065": {
+  "n": 8,
+  "chars": 2008,
+  "lessons": [
+   "new-gr-30",
+   "new-jq-05"
+  ]
+ },
+ "N066": {
+  "n": 8,
+  "chars": 2023,
+  "lessons": [
+   "new-jq-05",
+   "new-jq-15"
+  ]
+ },
+ "N067": {
+  "n": 11,
+  "chars": 2020,
+  "lessons": [
+   "new-jq-15",
+   "new-uk-01"
+  ]
+ },
+ "N068": {
+  "n": 9,
+  "chars": 2035,
+  "lessons": [
+   "new-uk-01"
+  ]
+ },
+ "N069": {
+  "n": 11,
+  "chars": 2036,
+  "lessons": [
+   "new-uk-01",
+   "new-uk-02"
+  ]
+ },
+ "N070": {
+  "n": 10,
+  "chars": 2061,
+  "lessons": [
+   "new-uk-02",
+   "new-uk-03",
+   "new-uk-04"
+  ]
+ },
+ "N071": {
+  "n": 8,
+  "chars": 2043,
+  "lessons": [
+   "new-uk-04",
+   "new-uk-06"
+  ]
+ },
+ "N072": {
+  "n": 7,
+  "chars": 2012,
+  "lessons": [
+   "new-uk-06"
+  ]
+ },
+ "N073": {
+  "n": 9,
+  "chars": 1850,
+  "lessons": [
+   "new-zj-01"
+  ]
+ },
+ "N074": {
+  "n": 8,
+  "chars": 2048,
+  "lessons": [
+   "new-zj-01",
+   "new-zj-02"
+  ]
+ },
+ "N075": {
+  "n": 11,
+  "chars": 2078,
+  "lessons": [
+   "new-zj-02",
+   "new-zj-04"
+  ]
+ },
+ "N076": {
+  "n": 9,
+  "chars": 1982,
+  "lessons": [
+   "new-zj-04",
+   "new-zj-05"
+  ]
+ },
+ "N077": {
+  "n": 9,
+  "chars": 1944,
+  "lessons": [
+   "new-zj-05",
+   "new-zj-06"
+  ]
+ },
+ "N078": {
+  "n": 8,
+  "chars": 1805,
+  "lessons": [
+   "new-zj-06",
+   "new-zj-07"
+  ]
+ },
+ "N079": {
+  "n": 5,
+  "chars": 2044,
+  "lessons": [
+   "new-zj-07"
+  ]
+ },
+ "N080": {
+  "n": 7,
+  "chars": 2027,
+  "lessons": [
+   "new-zj-07",
+   "new-zj-08"
+  ]
+ },
+ "N081": {
+  "n": 9,
+  "chars": 1978,
+  "lessons": [
+   "new-zj-08",
+   "new-zj-09"
+  ]
+ },
+ "N082": {
+  "n": 9,
+  "chars": 1931,
+  "lessons": [
+   "new-zj-09",
+   "new-zj-11"
+  ]
+ },
+ "N083": {
+  "n": 10,
+  "chars": 1937,
+  "lessons": [
+   "new-zj-11",
+   "new-zj-15"
+  ]
+ },
+ "N084": {
+  "n": 10,
+  "chars": 2001,
+  "lessons": [
+   "new-zj-15",
+   "new-zj-16"
+  ]
+ },
+ "N085": {
+  "n": 11,
+  "chars": 2053,
+  "lessons": [
+   "new-zj-18"
+  ]
+ },
+ "N086": {
+  "n": 14,
+  "chars": 2059,
+  "lessons": [
+   "new-zj-19",
+   "new-zj-20"
+  ]
+ },
+ "N087": {
+  "n": 15,
+  "chars": 2028,
+  "lessons": [
+   "new-zj-20",
+   "new-zj-21",
+   "new-zj-23"
+  ]
+ },
+ "N088": {
+  "n": 16,
+  "chars": 2105,
+  "lessons": [
+   "new-zj-23",
+   "new-zj-24"
+  ]
+ },
+ "N089": {
+  "n": 11,
+  "chars": 1974,
+  "lessons": [
+   "new-zj-24",
+   "new-zj-26"
+  ]
+ },
+ "N090": {
+  "n": 10,
+  "chars": 2049,
+  "lessons": [
+   "new-zj-26",
+   "new-zj-27"
+  ]
+ },
+ "N091": {
+  "n": 11,
+  "chars": 1996,
+  "lessons": [
+   "new-zj-27",
+   "new-zj-29"
+  ]
+ },
+ "N092": {
+  "n": 8,
+  "chars": 2037,
+  "lessons": [
+   "new-zj-30"
+  ]
+ },
+ "N093": {
+  "n": 7,
+  "chars": 1992,
+  "lessons": [
+   "new-zj-30",
+   "new-zj-31"
+  ]
+ },
+ "N094": {
+  "n": 7,
+  "chars": 1959,
+  "lessons": [
+   "new-zj-31"
+  ]
+ },
+ "N095": {
+  "n": 7,
+  "chars": 1975,
+  "lessons": [
+   "new-zj-31",
+   "new-zj-32"
+  ]
+ },
+ "N096": {
+  "n": 7,
+  "chars": 1926,
+  "lessons": [
+   "new-zj-32",
+   "new-zj-33"
+  ]
+ },
+ "N097": {
+  "n": 12,
+  "chars": 2063,
+  "lessons": [
+   "new-zj-33",
+   "pilot-duben"
+  ]
+ },
+ "N098": {
+  "n": 12,
+  "chars": 2075,
+  "lessons": [
+   "pilot-duben",
+   "pilot-gv",
+   "suchi-dan"
+  ]
+ },
+ "N099": {
+  "n": 8,
+  "chars": 1988,
+  "lessons": [
+   "suchi-dan"
+  ]
+ },
+ "N100": {
+  "n": 8,
+  "chars": 1909,
+  "lessons": [
+   "suchi-gabo2"
+  ]
+ },
+ "N101": {
+  "n": 7,
+  "chars": 1958,
+  "lessons": [
+   "suchi-gabo2",
+   "suchi-ju-cho"
+  ]
+ },
+ "N102": {
+  "n": 7,
+  "chars": 1847,
+  "lessons": [
+   "suchi-ju-cho"
+  ]
+ },
+ "N103": {
+  "n": 7,
+  "chars": 1936,
+  "lessons": [
+   "suchi-mil-yu"
+  ]
+ },
+ "N104": {
+  "n": 7,
+  "chars": 1991,
+  "lessons": [
+   "suchi-mil-yu",
+   "suchi-qingchao"
+  ]
+ },
+ "N105": {
+  "n": 8,
+  "chars": 1831,
+  "lessons": [
+   "suchi-qingchao"
+  ]
+ },
+ "N106": {
+  "n": 7,
+  "chars": 2040,
+  "lessons": [
+   "suchi-suhwa"
+  ]
+ },
+ "N107": {
+  "n": 6,
+  "chars": 2025,
+  "lessons": [
+   "suchi-suhwa",
+   "suchi-yeom-gang"
+  ]
+ },
+ "N108": {
+  "n": 6,
+  "chars": 1942,
+  "lessons": [
+   "suchi-yeom-gang"
+  ]
+ },
+ "N109": {
+  "n": 7,
+  "chars": 1919,
+  "lessons": [
+   "suchi-yeom-gang",
+   "wei19"
+  ]
+ },
+ "N110": {
+  "n": 7,
+  "chars": 1997,
+  "lessons": [
+   "wei19"
+  ]
+ },
+ "N111": {
+  "n": 9,
+  "chars": 1979,
+  "lessons": [
+   "yyox-01",
+   "yyox-05"
+  ]
+ },
+ "N112": {
+  "n": 8,
+  "chars": 2034,
+  "lessons": [
+   "yyox-05",
+   "yyox-08"
+  ]
+ },
+ "N113": {
+  "n": 8,
+  "chars": 1952,
+  "lessons": [
+   "yyox-08"
+  ]
+ },
+ "N114": {
+  "n": 10,
+  "chars": 2056,
+  "lessons": [
+   "yyox-09",
+   "yyox-11"
+  ]
+ },
+ "N115": {
+  "n": 11,
+  "chars": 2054,
+  "lessons": [
+   "yyox-11",
+   "yyox-12"
+  ]
+ },
+ "N116": {
+  "n": 8,
+  "chars": 1896,
+  "lessons": [
+   "yyox-12",
+   "zds-02"
+  ]
+ },
+ "N117": {
+  "n": 9,
+  "chars": 1945,
+  "lessons": [
+   "zds-02",
+   "zds-04"
+  ]
+ },
+ "N118": {
+  "n": 9,
+  "chars": 1972,
+  "lessons": [
+   "zds-04",
+   "zds-05"
+  ]
+ },
+ "N119": {
+  "n": 11,
+  "chars": 1953,
+  "lessons": [
+   "zds-05",
+   "zds-06"
+  ]
+ },
+ "N120": {
+  "n": 10,
+  "chars": 1985,
+  "lessons": [
+   "zds-06",
+   "zds-07"
+  ]
+ },
+ "N121": {
+  "n": 6,
+  "chars": 1885,
+  "lessons": [
+   "zds-07"
+  ]
+ },
+ "N122": {
+  "n": 7,
+  "chars": 1979,
+  "lessons": [
+   "zds-08"
+  ]
+ },
+ "N123": {
+  "n": 9,
+  "chars": 1868,
+  "lessons": [
+   "zds-08",
+   "zds-09"
+  ]
+ },
+ "N124": {
+  "n": 10,
+  "chars": 2021,
+  "lessons": [
+   "zds-09",
+   "zds-10"
+  ]
+ },
+ "N125": {
+  "n": 8,
+  "chars": 2007,
+  "lessons": [
+   "zds-10"
+  ]
+ },
+ "N126": {
+  "n": 10,
+  "chars": 2005,
+  "lessons": [
+   "zds-13",
+   "zds-14"
+  ]
+ },
+ "N127": {
+  "n": 10,
+  "chars": 2006,
+  "lessons": [
+   "zds-14"
+  ]
+ },
+ "N128": {
+  "n": 10,
+  "chars": 2008,
+  "lessons": [
+   "zds-14",
+   "zds-15"
+  ]
+ },
+ "N129": {
+  "n": 11,
+  "chars": 1933,
+  "lessons": [
+   "zds-15",
+   "zds-16"
+  ]
+ },
+ "N130": {
+  "n": 8,
+  "chars": 1845,
+  "lessons": [
+   "zds-16"
+  ]
+ }
+}

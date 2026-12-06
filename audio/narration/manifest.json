@@ -25975,17 +25975,17 @@
       "recorded": "2026-12-04 첫 녹음 N185"
     },
     "new-jq-14#11": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-jq-14__s11__d5976eaa0523.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/new-jq-14__s11__d5976eaa0523_v2.mp3",
       "text": "한 바퀴. 아랫층. 심장 임금이 상자를 맡고, 임물, 심. 의족이 구슬을 받아 실을 묶고, 억, 기이불망, 의. 지진에도 꼼짝 않고, 소존, 불이, 탁립, 지. 사포로 모양을 바꾸고, 존변, 사. 여권 들고 먼 산을 보고, 원모, 려. 지휘봉으로 상자를 정리한다, 처물, 지. 심, 의지, 사려, 지. 윗층. 충차 장군 충동, 융단 농부 융화, 창호지 장사 창조.",
       "text_sha256": "d5976eaa0523f5c6d9ee71089f7d493563eca8a94b7d9f1bc1b1bec5af1dc06f",
-      "audio_sha256": "b4e6bd45a346312e63eb2d61728e821c6a1a6dd07131c2425c8af7377f029b76",
+      "audio_sha256": "ec2ea8f13e63e2daf092fb1e1e3e6b284c9a970f56345c5cd7b6a05c37b15eac",
       "image_sha256": "46d2b433d5eb059ae1a8e728e97f37954275bc677201ca4a792b46525a12b7e6",
-      "source_commit": "63a63f9957ee1417e646630a4ac9aefa1d733e16",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "999b721945b40d867a41f459e0c3e35f55547dcfdf6a715aa81087baf7d9888c",
-      "original_wav_sha256": "86f3616c45a75be223ff074728345c3108ab1602b20cdff1f139ead07928637f",
-      "original_wav_filename": "N153.wav",
+      "original_wav_sha256": "17d60873316f27604e9c971f604413e1bf71f4dbe8ff9815dc3f696b76b9b48b",
+      "original_wav_filename": "N186.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N153"
+      "recorded": "2026-12-04 첫 녹음 N186"
     },
     "new-uk-05#0": {
       "src": "https://baeggman.github.io/sketchy-audio/new-uk-05__s0__58909624efa7.mp3",
@@ -26235,30 +26235,30 @@
       "recorded": "2026-12-04 첫 녹음 N156"
     },
     "new-zj-10#2": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-zj-10__s2__b39418eb854b.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/new-zj-10__s2__b39418eb854b_v2.mp3",
       "text": "바깥 물통 둘. 코르크로 입구를 막아 하나도 안 나오는 병, 방광이 불리하면 융, 소변이 막힌다. 꼭지가 헐거워 쉬지 않고 새는 통, 불약하면 유뇨, 소변을 가두지 못한다. 불리와 불약을 바꾸는 함정.",
       "text_sha256": "b39418eb854b0520b9e3cb3a8ca0f03077f994eecba8b0e160df3495ec6483d9",
-      "audio_sha256": "187eae9c6e1df2557a55d3febcadd5924f6c06feec45f0dacd4dff9ebe5ed36d",
+      "audio_sha256": "7f4b08c8d4682b05d72410e9ef95a2f3f82df8a5019b2f221555dd06b80b58bd",
       "image_sha256": "9d20ada69f5900052e7b75f8db2930e85e989c442295b0ad1c4946830ee784bf",
-      "source_commit": "1cc022ee0b72a8cd919eced08b9975b8c8675631",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "73e2c137559bcb08e6ff0fe7fb3d7e363357cf0817a2f6664d0899755eecf9ff",
-      "original_wav_sha256": "6a0637df1cc2ca4a78f58adefe4b8c7a8d0fbc4d79c6f29e9edbbb963bf8764d",
-      "original_wav_filename": "N156.wav",
+      "original_wav_sha256": "17d60873316f27604e9c971f604413e1bf71f4dbe8ff9815dc3f696b76b9b48b",
+      "original_wav_filename": "N186.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N156"
+      "recorded": "2026-12-04 첫 녹음 N186"
     },
     "new-zj-10#3": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-zj-10__s3__cb567ed5c88d.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/new-zj-10__s3__cb567ed5c88d_v2.mp3",
       "text": "주황 작업복 인부, 삼초가 아래층 도랑을 삽으로 튼다, 삼초자 결독지관 수도출언, 물길을 터서 물이 나가게 한다. 같은 인부가 바깥 발전기, 원기에서 긴 전선을 끌어 건물 층마다 잇는다, 그래서 네 번 보인다, 원기를 온몸에 통하게 하는 원기지별사. 기의 통로이자 물의 통로다.",
       "text_sha256": "cb567ed5c88dde884d0b26ffe754704a20fa1328e40735b4b6e78f1378a5c409",
-      "audio_sha256": "c95160bfd0449e45ded7a6ab97bca7ca4e96cb6299890a75c4fb920fb3fe69b4",
+      "audio_sha256": "45c3c32fcd0de8c2fd76efe274a347d4537d02bf86c93f10ea40bf4826f7bd37",
       "image_sha256": "9d20ada69f5900052e7b75f8db2930e85e989c442295b0ad1c4946830ee784bf",
-      "source_commit": "1cc022ee0b72a8cd919eced08b9975b8c8675631",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "cd6a0233605ee5033df2be9b848e05c086e9c85303f671ac024c46bf0344007a",
-      "original_wav_sha256": "6a0637df1cc2ca4a78f58adefe4b8c7a8d0fbc4d79c6f29e9edbbb963bf8764d",
-      "original_wav_filename": "N156.wav",
+      "original_wav_sha256": "17d60873316f27604e9c971f604413e1bf71f4dbe8ff9815dc3f696b76b9b48b",
+      "original_wav_filename": "N186.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N156"
+      "recorded": "2026-12-04 첫 녹음 N186"
     },
     "new-zj-10#4": {
       "src": "https://baeggman.github.io/sketchy-audio/new-zj-10__s4__b110f2d38942.mp3",
@@ -26365,17 +26365,17 @@
       "recorded": "2026-12-04 첫 녹음 N157"
     },
     "new-zj-22#4": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-zj-22__s4__8fff796db739.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/new-zj-22__s4__8fff796db739_v2.mp3",
       "text": "아래 첫째 부스, 붉은 음파도 크게 퍼지고 흰 휴지 위로 노란 가래 덩이도 나온다, 소리와 가래가 둘 다 있다, 유성유담, 해수. 둘이 함께면 이름도 함께 붙는다.",
       "text_sha256": "8fff796db739ff68e313a54b0d34adb8356d1c91c26b9fe2536b1b8c7c8a377e",
-      "audio_sha256": "cafb55e19ec4243ab1e9f558c4116d019c4ba92cbc4a1544d9a919c2b3397bb6",
+      "audio_sha256": "1e675eb3935978ae3344e94c0930a9a9a60e9a5d93f96e83d97525ab9453c809",
       "image_sha256": "c51b98f9013b2cefd278b52b19edf9a9f22fe171a4b7ba52c02ce81182f00d93",
-      "source_commit": "1cc022ee0b72a8cd919eced08b9975b8c8675631",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "013e662316ed76a80ac8b951b7e480b6af7e48b605100cad9bf1e21171dfb76f",
-      "original_wav_sha256": "e30368b396dfbf6ad3ebf1174692f5516c619b5030d4cb2df2b5b6e7c42ce4a2",
-      "original_wav_filename": "N157.wav",
+      "original_wav_sha256": "17d60873316f27604e9c971f604413e1bf71f4dbe8ff9815dc3f696b76b9b48b",
+      "original_wav_filename": "N186.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N157"
+      "recorded": "2026-12-04 첫 녹음 N186"
     },
     "new-zj-22#5": {
       "src": "https://baeggman.github.io/sketchy-audio/new-zj-22__s5__074abfe928ff.mp3",
@@ -27223,17 +27223,17 @@
       "recorded": "2026-12-04 첫 녹음 N165"
     },
     "hist-02a#0": {
-      "src": "https://baeggman.github.io/sketchy-audio/hist-02a__s0__3648e402f926_v2.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/hist-02a__s0__3648e402f926_v3.mp3",
       "text": "강가 도자기 공방 마당이다. 왼쪽 홍학 도공이 도홍경, 가운데 천둥신이 뇌효, 오른쪽 서랍 약장이 서지재. 셋 다 남북조의 본초와 제약 사람이다.",
       "text_sha256": "3648e402f9264c7e6c843161a78704d3329b192cf1cef7c09c202ccb76b3a290",
-      "audio_sha256": "ccc462a10133ee38c32bf3af5dc309504e6c5d504401e5cd6345fd0e774a52df",
+      "audio_sha256": "580b82e5f72839459249e0b03951976dfac4c8b159d44a59a191d87a0dc30c4a",
       "image_sha256": "05aec3421dd2279977483ebe151f0d0585184328ed7936ae78aa0993d29a914a",
-      "source_commit": "f02c8322af2b41b3ba5c7722b3a137816211a115",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "61005227e6d66e542a688ec9cfcf40d1c500f677d412a90d816145d6cb1f8fdc",
-      "original_wav_sha256": "66eaa87acc1a4de020718451f58c4d4cf00380626cb3a612c1c7d9ef25ca159c",
-      "original_wav_filename": "N165.wav",
+      "original_wav_sha256": "17d60873316f27604e9c971f604413e1bf71f4dbe8ff9815dc3f696b76b9b48b",
+      "original_wav_filename": "N186.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N165"
+      "recorded": "2026-12-04 첫 녹음 N186"
     },
     "hist-02a#1": {
       "src": "https://baeggman.github.io/sketchy-audio/hist-02a__s1__995230adc6c5.mp3",
@@ -28276,17 +28276,17 @@
       "recorded": "2026-12-04 첫 녹음 N174"
     },
     "new-etc-13#3": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-etc-13__s3__6f1409e19ca6.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/new-etc-13__s3__6f1409e19ca6_v2.mp3",
       "text": "뒤 포장대, 흰 가운 과학자가 현미경으로 과일 조각을 보고 한 방울을 짜서 시험관에 받는다. 생약은 서양의학의 이론을 바탕으로, 유효성분을 밝히고 약리를 입증하려고 다루는 천연물이다. 같은 열매라도 한의사에겐 한약, 할머니에겐 민간약, 과학자에겐 생약.",
       "text_sha256": "6f1409e19ca6d3642b20b23841bf2f5211ea6a5729300044b6decfb65aa2e47f",
-      "audio_sha256": "c14e95662261d704698032788f26fcaa15d585331d23f3159fc69f94a2390d52",
+      "audio_sha256": "6141ececc937cbcc21b9249079b241b456cf7ca85d45348f8c3fe82f7ccfc74c",
       "image_sha256": "7eb0b2fa25114dbb3775e921519d8587807302f7f098be79a0df400f8dd1f9ee",
-      "source_commit": "74b55b7184ad0decaebbba60651095ce9a3a26a8",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "0fa680b048646adfba448e2632ee615e7f9cdc0a3cc391698b4439c96f704eb7",
-      "original_wav_sha256": "31836dc808dd8059d70081ce040ffac8bbe35cff9cf19c8f3c47cf637d607830",
-      "original_wav_filename": "N174.wav",
+      "original_wav_sha256": "17d60873316f27604e9c971f604413e1bf71f4dbe8ff9815dc3f696b76b9b48b",
+      "original_wav_filename": "N186.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N174"
+      "recorded": "2026-12-04 첫 녹음 N186"
     },
     "new-etc-13#4": {
       "src": "https://baeggman.github.io/sketchy-audio/new-etc-13__s4__dc727089b9ce.mp3",
@@ -28770,17 +28770,17 @@
       "recorded": "2026-12-04 첫 녹음 N178"
     },
     "pilot-xue#5": {
-      "src": "https://baeggman.github.io/sketchy-audio/pilot-xue__s5__793f3b8a2e19.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/pilot-xue__s5__793f3b8a2e19_v2.mp3",
       "text": "문턱 밑 솔가지니까 남송. 눈을 찌푸리고 집중한 사내를 보면 집중이야. 자 한가운데를 꽉 쥐었어. 자에 싹이 저절로 났지, 자생에서 자생경을 떠올려. 엄지로 재니까 동신촌.",
       "text_sha256": "793f3b8a2e1903227e2121fffe5f720b81ed28d36a8ff2e9edb341b142a1b733",
-      "audio_sha256": "43abcc0e8b98f9d927ede0c0759db6da39746f02d8c081832761d08beabcc21b",
+      "audio_sha256": "ee177dfc601fd6d0b21d55f0a9b37a9e64ade22cf649e935bf424fcfd6434ef9",
       "image_sha256": "d67a5824039a69213c8460cbc9952cab26b5a52b2e7b8a44f3025758f29e05f1",
-      "source_commit": "ddab9e698b6127d015342fb237ccec7097d5ca81",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "5a45c187102a420f6c5c04fb220abb6df0726eda65731c804bdcfa56acd511a5",
-      "original_wav_sha256": "57bc203cdfd859c6826a95bb5d9adcbc18a4df77eb0f924b2aa15797cf222ec9",
-      "original_wav_filename": "N178.wav",
+      "original_wav_sha256": "17d60873316f27604e9c971f604413e1bf71f4dbe8ff9815dc3f696b76b9b48b",
+      "original_wav_filename": "N186.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N178"
+      "recorded": "2026-12-04 첫 녹음 N186"
     },
     "pilot-xue#6": {
       "src": "https://baeggman.github.io/sketchy-audio/pilot-xue__s6__e68d41027be4.mp3",
@@ -28796,43 +28796,43 @@
       "recorded": "2026-12-04 첫 녹음 N178"
     },
     "pilot-xue#7": {
-      "src": "https://baeggman.github.io/sketchy-audio/pilot-xue__s7__318678136693.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/pilot-xue__s7__318678136693_v2.mp3",
       "text": "같은 높이 섬에 붉은 등불 단 수양버들, 명이야. 버들과 계주를 합치면 양계주, 겨드랑이에 낀 대성당에서 대성을 떠올려. 계주는 받은 바통 그대로 달리니까 359 그대로.",
       "text_sha256": "31867813669368f0e06df446e02843d6ae56adc14c11a9164379d7d17d55d797",
-      "audio_sha256": "461204794b3b77b28998f0d69d5fbf3353b7036ddc5339f9fcbc991980e38341",
+      "audio_sha256": "1d22b2b85c1b2ffa87882bb2c00e6ba6025b456489cc3dfd051ee0ec91f136d5",
       "image_sha256": "d67a5824039a69213c8460cbc9952cab26b5a52b2e7b8a44f3025758f29e05f1",
-      "source_commit": "ddab9e698b6127d015342fb237ccec7097d5ca81",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "8936441f8d0e6c42325ede215c2c24e68aaa6b594448bd36cf5f0cd6e4f660cb",
-      "original_wav_sha256": "57bc203cdfd859c6826a95bb5d9adcbc18a4df77eb0f924b2aa15797cf222ec9",
-      "original_wav_filename": "N178.wav",
+      "original_wav_sha256": "17d60873316f27604e9c971f604413e1bf71f4dbe8ff9815dc3f696b76b9b48b",
+      "original_wav_filename": "N186.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N178"
+      "recorded": "2026-12-04 첫 녹음 N186"
     },
     "pilot-xue#8": {
-      "src": "https://baeggman.github.io/sketchy-audio/pilot-xue__s8__90e48c508ca1.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/pilot-xue__s8__90e48c508ca1_v2.mp3",
       "text": "꼭대기 맑은 유리문이니까 청. 흰 오리가 넙죽 절해, 오리와 절을 이어 오겸을 떠올려. 바둑판에 금감자를 놓지, 금감자에서 금감을 떠올려. 바둑판 점이 19 곱하기 19, 361이야.",
       "text_sha256": "90e48c508ca1545871c72552c540be0a5ec924f6cf21573013a12dc2b90abe2b",
-      "audio_sha256": "cd5e645ba2b909b4ef309d1010a8c87579a3fca78f176fbf70854b6a0dd365ff",
+      "audio_sha256": "16f362298f78fc28ec8c755b36e649b3ef12607c13e773fcc4297400a16306d9",
       "image_sha256": "d67a5824039a69213c8460cbc9952cab26b5a52b2e7b8a44f3025758f29e05f1",
-      "source_commit": "ddab9e698b6127d015342fb237ccec7097d5ca81",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "aa57ceb39657a228e5bc94d8a14c07e557e8b83a312243c20bbc246bacb210ce",
-      "original_wav_sha256": "57bc203cdfd859c6826a95bb5d9adcbc18a4df77eb0f924b2aa15797cf222ec9",
-      "original_wav_filename": "N178.wav",
+      "original_wav_sha256": "c9885719fbe614d47681cadc37b8207376de6a5ae330f41e3a08adc69550881e",
+      "original_wav_filename": "N187.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N178"
+      "recorded": "2026-12-04 첫 녹음 N187"
     },
     "zds-12#0": {
-      "src": "https://baeggman.github.io/sketchy-audio/zds-12__s0__7541c4d31dea.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/zds-12__s0__7541c4d31dea_v2.mp3",
       "text": "푸른 골짜기에 시내가 흐른다. 바위 둑을 사이에 두고 물길이 둘로 갈라졌다 다시 합치기를 네 번 한다. 맥이라는 글자에는 물이 갈래 지어 흐르는 모양이 들어 있다. 맥을 짚는 절진의 큰 줄기, 강령맥 네 쌍을 이 물길에서 본다, 물의 깊이는 부침, 빠르기는 지수, 힘은 허실, 결은 활삽이다.",
       "text_sha256": "7541c4d31dea5d6fa03f680142955b1f91ff3d8958d2d9e96d82e59675e841e4",
-      "audio_sha256": "27c760c0f62418e6c1980040278d0369745f3ffcd4b4b417ac3491dbf84a843c",
+      "audio_sha256": "e539d5e6ff6e4c796e15afeccfd3c1bc586bf4c17a2c2c2a46c6aa9a39a6e904",
       "image_sha256": "27e89f466741be6a5755c4a6411954dfd60d8d601e2b1079d3cc17cd04144969",
-      "source_commit": "ddab9e698b6127d015342fb237ccec7097d5ca81",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "d58b29cab3d684181141221fdfaeba68a3a565043d87057ee2d2bc48bded536d",
-      "original_wav_sha256": "57bc203cdfd859c6826a95bb5d9adcbc18a4df77eb0f924b2aa15797cf222ec9",
-      "original_wav_filename": "N178.wav",
+      "original_wav_sha256": "c9885719fbe614d47681cadc37b8207376de6a5ae330f41e3a08adc69550881e",
+      "original_wav_filename": "N187.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N178"
+      "recorded": "2026-12-04 첫 녹음 N187"
     },
     "zds-12#1": {
       "src": "https://baeggman.github.io/sketchy-audio/zds-12__s1__feca0c75d669.mp3",
@@ -28848,17 +28848,17 @@
       "recorded": "2026-12-04 첫 녹음 N178"
     },
     "zds-12#2": {
-      "src": "https://baeggman.github.io/sketchy-audio/zds-12__s2__fe98b8e1be9c.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/zds-12__s2__fe98b8e1be9c_v2.mp3",
       "text": "그 아래는 깊고 검푸른 웅덩이이고, 바닥에 둥근 돌이 가라앉았다. 잠길 침, 침맥. 꾹 눌러야 비로소 잡힌다, 중안시득. 웅덩이 벽에서 내려간 손이 물속 깊이 바닥 돌까지 짚는다. 병이 속에 있는 이증이다. 잎과 돌, 얕음과 깊음이 부침의 한 쌍이다.",
       "text_sha256": "fe98b8e1be9c747ba1c7412dffb2f4438909973ef5c2bf4d681196d313db023c",
-      "audio_sha256": "705c6839ed65855ca66e5dcc0b244aa35c647ba57c2cab0233e83e68c0e95277",
+      "audio_sha256": "5e266a887757807d0d1d12036be8ddbddcc76fd1df7da45f48bd8ad51cef3842",
       "image_sha256": "27e89f466741be6a5755c4a6411954dfd60d8d601e2b1079d3cc17cd04144969",
-      "source_commit": "ddab9e698b6127d015342fb237ccec7097d5ca81",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "573ee9dae5919385f2ff382bcc9f64614c000c1b59c8ec1ed97feede5e400e1d",
-      "original_wav_sha256": "57bc203cdfd859c6826a95bb5d9adcbc18a4df77eb0f924b2aa15797cf222ec9",
-      "original_wav_filename": "N178.wav",
+      "original_wav_sha256": "c9885719fbe614d47681cadc37b8207376de6a5ae330f41e3a08adc69550881e",
+      "original_wav_filename": "N187.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N178"
+      "recorded": "2026-12-04 첫 녹음 N187"
     },
     "zds-12#3": {
       "src": "https://baeggman.github.io/sketchy-audio/zds-12__s3__6b367931b7d8.mp3",
@@ -28939,17 +28939,17 @@
       "recorded": "2026-12-04 첫 녹음 N179"
     },
     "zds-12#9": {
-      "src": "https://baeggman.github.io/sketchy-audio/zds-12__s9__4f0216a4fea1.mp3",
+      "src": "https://baeggman.github.io/sketchy-audio/zds-12__s9__4f0216a4fea1_v2.mp3",
       "text": "다시 본다. 물 위의 잎, 부맥, 표증. 바닥의 돌, 침맥, 이증. 얼음과 달팽이, 지맥, 한증. 김 뿜는 물살, 삭맥, 열증. 마른 바닥의 졸졸, 허맥, 허증. 바위 때리는 물살, 실맥, 실증. 구르는 진주와 임신부, 활맥, 담음과 임신. 대를 긁는 칼, 삽맥, 혈소와 혈어.",
       "text_sha256": "4f0216a4fea15331665a8e3e633ce9251abe504f8d2345159a49c19cc9f566ff",
-      "audio_sha256": "04bc90154f26d8a458bf62362266fa9521d787763be66d862528594c1746e6c0",
+      "audio_sha256": "20eb83ff52be58ca29f664b1cc8eb9f939e54b2ee3b146a4bd3cd622e2119a14",
       "image_sha256": "27e89f466741be6a5755c4a6411954dfd60d8d601e2b1079d3cc17cd04144969",
-      "source_commit": "ddab9e698b6127d015342fb237ccec7097d5ca81",
+      "source_commit": "0fdd5acf7b410dd163af4776a0d14648f798135d",
       "station_sha256": "c4006f82e73f6650343354da2f7b253051949aa09107b5717eb025078fc5ce90",
-      "original_wav_sha256": "cf2a5521855643f13d1d3d08e98b355e6bd4ad6ec1ed46c50bd2afad62b73c0c",
-      "original_wav_filename": "N179.wav",
+      "original_wav_sha256": "c9885719fbe614d47681cadc37b8207376de6a5ae330f41e3a08adc69550881e",
+      "original_wav_filename": "N187.wav",
       "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N179"
+      "recorded": "2026-12-04 첫 녹음 N187"
     },
     "new-zj-17#0": {
       "src": "https://baeggman.github.io/sketchy-audio/new-zj-17__s0__c3d4cc4ee94a.mp3",

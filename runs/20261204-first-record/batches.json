@@ -1437,5 +1437,30 @@
    "zds-12"
   ],
   "from": "PR18 그림 고침 뒤"
+ },
+ "N180": {
+  "n": 10,
+  "chars": 1928,
+  "lessons": [
+   "new-zj-17",
+   "yyox-13"
+  ],
+  "from": "sketchy PR #19 (12-06)"
+ },
+ "N181": {
+  "n": 9,
+  "chars": 1873,
+  "lessons": [
+   "yyox-13"
+  ],
+  "from": "sketchy PR #19 (12-06)"
+ },
+ "N182": {
+  "n": 2,
+  "chars": 939,
+  "lessons": [
+   "yyox-13"
+  ],
+  "from": "sketchy PR #19 (12-06)"
  }
 }

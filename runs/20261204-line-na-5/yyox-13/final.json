@@ -1,0 +1,316 @@
+{
+ "lesson": "yyox-13",
+ "title": "八卦 ③ 後天(文王) — 帝出乎震, 한 해를 도는 여덟 동작과 방위",
+ "place": "팔각 나무 바퀴 — 같은 자줏빛 제왕이 칸마다 하루의 한 때를 사는 여덟 장면(아침 출근 → 새벽 완성), 가운데 놋쇠 나침반",
+ "layout": "가운데 팔각 나무 바퀴가 화면 높이를 거의 다 채움(x 약 290~2460) · 바퀴 밖 네 귀퉁이는 빈 크림색 종이 · 칸 자리는 지금 그림 상자와 같게. 왼쪽(9시 · x 420~1075 · y 500~1040) 震 — 번개 친 봄 아침 대문을 서류 가방 들고 뛰쳐나가는 제왕 · 차올린 뒷발 발바닥에 진동벨 / 왼쪽 위(10시 반 · x 450~1180 · y 60~640) 巽 — 내민 팔 위 제비 한 줄 + 다른 손 손풍기 / 맨 위(12시 · x 990~1760 · y 50~495) 離 — 상견례 상: 제왕 왼쪽 · 회색 양복 사돈 오른쪽 · 위쪽 불덩이 해에 리모컨 / 오른쪽 위(1시 반 · x 1550~2310 · y 60~650) 坤 — 밭고랑에 누워 곤히 자는 제왕 · 손 밑 큰 치약 → 하얀 줄 · 새싹 / 오른쪽(3시 · x 1680~2330 · y 500~1040) 兌 — 노을 갈대 연못가, 검은 띠 제왕이 열대과일 더미 위 송판을 손날로 격파 · 크게 웃음 / 오른쪽 아래(4시 반 · x 1555~2305 · y 890~1465) 乾 — 저무는 하늘 아래 제왕과 검은 그림자 전사가 흰 잔을 맞부딪침 / 맨 아래(6시 · x 1010~1745 · y 1050~1520) 坎 — 눈 오는 밤 바위 노천탕에 잠긴 제왕 · 귀에 젖은 감자 / 왼쪽 아래(7시 반 · x 450~1185 · y 890~1465) 艮 — 슈가파우더 눈 덮인 간식 산 꼭대기 과자 성에 마지막 과자 · 외치는 입. 한가운데(x 1065~1685 · y 455~1075) 놋쇠 나침반. 정거장 상자 = 칸 하나(짧은 변 445px 이상) · 나침반 620px · 전체 = 바퀴.",
+ "stations": [
+  {
+   "n": 0,
+   "kind": "frame",
+   "obj": "팔각 나무 바퀴 여덟 칸 — 칸마다 같은 자줏빛 옷 · 금관 제왕이 괘 물건 하나와 동사 물건 하나로 한 가지 짓을 함 · 위 칸 한낮(南) · 왼쪽 칸 아침(東) · 가운데 놋쇠 나침반 · 바퀴 밖 네 귀퉁이는 빈 종이",
+   "fact": "後天八卦(文王) — 帝出乎震, 東에서 시계 방향으로 한 해를 돈다 · 위가 南",
+   "hook": "자줏빛 금관 제왕(帝王) → 제 → 帝 · 왼쪽 아침 봄에서 시계 방향으로 제왕의 하루 = 한 해 · 위가 한낮 南 · 文王의 後天"
+  },
+  {
+   "n": 1,
+   "obj": "왼쪽(9시) 칸 — 번개 치는 봄 아침, 서류 가방을 든 제왕이 대문을 박차고 출근길로 뛰쳐나감 · 차올린 뒷발 발바닥에 붙은 머리만 한 진동벨이 불빛을 내며 부르르",
+   "fact": "帝出乎震 — 震 = 東(春 · 우레), 만물이 나온다",
+   "hook": "발바닥 진동벨 → 진동 → 진 → 震(떨림 · 우레 번개) · 서류 가방 출근(出勤) → 출 → 出 · 제왕이 출근한다 = 帝出乎震",
+   "target": "震(진) · 出(출)"
+  },
+  {
+   "n": 2,
+   "obj": "왼쪽 위(10시 반) 칸 — 늦봄 초록 들, 제왕이 쭉 내민 팔에 꼬리 갈라진 제비 여섯이 한 방향으로 가지런히 앉고, 다른 손의 손풍기 바람이 깃털을 매끈하게 빗김",
+   "fact": "齊乎巽 — 巽 = 東南(바람), 만물이 깨끗이 가지런해진다(潔齊)",
+   "hook": "손풍기 → 손 → 巽(바람) · 제비 → 제 + 한 줄로 가지런 → 齊(가지런할 제) · 바람에 빗겨 깨끗 = 潔齊 · 사람(제왕) = 帝, 새(제비) = 齊",
+   "target": "巽(손) · 齊(제)"
+  },
+  {
+   "n": 3,
+   "obj": "맨 위(12시) 칸 — 한여름 한낮 상견례 상, 제왕과 회색 양복 사돈이 마주 앉아 절하며 얼굴을 봄 · 제왕이 상 위의 이글거리는 불덩이 해에 리모컨을 겨눠 밝기를 올려 두 얼굴이 환함",
+   "fact": "相見乎離 — 離 = 南(夏 · 불), 밝아서 만물이 서로 본다",
+   "hook": "불덩이 해에 겨눈 리모컨 → 리 → 離(불 · 밝음 · 여름 한낮 南) · 상견례(相見禮) → 상견 → 相見 · 밝혀 놓고 서로 얼굴을 봄",
+   "target": "離(리 · 이) · 相見(상견)"
+  },
+  {
+   "n": 4,
+   "obj": "오른쪽 위(1시 반) 칸 — 늦여름 오후 황토 밭고랑에 대자로 뻗어 곤히 잠든 제왕(벌린 입 · 코 방울) · 그 손 밑에서 팔만 한 치약이 고랑을 따라 하얀 줄로 짜이고 줄을 따라 새싹이 돋음",
+   "fact": "致役乎坤 — 坤 = 西南(땅), 땅이 만물을 기른다(致養)",
+   "hook": "곤히 잠 → 곤잠 → 곤 → 坤(땅 · 밭) · 치약 → 치역(약 ≈ 역) → 致役 · 치약 줄에서 돋는 새싹 = 땅이 기른다(致養) — 시험 글자는 致役",
+   "target": "坤(곤) · 致役(치역)"
+  },
+  {
+   "n": 5,
+   "obj": "오른쪽(3시) 칸 — 가을 저녁노을 갈대 연못가, 자줏빛 옷 위에 검은 띠를 맨 제왕이 열대과일 더미(파인애플 · 코코넛 · 망고 · 파파야) 위에 걸친 송판을 손날로 쪼개며 입을 크게 벌려 웃음",
+   "fact": "說言乎兌 — 兌 = 西(正秋 · 못), 만물이 기뻐한다",
+   "hook": "손날 송판 격파 → 태권도 → 태 → 兌(못 · 가을 西) · 열대과일 → 열 → 說(기쁠 열) · 크게 웃으며 외치는 입(言) + 兌 = 說(글자 안에 兌가 있다) · 說言",
+   "target": "兌(태) · 說(열)"
+  },
+  {
+   "n": 6,
+   "obj": "오른쪽 아래(4시 반) 칸 — 저무는 서북 하늘, 제왕과 검은 그림자 전사가 칼 대신 흰 건배 잔을 맞부딪쳐 술이 튀고 불꽃이 남",
+   "fact": "戰乎乾 — 乾 = 西北(하늘), 陰과 陽이 서로 부딪친다(相薄)",
+   "hook": "건배 잔 → 건 → 乾(하늘) · 그림자 전사(戰士) → 전 → 戰 · 밝은 제왕(陽)과 검은 그림자(陰)의 잔이 부딪침 = 相薄",
+   "target": "乾(건) · 戰(전)"
+  },
+  {
+   "n": 7,
+   "obj": "맨 아래(6시) 칸 — 눈 내리는 겨울밤, 김 오르는 바위 노천탕에 옷 · 금관 그대로 가슴까지 잠긴 제왕이 눈 감고 편히 쉬며 물 떨어지는 흙빛 감자를 전화기처럼 귀에 댐",
+   "fact": "勞乎坎 — 坎 = 北(冬 · 물), 수고한 만물이 돌아가 쉰다(所歸)",
+   "hook": "노천탕 → 노 → 勞(하루 수고 끝에 돌아가 쉼 = 所歸) · 귀에 댄 젖은 감자 → 감 → 坎(물 · 겨울밤 北)",
+   "target": "坎(감) · 勞(노)"
+  },
+  {
+   "n": 8,
+   "obj": "왼쪽 아래(7시 반) 칸 — 늦겨울 새벽, 슈가파우더 눈을 덮어쓴 산 모양 간식 더미 꼭대기의 과자 성에 제왕이 마지막 과자를 얹으며 입 벌려 외침 · 바로 위 칸이 출근하는 震",
+   "fact": "成言乎艮 — 艮 = 東北(산), 끝을 이루고 다시 시작한다",
+   "hook": "간식 산더미 → 간 → 艮(산) · 과자 성(城) → 성 → 成 · 마지막 하나로 완성(完成) — 城 · 完成 글자에도 成 · 외치는 입 = 成言 · 새벽 다음은 다시 출근(震)",
+   "target": "艮(간) · 成(성)"
+  },
+  {
+   "n": 9,
+   "obj": "바퀴 여덟 칸을 시계 방향으로 — 아침 출근 → 오전 제비 → 한낮 상견례 → 오후 낮잠 → 저녁 격파 → 해 질 녘 건배 결투 → 한밤 노천탕 → 새벽 과자 성",
+   "fact": "後天 차례 — 震→巽→離→坤→兌→乾→坎→艮 (東·봄에서 시계 방향)",
+   "hook": "제왕의 하루 = 한 해 · 진동벨 · 손풍기 · 리모컨 · 곤잠 · 태권도 · 건배 · 감자 · 간식 → 진 · 손 · 리 · 곤 · 태 · 건 · 감 · 간 · 아침 東 봄 · 한낮 南 여름 · 저녁 西 가을 · 한밤 北 겨울",
+   "target": "後天 차례"
+  },
+  {
+   "n": 10,
+   "obj": "바퀴 한가운데 굴대의 큰 놋쇠 나침반 — 바늘이 위(南) · 아래(北)로 곧게 섬(꼴은 지금 그대로)",
+   "fact": "기본서 「방위」 = 後天 자리 · 先天은 乾南·坤北·離東·坎西",
+   "hook": "가운데 나침반 = 방위를 물으면 이 바퀴(後天)로 답한다 · 바늘 위 칸이 불덩이 해(離) · 아래 칸이 노천탕 물(坎)이면 後天 — 先天이면 위가 乾(건배) · 아래가 坤(곤잠) · 왼쪽 離 · 오른쪽 坎",
+   "target": "後天 방위"
+  },
+  {
+   "n": 11,
+   "kind": "review",
+   "obj": "팔각 바퀴 한 바퀴 — 여덟 칸의 제왕 · 괘 물건 · 동사 물건과 가운데 나침반",
+   "fact": "帝出乎震·齊乎巽·相見乎離·致役乎坤·說言乎兌·戰乎乾·勞乎坎·成言乎艮",
+   "hook": "東 진동벨 출근 → 東南 손풍기 제비 → 南 리모컨 상견례 → 西南 곤잠 치약 → 西 태권도 열대과일 → 西北 건배 전사 → 北 감자 노천탕 → 東北 간식 과자 성"
+  }
+ ],
+ "dictionary": [
+  {
+   "target": "帝",
+   "reading": "제",
+   "cue": "여덟 칸마다 같은 자줏빛 옷 · 금관 제왕",
+   "decode": "제왕(帝王) → 제 → 帝",
+   "type": "포함",
+   "carriers": [
+    "제왕"
+   ],
+   "score": 21,
+   "from": "전원(예약표 334 임금) + 심판(부르는 말 「제왕」 · 새 소품 0)"
+  },
+  {
+   "target": "出",
+   "reading": "출",
+   "cue": "서류 가방 들고 대문을 박차고 나가는 출근길",
+   "decode": "출근(出勤) → 출 → 出",
+   "type": "포함",
+   "carriers": [
+    "출근"
+   ],
+   "score": 24,
+   "from": "p1 · p3(토스트는 뺌)"
+  },
+  {
+   "target": "震",
+   "reading": "진",
+   "cue": "차올린 뒷발 발바닥에서 부르르 떠는 진동벨",
+   "decode": "진동벨 → 진(震 = 떨림)",
+   "type": "포함",
+   "carriers": [
+    "진동벨"
+   ],
+   "score": 24,
+   "from": "p1~p5 (yyox-11 약속 그대로)"
+  },
+  {
+   "target": "齊",
+   "reading": "제",
+   "cue": "내민 팔에 한 줄로 가지런히 앉은 제비",
+   "decode": "제비 → 제 + 가지런한 줄 → 齊",
+   "type": "포함",
+   "carriers": [
+    "제비"
+   ],
+   "score": 23,
+   "from": "p3 (p1 · p2 · p4 · p5도 제비)"
+  },
+  {
+   "target": "巽",
+   "reading": "손",
+   "cue": "제비 줄에 겨눈 손풍기",
+   "decode": "손풍기 → 손(+풍 = 風)",
+   "type": "포함",
+   "carriers": [
+    "손풍기"
+   ],
+   "score": 23,
+   "from": "전원 (yyox-11 약속 · 사용자 11-29)"
+  },
+  {
+   "target": "相見",
+   "reading": "상견",
+   "cue": "상견례 상 건너 마주 본 제왕과 회색 양복 사돈",
+   "decode": "상견례(相見禮) → 상견 → 相見",
+   "type": "포함",
+   "carriers": [
+    "상견례"
+   ],
+   "score": 23,
+   "from": "p3 (p1 · p2 · p4 · p5도 상견례)"
+  },
+  {
+   "target": "離",
+   "reading": "리 · 이",
+   "cue": "불덩이 해에 겨눈 리모컨",
+   "decode": "리모컨 → 리",
+   "type": "포함",
+   "carriers": [
+    "리모컨"
+   ],
+   "score": 24,
+   "from": "p3 (전원 리모컨 · 불 대상만 해로)"
+  },
+  {
+   "target": "致役",
+   "reading": "치역",
+   "cue": "곤히 잠든 제왕 손 밑에서 고랑으로 짜이는 큰 치약 → 새싹",
+   "decode": "치약 → 치역(약 ≈ 역) → 致役 · 새싹 = 致養",
+   "type": "가까운",
+   "carriers": [
+    "치약"
+   ],
+   "score": 23,
+   "from": "p3 (p1 · p2 · p4 · p5도 치약)"
+  },
+  {
+   "target": "坤",
+   "reading": "곤",
+   "cue": "밭고랑에 대자로 뻗어 곤히 잠든 제왕",
+   "decode": "곤히 잠 → 곤잠 → 곤",
+   "type": "포함",
+   "carriers": [
+    "곤잠",
+    "곤히"
+   ],
+   "score": 23,
+   "from": "p1 · p3 · p5 (yyox-11 약속)"
+  },
+  {
+   "target": "說",
+   "reading": "열",
+   "cue": "송판을 받친 열대과일 더미 · 격파하며 크게 웃는 입",
+   "decode": "열대과일 → 열 → 說(기쁠 열) · 글자 說 = 言 + 兌",
+   "type": "포함",
+   "carriers": [
+    "열대과일"
+   ],
+   "score": 22,
+   "from": "p3 + 심판(송판 꼴 · 言 + 兌)"
+  },
+  {
+   "target": "兌",
+   "reading": "태",
+   "cue": "자줏빛 옷 위 검은 띠 · 손날 송판 격파",
+   "decode": "태권도 → 태",
+   "type": "포함",
+   "carriers": [
+    "태권도"
+   ],
+   "score": 23,
+   "from": "전원 (yyox-11 약속 · ④a 꼴 — 도복은 뺌)"
+  },
+  {
+   "target": "戰",
+   "reading": "전",
+   "cue": "건배 잔으로 결투하는 검은 그림자 전사",
+   "decode": "전사(戰士) → 전 → 戰",
+   "type": "포함",
+   "carriers": [
+    "전사"
+   ],
+   "score": 22,
+   "from": "p1 (잔 결투 동작은 p2~p5)"
+  },
+  {
+   "target": "乾",
+   "reading": "건",
+   "cue": "칼 대신 맞부딪치는 흰 건배 잔",
+   "decode": "건배 → 건",
+   "type": "포함",
+   "carriers": [
+    "건배"
+   ],
+   "score": 24,
+   "from": "p1~p5 (yyox-11 약속)"
+  },
+  {
+   "target": "勞",
+   "reading": "노",
+   "cue": "눈 내리는 밤 바위 노천탕에 옷 입은 채 잠겨 쉬는 제왕",
+   "decode": "노천탕 → 노 → 勞(수고 끝 쉼)",
+   "type": "포함",
+   "carriers": [
+    "노천탕"
+   ],
+   "score": 22,
+   "from": "p1 · p4"
+  },
+  {
+   "target": "坎",
+   "reading": "감",
+   "cue": "노천탕 속에서 귀에 댄 물 떨어지는 흙빛 감자",
+   "decode": "감자 → 감",
+   "type": "포함",
+   "carriers": [
+    "감자"
+   ],
+   "score": 23,
+   "from": "p1 · p2 · p3 · p5 · p6 (yyox-11 약속)"
+  },
+  {
+   "target": "成",
+   "reading": "성",
+   "cue": "간식 산 꼭대기 과자 성에 마지막 과자를 얹어 완성",
+   "decode": "성(城) → 성 → 成 · 완성(完成)",
+   "type": "통째",
+   "carriers": [
+    "과자 성",
+    "완성"
+   ],
+   "score": 24,
+   "from": "p1~p5 (+ p4 외침 = 言)"
+  },
+  {
+   "target": "艮",
+   "reading": "간",
+   "cue": "슈가파우더 눈을 덮어쓴 산 모양 간식 더미",
+   "decode": "간식 → 간",
+   "type": "포함",
+   "carriers": [
+    "간식"
+   ],
+   "score": 23,
+   "from": "p1~p5 (yyox-11 약속 · 사탕 뺌)"
+  }
+ ],
+ "prompt_en": "A wide 16:9 bright detailed cartoon illustration, clean readable shapes. A large octagonal wooden wheel fills almost the full height of the image, centered; thick wooden spokes divide it into eight wedge-shaped scene panels like slices of a pie. The four corners outside the wheel are plain warm cream parchment with nothing in them. At the hub sits a big round brass compass with a decorative star pattern on its cream dial and a long needle pointing straight up and down, with no letters and no marks. In every panel the same king appears, drawn identically each time: a bearded man in a purple robe with white fur trim and a gold crown (the only addition is a black belt in the right panel). Clockwise from the left: (1) LEFT panel (9 o'clock), spring morning: a small dark cloud flashes a lightning bolt over pink cherry blossoms; the king, late for work, bursts out through an open wooden gate onto green grass, a brown briefcase in one hand; the sole of his kicked-up back foot faces the viewer, and stuck to it is a big round black restaurant pager with glowing lights, as big as his head, buzzing with motion lines. (2) UPPER-LEFT panel (10:30), fresh green late spring: the king stretches one arm straight out; six swallows with deeply forked tails, dark blue backs and red throats perch along his arm in a perfectly neat row, all facing the same way; with his other hand he aims a small light-blue handheld electric fan at them so their feathers lie smooth. (3) TOP panel (12 o'clock), blazing summer noon: a low formal dining table set with dishes; the king sits on a cushion on the left side and a nervous middle-aged man in a plain gray suit sits on the right side, both bowing politely and looking each other in the face; the king points a big black TV remote control, as long as his forearm, up at a huge faceless fiery sun above the table, which flares brighter and lights up both faces. (4) UPPER-RIGHT panel (1:30), warm late-summer afternoon over a furrowed golden-brown field: the king lies sprawled on his back between the furrows, sound asleep with his mouth open and a big bubble at his nose; one hand rests heavily on a giant plain white toothpaste tube as long as his arm, squeezing out a long white stripe of paste along a furrow, and small green sprouts pop up all along the stripe. (5) RIGHT panel (3 o'clock), autumn sunset beside a pond with reeds and red maple leaves: the king, a black martial-arts belt tied around his purple robe, splits a wooden board in two with a taekwondo knife-hand chop; the board was lying across the top of a heap of tropical fruits (pineapples, coconuts, mangoes, papayas) at his feet; he laughs with his mouth wide open. (6) LOWER-RIGHT panel (4:30), darkening dusk sky: the king and a black shadow warrior (a dark smoky silhouette of a helmeted armored fighter) lunge at each other in a duel, but instead of swords each holds a white ceramic drinking cup, and they clash the cups together hard in a toast, drink splashing and sparks flying at the point of impact. (7) BOTTOM panel (6 o'clock), snowy winter night with a dark starry sky and no moon: the king sits chest-deep in a steaming rocky outdoor hot-spring pool, still wearing his purple robe and gold crown, eyes closed with a calm relieved closed-mouth smile, holding a dripping wet earthy-brown potato as big as two fists to his ear like a telephone; snowflakes falling. (8) LOWER-LEFT panel (7:30), late winter before dawn with a faint glow on the horizon: a tall mountain-shaped heap of snacks (cookies, crackers, rice cakes; no candies, no lollipops) dusted with white powdered sugar like snow; on its summit stands a small castle with towers built of wafers and biscuits; the king stands on the heap and places the last biscuit on the top tower, shouting triumphantly with his mouth wide open. Exactly ten people in total: eight copies of the same king (one per panel), one man in a gray suit (top panel) and one black shadow warrior (lower-right panel); the only animals are the six swallows. Keep every panel's main objects large and clearly readable, each scene inside its own panel. No trigram plaques, no Zzz, no labels or brand marks on any object. No text, no letters, no numbers, no symbols anywhere in the image.",
+ "risks": [
+  "나침반에 N · S 같은 글자나 눈금 숫자, 바퀴 테에 괘패 획, 잠든 제왕 위에 Zzz, 치약 · 서류 가방 · 잔에 글자나 상표가 생길 수 있음 — 지움(구역 편집)",
+  "발바닥 진동벨이 작거나 동전 · 휴대폰처럼 나올 수 있음 — 둥근 판 + 불빛 테로 머리만 하게 키우는 편집, 그래도 안 되면 같은 진동벨을 든 손으로(약속 물건은 그대로)",
+  "제비가 꼬리 갈라진 제비로 안 보이거나 너무 작을 수 있음(흰 비둘기 = 太平 hist-04와도 갈려야 함) — 갈라진 꼬리 · 남색 등 · 붉은 목으로 편집",
+  "사돈이 또 하나의 임금이나 아주머니(yyox-11 坤 어머니 꼴)로 나올 수 있음 — 회색 양복 남자로 편집 · 해에 얼굴이 생기면 지움(아는 캐릭터 닮음 방지)",
+  "兌 칸 제왕에게 도복이 통째로 입혀질 수 있음 — 자줏빛 옷 + 검은 띠만 남게 편집(334 · 한 과 한 생김새) · 노천탕 제왕이 옷 · 관을 벗고 나와도 편집",
+  "열대과일에 바나나, 간식 산에 사탕 · 막대사탕이 섞이면 傷寒(상한 바나나) · 唐(사탕)과 겹침 — 지움 · 감자가 금빛이면 金鑑(금감자) — 흙빛 · 물방울 유지",
+  "곤히 잠든 제왕이 그냥 누운 사람으로 보일 수 있음(④a 독자가 곤잠을 못 읽음) — 대자로 뻗음 · 벌린 입 · 코 방울을 키움",
+  "간식 산이 「과자」 더미로만 읽힐 수 있음(④a 독자 첫말) — 떡 · 크래커를 섞어 「간식」, 꼭대기 성만 「과자 성」 · 노천탕은 「온천」으로 불릴 수 있어 대본이 「노천탕」으로 부름",
+  "그림자 전사가 칼을 들거나 닌자처럼 나올 수 있음 — 잔만 · 투구 쓴 갑옷 실루엣으로",
+  "칸 계절 · 때가 뒤섞일 수 있음(눈이 위 칸에, 해가 아래 칸에) — 눈은 맨 아래 · 왼쪽 아래 칸에만, 불덩이 해는 맨 위 칸에만 · 초승달이 생기면 지움(기상대 찜질 방 · 생물 CAM)",
+  "칸 경계를 넘는 물건(치약 줄 · 제비 줄 · 잔 불꽃)이 이웃 정거장 상자와 겹칠 수 있음 — 칸 안으로 편집",
+  "새 물건이 그림 전체로는 여덟을 넘음(답 이름 열여섯 — RUBRIC 4-2) — 지금 그림과 같은 여덟 칸 꼴이라 한 번에 그려질 것으로 보나, 한 칸이 무너지면 그 칸만 구역 편집(칸당 새 소품 셋 이하)"
+ ],
+ "to_user": []
+}

@@ -14391,19 +14391,6 @@
       "listening_checked": false,
       "recorded": "2026-12-04 첫 녹음 N051"
     },
-    "new-etc-33#2": {
-      "src": "https://baeggman.github.io/sketchy-audio/new-etc-33__s2__ebfe090635f2.mp3",
-      "text": "낡은 둥지의 흰 비둘기, 낡음, 평화, 흰, 진평백이 외감온열편이 곁에 펼쳐져 있다, 풍온위병 춘월여동계거다, 필신열 해수 번갈, 봄, 겨울의 같은 병이라는 것. 잎 우산 천사, 섭천사는 온사상수 수선범폐 역전심포, 요리사, 위로 가면 순전이라 무거워도 예후가 좋고, 손끝이 가리키는 호위무사, 심포로 바로 가면 역전이라 신혼섬망으로 위중하다. 처음 폐위에선 재위한지가야, 후기엔 폐위의 음이 상한다.",
-      "text_sha256": "ebfe090635f22d310ada3eeba772ae06a739f508c21ae4fcb92554404df53f82",
-      "audio_sha256": "18258ad09369e120a0fbd7ab066172d17f8896f3faf55652daef4e71a4f8c73f",
-      "image_sha256": "8dc4ff46756a536f3f67082e315e0d0e421df0c8958d6e118c0869236baf24d6",
-      "source_commit": "6d9c3b89359cb95b0c467e16c0317df454638c90",
-      "station_sha256": "3dbf9a41492a0001f325b987928149051983f426e366192d16b43fc23e4b2fdc",
-      "original_wav_sha256": "dbc1e7799060435bf2da6c544aa4224bc5c9a88f5d05545b7728e2cf298133de",
-      "original_wav_filename": "N051.wav",
-      "listening_checked": false,
-      "recorded": "2026-12-04 첫 녹음 N051"
-    },
     "new-etc-33#3": {
       "src": "https://baeggman.github.io/sketchy-audio/new-etc-33__s3__2f161f21b608.mp3",
       "text": "둘째 동, 새싹 온실은 춘온. 풍온과 같은 봄이지만 처음부터 이열, 고열, 구갈, 심번조요, 심하면 신혼경궐이고, 표증은 잠깐뿐이다, 풍온은 표열, 폐위. 안으로 음정이 모자란 장사, 빈 물동이가 밖으로 봄 온열을 받으니 곧장 리로 든다, 옛사람은 겨울 한이 숨었다 온으로 바뀐 복기온병, 동상우한 춘필병온이라 했다. 화분이 저절로 터지면 복사자발, 손님이 건드려 터지면 신감인발, 기분에서 발하면 가볍고 영분에서 발하면 무거우며, 후기엔 간신의 음이 탄다.",
@@ -29225,5 +29212,21 @@
       "recorded": "2026-12-04 첫 녹음 N182"
     }
   },
-  "pending_review": {}
+  "pending_review": {
+    "new-etc-33#2": {
+      "src": "https://baeggman.github.io/sketchy-audio/new-etc-33__s2__ebfe090635f2.mp3",
+      "text": "낡은 둥지의 흰 비둘기, 낡음, 평화, 흰, 진평백이 외감온열편이 곁에 펼쳐져 있다, 풍온위병 춘월여동계거다, 필신열 해수 번갈, 봄, 겨울의 같은 병이라는 것. 잎 우산 천사, 섭천사는 온사상수 수선범폐 역전심포, 요리사, 위로 가면 순전이라 무거워도 예후가 좋고, 손끝이 가리키는 호위무사, 심포로 바로 가면 역전이라 신혼섬망으로 위중하다. 처음 폐위에선 재위한지가야, 후기엔 폐위의 음이 상한다.",
+      "text_sha256": "ebfe090635f22d310ada3eeba772ae06a739f508c21ae4fcb92554404df53f82",
+      "audio_sha256": "18258ad09369e120a0fbd7ab066172d17f8896f3faf55652daef4e71a4f8c73f",
+      "image_sha256": "8dc4ff46756a536f3f67082e315e0d0e421df0c8958d6e118c0869236baf24d6",
+      "source_commit": "6d9c3b89359cb95b0c467e16c0317df454638c90",
+      "station_sha256": "3dbf9a41492a0001f325b987928149051983f426e366192d16b43fc23e4b2fdc",
+      "original_wav_sha256": "dbc1e7799060435bf2da6c544aa4224bc5c9a88f5d05545b7728e2cf298133de",
+      "original_wav_filename": "N051.wav",
+      "listening_checked": false,
+      "recorded": "2026-12-04 첫 녹음 N051",
+      "pending_since": "2026-12-07",
+      "pending_reason": "책 이름 바로잡음: 陳平伯 『外感溫熱篇』 → 『外感溫病篇』(『外感溫熱篇』은 葉天士 『溫熱論』의 다른 이름 · 사용자 확인 12-07) — fact · say · tts 바뀜, 다시 녹음"
+    }
+  }
 }

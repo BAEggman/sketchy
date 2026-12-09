@@ -6,36 +6,36 @@
       "text": "윗줄 둘째 표지는 굵은 땀방울이다. 둘째로 땀을 묻는다, 이문한. 땀이 나는가, 언제, 어디서, 얼마나.",
       "text_sha256": "996fbf9129090fb031e6210750fc1eec039e35b4ff76e4166ce51cbfbe26d861",
       "audio_sha256": "ebd77a3196eab98359a813cd2bbfe164d43934fcb8831fba222424590703a17b",
-      "image_sha256": "587a3bc050aed11b8efc3ed5348aff2bc4be0c7b8c3a0381544f5023fe6925c8",
+      "image_sha256": "decde511d6034ad79d9d62dbba9b4bb384a746c1a92badc71dc2d5525817eb80",
       "source_commit": "a635859d0108adc14865bcf82df8c686ab72ed9d",
       "station_sha256": "fb589456a0beca847202807235b119327f5d9d52bffa3c2c339ad8d2e5457690",
       "original_wav_sha256": "a5c0cc2b79a41a77e1b795787783a29963a991d9ae4ff7806859238ddd6b331a",
       "original_wav_filename": "zds-11__s2__996fbf912909.wav",
-      "restamped": "2026-12-08 소품 고치기(H28): 그림의 다른 구역 바뀜, 낭독 글 그대로"
+      "restamped": "2026-12-09 Nano Banana 3 다시 그림(H28 호랑이 손인형 손가락): 그림의 다른 구역 바뀜, 낭독 글 그대로"
     },
     "zds-11#4": {
       "src": "https://baeggman.github.io/sketchy-audio/zds-11__s4__d24a40c1068e.mp3",
       "text": "윗줄 넷째 표지는 하얀 변기다. 넷째로 대변과 소변을 묻는다, 사문변.",
       "text_sha256": "d24a40c1068ec8c19c07add6cbdbea8ae7cc9106bfd15d1677b5d3c57212c3a8",
       "audio_sha256": "7509b7ec4097d10d89cced70d64d5add7628e075c21152eca55e6c1967693643",
-      "image_sha256": "587a3bc050aed11b8efc3ed5348aff2bc4be0c7b8c3a0381544f5023fe6925c8",
+      "image_sha256": "decde511d6034ad79d9d62dbba9b4bb384a746c1a92badc71dc2d5525817eb80",
       "source_commit": "a635859d0108adc14865bcf82df8c686ab72ed9d",
       "station_sha256": "3b4166f0158e4cd26b09d49e951e06417ac7f6c9bb482a8a1633e5efec5af772",
       "original_wav_sha256": "b75fddd7bb0f3e1aa9cd95984b24714e898cc7e4ecd269c25367db8773150997",
       "original_wav_filename": "zds-11__s4__d24a40c1068e.wav",
-      "restamped": "2026-12-08 소품 고치기(H28): 그림의 다른 구역 바뀜, 낭독 글 그대로"
+      "restamped": "2026-12-09 Nano Banana 3 다시 그림(H28 호랑이 손인형 손가락): 그림의 다른 구역 바뀜, 낭독 글 그대로"
     },
     "zds-11#5": {
       "src": "https://baeggman.github.io/sketchy-audio/zds-11__s5__d4558a4b47b4.mp3",
       "text": "윗줄 다섯째 표지는 김 나는 국수와 컵이다. 다섯째로 먹고 마시는 것을 묻는다, 오문음식. 입맛, 먹는 양, 좋아하는 맛.",
       "text_sha256": "d4558a4b47b4d9e8b10349f1161df000589a93aa3cb18b9ac1e94d751b2af11a",
       "audio_sha256": "e04e028905efdd71deceb523f1724633b4579ab576c23786100fafe771577828",
-      "image_sha256": "587a3bc050aed11b8efc3ed5348aff2bc4be0c7b8c3a0381544f5023fe6925c8",
+      "image_sha256": "decde511d6034ad79d9d62dbba9b4bb384a746c1a92badc71dc2d5525817eb80",
       "source_commit": "a635859d0108adc14865bcf82df8c686ab72ed9d",
       "station_sha256": "fac5caef58fac231c569db907240c5875a2c2eb8d228765a86f7e7223a6bb398",
       "original_wav_sha256": "5642fa10a748d5dccbc095a0df31e11a1973f0d1e5e72f774d45cc97b89d7f1b",
       "original_wav_filename": "zds-11__s5__d4558a4b47b4.wav",
-      "restamped": "2026-12-08 소품 고치기(H28): 그림의 다른 구역 바뀜, 낭독 글 그대로"
+      "restamped": "2026-12-09 Nano Banana 3 다시 그림(H28 호랑이 손인형 손가락): 그림의 다른 구역 바뀜, 낭독 글 그대로"
     },
     "yyox-07#8": {
       "src": "https://baeggman.github.io/sketchy-audio/yyox-07__s8__80d6b5a1680c.mp3",
@@ -53,12 +53,12 @@
       "text": "아랫줄 첫째, 곧 여섯째 표지는 두 손을 댄 가슴과 명치다. 여섯째로 가슴을 묻는다, 육문흉. 가슴이 답답한가, 두근거리는가, 아픈가.",
       "text_sha256": "10222e621a8d78d46131e2554005c5dfe74719ebe1c6a8f8ff87b6a8a9a44897",
       "audio_sha256": "1aad4e2beb4ce795251e34560bdd9e405eb1f48c80887daabc20a6682dacffe6",
-      "image_sha256": "587a3bc050aed11b8efc3ed5348aff2bc4be0c7b8c3a0381544f5023fe6925c8",
+      "image_sha256": "decde511d6034ad79d9d62dbba9b4bb384a746c1a92badc71dc2d5525817eb80",
       "source_commit": "a635859d0108adc14865bcf82df8c686ab72ed9d",
       "station_sha256": "d06f5efd8fac989a2eb806addba72e4955e2f445dde709a278d3e1d88730b55f",
       "original_wav_sha256": "6d6adb2a898cf5287068e64fb677fa641d88931b5cd0a80cb589aa565bece0c0",
       "original_wav_filename": "zds-11__s6__10222e621a8d.wav",
-      "restamped": "2026-12-08 소품 고치기(H28): 그림의 다른 구역 바뀜, 낭독 글 그대로"
+      "restamped": "2026-12-09 Nano Banana 3 다시 그림(H28 호랑이 손인형 손가락): 그림의 다른 구역 바뀜, 낭독 글 그대로"
     },
     "yyox-04#0": {
       "src": "https://baeggman.github.io/sketchy-audio/yyox-04__s0__b8c50f3b6b62.mp3",
@@ -252,12 +252,12 @@
       "text": "윗줄 첫째 표지에 얼음 조각과 불꽃이 나란하다. 첫째로 추위와 열을 묻는다, 일문한열. 추운가, 열이 나는가, 둘이 함께인가, 번갈아 오는가. 십문가의 앞 네 구는 일문한열이문한, 삼문두신사문변, 오문음식륙문흉, 칠롱팔갈구당변이다.",
       "text_sha256": "e6dbf586a9832240e040f88ec16ccc389a79e2037d3321eaebbe0038d17e5e23",
       "audio_sha256": "d5875d08698fe7fd36fa805f95240985bf945f326f5bdb13abcce4592b485d7b",
-      "image_sha256": "587a3bc050aed11b8efc3ed5348aff2bc4be0c7b8c3a0381544f5023fe6925c8",
+      "image_sha256": "decde511d6034ad79d9d62dbba9b4bb384a746c1a92badc71dc2d5525817eb80",
       "source_commit": "a635859d0108adc14865bcf82df8c686ab72ed9d",
       "station_sha256": "e2fe0a3b48a026556ac954fdb9eb195f1d042abf800a601a6c09882040957f86",
       "original_wav_sha256": "795c54eac80be5be43904c7667a087977eb2b875a93f518ad3bc81d2a55d24ee",
       "original_wav_filename": "zds-11__s1__e6dbf586a983__take2.wav",
-      "restamped": "2026-12-08 소품 고치기(H28): 그림의 다른 구역 바뀜, 낭독 글 그대로"
+      "restamped": "2026-12-09 Nano Banana 3 다시 그림(H28 호랑이 손인형 손가락): 그림의 다른 구역 바뀜, 낭독 글 그대로"
     },
     "yyox-02#6": {
       "src": "https://baeggman.github.io/sketchy-audio/yyox-02__s6__378a0cb78411__take2.mp3",

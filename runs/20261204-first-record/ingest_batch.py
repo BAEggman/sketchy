@@ -28,7 +28,7 @@ for (lid,n),(a,e) in zip(mp,bounds):
     while (A/name).exists() or name in used: v+=1; name=f'{base}_v{v}.mp3'
     subprocess.run(['ffmpeg','-y','-loglevel','error','-ss',f'{max(a-0.1,0):.3f}','-to',f'{e+0.25:.3f}','-i',str(wav),'-ac','1','-b:a','48k',str(A/name)],check=True)
     m['records'][f'{lid}#{n}']={'src':BASE+name,'text':text,'text_sha256':th,'audio_sha256':sha((A/name).read_bytes()),'image_sha256':sha((R/L['image']).read_bytes()),'source_commit':head,
-      'station_sha256':sha(json.dumps(st,ensure_ascii=False,sort_keys=True).encode()),'original_wav_sha256':full,'original_wav_filename':wav.name,'listening_checked':False,'recorded':'2026-12-04 첫 녹음 '+b}
+      'station_sha256':sha(json.dumps(st,ensure_ascii=False,sort_keys=True).encode()),'original_wav_sha256':full,'original_wav_filename':wav.name,'listening_checked':False,'recorded':os.environ.get('RECORDED_LABEL','2026-12-04 첫 녹음')+' '+b}
     m['pending_review'].pop(f'{lid}#{n}',None)
     res.append((lid,n,round(e-a,1),len(text),round(len(text)/max(e-a,.1),1),name)); print(*res[-1])
 (R/'audio/narration/manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')

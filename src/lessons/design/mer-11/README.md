@@ -7,3 +7,6 @@
 - 일치 검사(v1): ○10 · △1(노인 손가락이 위쪽 → 글 맞춤).
 - 카드 의심: GRG2-022(肝實 實則瀉其子)의 「心經 合穴 少海」 — 子經의 火穴이면 少府(肝 勝格 瀉 行間 · 少府와 같음)이다. 내레이션은 行間 + 少府로 말한다. 교재 대조 필요(mer-05 README에도 적음).
 - 파일: base_v1 · boxes.json · check_list.md · prompt_base.txt
+
+## 2026-12-12 장면 다시 그림 (base_v2)
+찬장 두 개 → 둥근 오행 장독대. 기록은 runs/20261212-mer11-scene/README.md. boxes.json · check_list.md 는 v2 기준으로 새로 씀. base_v1 은 옛 그림으로 남김.

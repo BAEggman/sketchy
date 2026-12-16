@@ -761,6 +761,38 @@
               "sub": "2. 流注"
             },
             {
+              "lesson": "new-gr-48",
+              "level": 2,
+              "prereq": [
+                "new-gr-07"
+              ],
+              "sub": "2. 流注 — 交接 자리(해부 모형)"
+            },
+            {
+              "lesson": "new-gr-49",
+              "level": 2,
+              "prereq": [
+                "new-gr-07"
+              ],
+              "sub": "2. 流注 — 交接 자리(해부 모형)"
+            },
+            {
+              "lesson": "new-gr-50",
+              "level": 2,
+              "prereq": [
+                "new-gr-07"
+              ],
+              "sub": "2. 流注 — 交接 자리(해부 모형)"
+            },
+            {
+              "lesson": "new-gr-51",
+              "level": 2,
+              "prereq": [
+                "new-gr-07"
+              ],
+              "sub": "2. 流注 — 交接 자리(해부 모형)"
+            },
+            {
               "lesson": "new-gr-35",
               "level": 2,
               "sub": "2. 流注"
@@ -989,6 +1021,14 @@
             {
               "lesson": "mer-13",
               "level": 2,
+              "sub": "特殊穴"
+            },
+            {
+              "lesson": "new-gr-52",
+              "level": 2,
+              "prereq": [
+                "mer-13"
+              ],
               "sub": "特殊穴"
             },
             {

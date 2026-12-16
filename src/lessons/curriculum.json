@@ -230,6 +230,13 @@
               ]
             },
             {
+              "lesson": "new-uk-17",
+              "level": 3,
+              "prereq": [
+                "yyox-05"
+              ]
+            },
+            {
               "lesson": "new-uk-01",
               "level": 3,
               "prereq": [
@@ -269,6 +276,13 @@
               "level": 3,
               "prereq": [
                 "yyox-02"
+              ]
+            },
+            {
+              "lesson": "new-uk-16",
+              "level": 3,
+              "prereq": [
+                "new-uk-03"
               ]
             },
             {
@@ -747,6 +761,38 @@
               "sub": "2. 流注"
             },
             {
+              "lesson": "new-gr-48",
+              "level": 2,
+              "prereq": [
+                "new-gr-07"
+              ],
+              "sub": "2. 流注 — 交接 자리(해부 모형)"
+            },
+            {
+              "lesson": "new-gr-49",
+              "level": 2,
+              "prereq": [
+                "new-gr-07"
+              ],
+              "sub": "2. 流注 — 交接 자리(해부 모형)"
+            },
+            {
+              "lesson": "new-gr-50",
+              "level": 2,
+              "prereq": [
+                "new-gr-07"
+              ],
+              "sub": "2. 流注 — 交接 자리(해부 모형)"
+            },
+            {
+              "lesson": "new-gr-51",
+              "level": 2,
+              "prereq": [
+                "new-gr-07"
+              ],
+              "sub": "2. 流注 — 交接 자리(해부 모형)"
+            },
+            {
               "lesson": "new-gr-35",
               "level": 2,
               "sub": "2. 流注"
@@ -978,6 +1024,14 @@
               "sub": "特殊穴"
             },
             {
+              "lesson": "new-gr-52",
+              "level": 2,
+              "prereq": [
+                "mer-13"
+              ],
+              "sub": "特殊穴"
+            },
+            {
               "lesson": "new-gr-37",
               "level": 2,
               "sub": "特殊穴"
@@ -1085,6 +1139,14 @@
             {
               "lesson": "zds-03",
               "level": 2,
+              "sub": "3. 脾 · 胃"
+            },
+            {
+              "lesson": "new-zj-35",
+              "level": 3,
+              "prereq": [
+                "zds-03"
+              ],
               "sub": "3. 脾 · 胃"
             },
             {
@@ -1199,6 +1261,14 @@
               "lesson": "zds-06",
               "level": 3,
               "sub": "대조표 · 원문"
+            },
+            {
+              "lesson": "new-zj-34",
+              "level": 3,
+              "prereq": [
+                "zds-06"
+              ],
+              "sub": "대조표 · 원문"
             }
           ]
         }
@@ -1261,6 +1331,13 @@
               "level": 2,
               "prereq": [
                 "hp-13"
+              ]
+            },
+            {
+              "lesson": "new-etc-34",
+              "level": 3,
+              "prereq": [
+                "new-etc-07"
               ]
             },
             {

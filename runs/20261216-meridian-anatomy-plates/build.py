@@ -4,12 +4,12 @@
 import json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-import lessons_k
+import lessons_k, story
 from PIL import Image
 
 REPO, IMG = Path(sys.argv[1]), Path(sys.argv[2])
 L = lessons_k.L
-R = dict(p.split('=') for p in '''四十五難=사십오난 小腸經=소장경 足竅陰=족규음 大腸經=대장경 陽陵泉=양릉천 三焦經=삼초경 膀胱經=방광경
+R = dict(p.split('=') for p in '''會=회 四十五難=사십오난 小腸經=소장경 足竅陰=족규음 大腸經=대장경 陽陵泉=양릉천 三焦經=삼초경 膀胱經=방광경
 目銳眥=목예자 八會穴=팔회혈 四十五=사십오 絲竹空=사죽공 背兪穴=배수혈 瞳子髎=동자료 心包經=심포경 目內眥=목내자 中衝=중충 少衝=소충
 睛明=정명 心包=심포 流注=유주 承泣=승읍 任脈=임맥 章門=장문 商陽=상양 膻中=전중 厲兌=여태 氣會=기회 至陰=지음 陰經=음경 膀胱=방광
 膈兪=격수 絶骨=절골 筋會=근회 關衝=관충 心經=심경 肺中=폐중 膽經=담경 血海=혈해 髓會=수회 脾經=비경 大敦=대돈 湧泉=용천 六腑=육부
